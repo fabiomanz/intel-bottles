@@ -1,0 +1,106 @@
+{
+  "bat": {
+    "formula": {
+      "name": "bat",
+      "pkg_version": "0.27.0",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/b/bat.rb",
+      "tap_git_path": "Formula/b/bat.rb",
+      "tap_git_revision": "b51cf508bc907a862484d91ac3f7677290907f86",
+      "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
+      "desc": "Clone of cat(1) with syntax highlighting and Git integration",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://github.com/sharkdp/bat"
+    },
+    "bottle": {
+      "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
+      "cellar": "any",
+      "rebuild": 0,
+      "date": "2026-11-29T14:00:39Z",
+      "tags": {
+        "tahoe": {
+          "filename": "bat-0.27.0.tahoe.bottle.tar.gz",
+          "local_filename": "bat--0.27.0.tahoe.bottle.tar.gz",
+          "sha256": "ab74f185bede53806ac29d926d40fd95c6aee55eff98a83ea2df07adbecae590",
+          "tab": {
+            "homebrew_version": "7.0.17",
+            "changed_files": [],
+            "linkage_files": [
+              "bin/bat"
+            ],
+            "binary_relocation_files": [],
+            "source_modified_time": 1795850088,
+            "compiler": "clang",
+            "runtime_dependencies": [
+              {
+                "full_name": "oniguruma",
+                "version": "6.9.10",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "6.9.10",
+                "declared_directly": true,
+                "compatibility_version": 1
+              }
+            ],
+            "arch": "x86_64",
+            "built_on": {
+              "os": "Macintosh",
+              "os_version": "macOS 26.6",
+              "cpu_family": "ivybridge",
+              "xcode": "26.6",
+              "clt": "26.6.0.0.1781586589",
+              "preferred_perl": "5.34"
+            }
+          },
+          "binary_relocation_diagnostics": [],
+          "sbom": {
+            "documentDescribes": [
+              "SPDXRef-Compiler"
+            ],
+            "packages": [
+              {
+                "SPDXID": "SPDXRef-Compiler",
+                "name": "clang",
+                "versionInfo": "26.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "NOASSERTION",
+                "copyrightText": "NOASSERTION",
+                "downloadLocation": "NOASSERTION",
+                "checksums": [],
+                "externalRefs": []
+              }
+            ],
+            "relationships": [
+              {
+                "spdxElementId": "SPDXRef-Compiler",
+                "relationshipType": "BUILD_TOOL_OF",
+                "relatedSpdxElement": "SPDXRef-Archive-bat-src"
+              }
+            ]
+          },
+          "path_exec_files": [
+            "bin/bat"
+          ],
+          "all_files": [
+            ".brew/bat.rb",
+            ".crates.toml",
+            ".crates2.json",
+            "CHANGELOG.md",
+            "INSTALL_RECEIPT.json",
+            "LICENSE-APACHE",
+            "LICENSE-MIT",
+            "NOTICE",
+            "README.md",
+            "bin/bat",
+            "etc/bash_completion.d/bat",
+            "sbom.spdx.json",
+            "share/fish/vendor_completions.d/bat.fish",
+            "share/man/man1/bat.1",
+            "share/zsh/site-functions/_bat"
+          ],
+          "installed_size": 6899212
+        }
+      }
+    }
+  }
+}
