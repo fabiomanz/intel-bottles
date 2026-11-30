@@ -2,10 +2,10 @@
   "qtwebview": {
     "formula": {
       "name": "qtwebview",
-      "pkg_version": "6.12.0_1",
+      "pkg_version": "6.12.1",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/q/qtwebview.rb",
       "tap_git_path": "Formula/q/qtwebview.rb",
-      "tap_git_revision": "bfda9b5754024c36704f19417d9b731afcff91a7",
+      "tap_git_revision": "766847a5141f78bd8a94c4314d0f07373dce7238",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Displays web content in a QML application",
       "license": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-10-19T13:39:38Z",
+      "date": "2026-11-30T19:05:43Z",
       "tags": {
         "tahoe": {
-          "filename": "qtwebview-6.12.0_1.tahoe.bottle.tar.gz",
-          "local_filename": "qtwebview--6.12.0_1.tahoe.bottle.tar.gz",
-          "sha256": "3e7e0038f4bf449afcc5480e9017e00e835a91dfbf36789f099d232c89c38558",
+          "filename": "qtwebview-6.12.1.tahoe.bottle.tar.gz",
+          "local_filename": "qtwebview--6.12.1.tahoe.bottle.tar.gz",
+          "sha256": "00a7f6ea2f43f6b38fe9577b02c1808be31e5ee14d5336736d6a3ac50fe26c5e",
           "tab": {
-            "homebrew_version": "7.0.10",
+            "homebrew_version": "7.0.18",
             "changed_files": [],
             "linkage_files": [
               "lib/QtWebView.framework/Versions/A/QtWebView",
@@ -32,24 +32,24 @@
               "share/qt/qml/QtWebView/libqtwebviewquickplugin.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1790526984,
+            "source_modified_time": 1794920855,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "brotli",
-                "version": "1.2.0",
+                "version": "1.2.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.2.0",
+                "pkg_version": "1.2.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "dbus",
-                "version": "1.16.2",
-                "revision": 1,
+                "version": "1.16.4",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.16.2_1",
+                "pkg_version": "1.16.4",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -95,7 +95,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "0.19",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "libunistring",
@@ -117,19 +118,19 @@
               },
               {
                 "full_name": "glib",
-                "version": "2.90.1",
+                "version": "2.90.2",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2.90.1",
+                "pkg_version": "2.90.2",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "fontconfig",
-                "version": "2.18.3",
+                "version": "2.18.4",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2.18.3",
+                "pkg_version": "2.18.4",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -202,7 +203,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "2.10",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "pixman",
@@ -219,7 +221,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "1.18.6",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "graphite2",
@@ -227,32 +230,33 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "1.3.15",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
-                "full_name": "icu4c@78",
-                "version": "78.3",
+                "full_name": "icu4c@79",
+                "version": "79.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "78.3",
+                "pkg_version": "79.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "harfbuzz",
-                "version": "14.6.0",
+                "version": "15.2.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "14.6.0",
+                "pkg_version": "15.2.0",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "jpeg-turbo",
-                "version": "3.2.0",
+                "version": "3.2.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "3.2.0",
+                "pkg_version": "3.2.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -271,32 +275,35 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "0.6.0",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "ca-certificates",
-                "version": "2026-09-25",
+                "version": "2026-11-05",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-09-25",
+                "pkg_version": "2026-11-05",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "openssl@4",
-                "version": "4.0.3",
+                "version": "4.1.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "4.0.3",
-                "declared_directly": false
+                "pkg_version": "4.1.0",
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "lz4",
-                "version": "1.10.0",
+                "version": "1.11.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.10.0",
-                "declared_directly": false
+                "pkg_version": "1.11.1",
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "xz",
@@ -309,66 +316,66 @@
               },
               {
                 "full_name": "zstd",
-                "version": "1.5.7",
-                "revision": 1,
+                "version": "1.6.0",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.5.7_1",
+                "pkg_version": "1.6.0",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "qtbase",
-                "version": "6.12.0",
-                "revision": 1,
+                "version": "6.12.1",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.12.0_1",
+                "pkg_version": "6.12.1",
                 "declared_directly": true,
-                "compatibility_version": 1
+                "compatibility_version": 2
               },
               {
                 "full_name": "qtsvg",
-                "version": "6.12.0",
-                "revision": 1,
+                "version": "6.12.1",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.12.0_1",
+                "pkg_version": "6.12.1",
                 "declared_directly": false,
-                "compatibility_version": 1
+                "compatibility_version": 2
               },
               {
                 "full_name": "qtdeclarative",
-                "version": "6.12.0",
-                "revision": 1,
+                "version": "6.12.1",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.12.0_1",
+                "pkg_version": "6.12.1",
                 "declared_directly": true,
-                "compatibility_version": 1
+                "compatibility_version": 2
               },
               {
                 "full_name": "qtserialport",
-                "version": "6.12.0",
-                "revision": 1,
+                "version": "6.12.1",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.12.0_1",
+                "pkg_version": "6.12.1",
                 "declared_directly": false,
-                "compatibility_version": 1
+                "compatibility_version": 2
               },
               {
                 "full_name": "qtpositioning",
-                "version": "6.12.0",
-                "revision": 1,
+                "version": "6.12.1",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.12.0_1",
+                "pkg_version": "6.12.1",
                 "declared_directly": true,
-                "compatibility_version": 1
+                "compatibility_version": 2
               },
               {
                 "full_name": "qtwebchannel",
-                "version": "6.12.0",
-                "revision": 1,
+                "version": "6.12.1",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.12.0_1",
+                "pkg_version": "6.12.1",
                 "declared_directly": true,
-                "compatibility_version": 1
+                "compatibility_version": 2
               },
               {
                 "full_name": "gumbo-parser",
@@ -390,18 +397,19 @@
               },
               {
                 "full_name": "qttools",
-                "version": "6.12.0",
-                "revision": 1,
+                "version": "6.12.1",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.12.0_1",
-                "declared_directly": false
+                "pkg_version": "6.12.1",
+                "declared_directly": false,
+                "compatibility_version": 2
               },
               {
                 "full_name": "qtwebengine",
-                "version": "6.11.2",
+                "version": "6.140.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.11.2",
+                "pkg_version": "6.140.0",
                 "declared_directly": true,
                 "compatibility_version": 1
               }
@@ -419,38 +427,88 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
+              "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+              "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
               "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
               "SPDXRef-Package-SPDXRef-freetype-2.2e.15.2e.0",
               "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
               "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
               "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
               "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
-              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+              "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
               "SPDXRef-Package-SPDXRef-xorgproto-2026.2e.1",
               "SPDXRef-Package-SPDXRef-libx11-1.2e.8.2e.14",
               "SPDXRef-Package-SPDXRef-libxrender-0.2e.9.2e.13",
               "SPDXRef-Package-SPDXRef-cairo-1.2e.18.2e.6",
-              "SPDXRef-Package-SPDXRef-harfbuzz-14.2e.6.2e.0",
-              "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.0",
+              "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
+              "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
+              "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
               "SPDXRef-Package-SPDXRef-md4c-0.2e.6.2e.0",
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
-              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.0.2e.3",
-              "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+              "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
               "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-              "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
-              "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.0.5f.1",
-              "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.0.5f.1",
-              "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.0.5f.1",
-              "SPDXRef-Package-SPDXRef-qtserialport-6.2e.12.2e.0.5f.1",
-              "SPDXRef-Package-SPDXRef-qtpositioning-6.2e.12.2e.0.5f.1",
-              "SPDXRef-Package-SPDXRef-qtwebchannel-6.2e.12.2e.0.5f.1",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
+              "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
+              "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.1",
+              "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.1",
+              "SPDXRef-Package-SPDXRef-qtserialport-6.2e.12.2e.1",
+              "SPDXRef-Package-SPDXRef-qtpositioning-6.2e.12.2e.1",
+              "SPDXRef-Package-SPDXRef-qtwebchannel-6.2e.12.2e.1",
               "SPDXRef-Package-SPDXRef-gumbo-parser-0.2e.14.2e.1",
               "SPDXRef-Package-SPDXRef-litehtml-0.2e.10.5f.1",
-              "SPDXRef-Package-SPDXRef-qttools-6.2e.12.2e.0.5f.1",
-              "SPDXRef-Package-SPDXRef-qtwebengine-6.2e.11.2e.2",
+              "SPDXRef-Package-SPDXRef-qttools-6.2e.12.2e.1",
+              "SPDXRef-Package-SPDXRef-qtwebengine-6.2e.140.2e.0",
               "SPDXRef-Compiler"
             ],
             "packages": [
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+                "name": "brotli",
+                "versionInfo": "1.2.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/brotli-1.2.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "7591babe56002fd1d796a33d695c3e8fb53605a244608fa37b03ec206f7b804e"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/brotli@1.2.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
+                "name": "dbus",
+                "versionInfo": "1.16.4",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "AFL-2.1 OR GPL-2.0-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/dbus-1.16.4.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "464f342103647ee30b766119eb2d21b2243a1401ac54ed9a5ae258f956e641c0"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/dbus@1.16.4",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
               {
                 "SPDXID": "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
                 "name": "libpng",
@@ -590,24 +648,47 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
                 "name": "glib",
-                "versionInfo": "2.90.1",
+                "versionInfo": "2.90.2",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "LGPL-2.1-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.2.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "3b0aaa12be31d6f764cdca91e2a75efe6f317eabba79a48bdf1467217a0ccbab"
+                    "checksumValue": "47cd058b8abc01f0833895f19872816790313c2a48891e21ef458c3566ab55b8"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/glib@2.90.1",
+                    "referenceLocator": "pkg:brew/glib@2.90.2",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
+                "name": "fontconfig",
+                "versionInfo": "2.18.4",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "HPND-sell-variant AND Unicode-3.0 AND MIT-Modern-Variant AND MIT AND LicenseRef-Homebrew-public-domain",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/fontconfig-2.18.4.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "32c90cd9ecef3b2f192bd2ca31c8cfa38d5e2a269768e9e81e49a1f5b84a41b4"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/fontconfig@2.18.4",
                     "referenceType": "purl"
                   }
                 ]
@@ -705,47 +786,70 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-harfbuzz-14.2e.6.2e.0",
-                "name": "harfbuzz",
-                "versionInfo": "14.6.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
+                "name": "icu4c@79",
+                "versionInfo": "79.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/harfbuzz-14.6.0.tahoe.bottle.tar.gz",
+                "licenseConcluded": "Unicode-3.0",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/icu4c%4079-79.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "38958915ce3b608419a3e9f5c1f87f1c97be753b1f39f058317824798d26f34d"
+                    "checksumValue": "e8776ada73e3c33e467cd8f6bbedb6f7d6936c25419c24086f764e681397f47b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/harfbuzz@14.6.0",
+                    "referenceLocator": "pkg:brew/icu4c%4079@79.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.0",
-                "name": "jpeg-turbo",
-                "versionInfo": "3.2.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
+                "name": "harfbuzz",
+                "versionInfo": "15.2.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "IJG AND Zlib AND BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/jpeg-turbo-3.2.0.tahoe.bottle.tar.gz",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/harfbuzz-15.2.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "3c7d19c475389bbb48a07f78f52473c8f49f458bd45b4453457cfec9c01601ed"
+                    "checksumValue": "9da46cbf7b2f1d60e3eddfdba6fc20a7dca1cd6103845dba0f8947ca6292e1a3"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/jpeg-turbo@3.2.0",
+                    "referenceLocator": "pkg:brew/harfbuzz@15.2.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
+                "name": "jpeg-turbo",
+                "versionInfo": "3.2.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "IJG AND Zlib AND BSD-3-Clause",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/jpeg-turbo-3.2.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "1bb37d07262582aba709ca3f07596fbdf0649606f690b6800e72c6e99af2f9dd"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/jpeg-turbo@3.2.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -774,70 +878,70 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
                 "name": "ca-certificates",
-                "versionInfo": "2026-09-25",
+                "versionInfo": "2026-11-05",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:81804ad8a70a7a8d2a0a964d106765ff88716b310decaeffb4b4895a3252186a",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "81804ad8a70a7a8d2a0a964d106765ff88716b310decaeffb4b4895a3252186a"
+                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-09-25",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.0.2e.3",
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
                 "name": "openssl@4",
-                "versionInfo": "4.0.3",
+                "versionInfo": "4.1.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.0.3.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "e596e1de7a23a2479968082dc230ad07de22c2ff31cf3ff7b307923d15fdfdcb"
+                    "checksumValue": "665a16d966b1a4542d1e9dd6022bba18468402ce6a82edd578a484de82a1429f"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/openssl%404@4.0.3",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.0",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
                 "name": "lz4",
-                "versionInfo": "1.10.0",
+                "versionInfo": "1.11.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-2-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.10.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.11.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "62eef88749aa17e5722eecc527fadab7bcc525375a5733f3da7507cabfd19b24"
+                    "checksumValue": "48d8c38df9412e0a3198698367f3afe9ada2c8055a77f5468cd59d85cb408f9a"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/lz4@1.10.0",
+                    "referenceLocator": "pkg:brew/lz4@1.11.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -866,162 +970,162 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "name": "zstd",
-                "versionInfo": "1.5.7_1",
+                "versionInfo": "1.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/zstd-1.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6"
+                    "checksumValue": "349623cbea2d97e70864ff9f5edea34d0e0eb5c9f9be39e0a9b9749cf7195e9b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/zstd@1.5.7_1",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.0.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
                 "name": "qtbase",
-                "versionInfo": "6.12.0_1",
+                "versionInfo": "6.12.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-3-Clause AND GFDL-1.3-no-invariants-only",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtbase-6.12.0_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtbase-6.12.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "4f6789a5aaa0cc5153ee3998749fee7dac76326cc40e4a91e4c8eb0151b3c6b2"
+                    "checksumValue": "355923685005230ab9d19d228dd1cd82c578a4cb44ab8da9a867a711cea95d7f"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qtbase@6.12.0_1",
+                    "referenceLocator": "pkg:brew/qtbase@6.12.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.0.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.1",
                 "name": "qtsvg",
-                "versionInfo": "6.12.0_1",
+                "versionInfo": "6.12.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtsvg-6.12.0_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtsvg-6.12.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "94e1d53db39a654aafcd9b73cdd0827f63fe7b40de2fd17ee2f07fc210036660"
+                    "checksumValue": "29d8cd2d78f643475fb5e73df6618fdd696889228a1fa14c1fb0544f2f071529"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qtsvg@6.12.0_1",
+                    "referenceLocator": "pkg:brew/qtsvg@6.12.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.0.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.1",
                 "name": "qtdeclarative",
-                "versionInfo": "6.12.0_1",
+                "versionInfo": "6.12.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-2-Clause AND BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtdeclarative-6.12.0_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtdeclarative-6.12.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "d2d2e1d7f095d12cb51a0a0fe86bf44695bdf3a74ddd44cc224b60d9e383ad2e"
+                    "checksumValue": "bcf49dcad786c973cacd6d5bf38b450c3d347359a0dca5399770be724cf4788b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qtdeclarative@6.12.0_1",
+                    "referenceLocator": "pkg:brew/qtdeclarative@6.12.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qtserialport-6.2e.12.2e.0.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtserialport-6.2e.12.2e.1",
                 "name": "qtserialport",
-                "versionInfo": "6.12.0_1",
+                "versionInfo": "6.12.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtserialport-6.12.0_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtserialport-6.12.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "df350f036519c69d296aa3a6135b2811fe6456a3301df103ecf0a3ad94bc5593"
+                    "checksumValue": "ea74af7b2480d3c6a1cedeace5159eb7d7e5e60aa4e5fc50ca74582e8fc02a22"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qtserialport@6.12.0_1",
+                    "referenceLocator": "pkg:brew/qtserialport@6.12.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qtpositioning-6.2e.12.2e.0.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtpositioning-6.2e.12.2e.1",
                 "name": "qtpositioning",
-                "versionInfo": "6.12.0_1",
+                "versionInfo": "6.12.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause AND BSL-1.0 AND MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtpositioning-6.12.0_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtpositioning-6.12.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "de28da0767f1ba609e4ba193b463223375337200fbb0cce9cd8839d5f927782e"
+                    "checksumValue": "14e909621f0fafcc37246c3dcce8fd8fbf8f6134f4db8ae19e9d34ff5f572a25"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qtpositioning@6.12.0_1",
+                    "referenceLocator": "pkg:brew/qtpositioning@6.12.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qtwebchannel-6.2e.12.2e.0.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtwebchannel-6.2e.12.2e.1",
                 "name": "qtwebchannel",
-                "versionInfo": "6.12.0_1",
+                "versionInfo": "6.12.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtwebchannel-6.12.0_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtwebchannel-6.12.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "8243735c2823414f4d53d0b1bbaa9a744e3fed729ae5ba6e10f611660fd0810b"
+                    "checksumValue": "250d53c17eb3b5f06fa0fe92b01b48c5f515bedb440c1044289fb44335beecec"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qtwebchannel@6.12.0_1",
+                    "referenceLocator": "pkg:brew/qtwebchannel@6.12.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -1073,47 +1177,47 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qttools-6.2e.12.2e.0.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qttools-6.2e.12.2e.1",
                 "name": "qttools",
-                "versionInfo": "6.12.0_1",
+                "versionInfo": "6.12.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-3-Clause AND BSL-1.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qttools-6.12.0_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qttools-6.12.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "d85ef89f463767e4c88a0677d0f007a8e144c867df7bd8681170cc02e08358b3"
+                    "checksumValue": "2bb50a361bc53fcfed9fa2cb453ef94e65d8f7f1c7f1dd00af1489c1ec25157e"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qttools@6.12.0_1",
+                    "referenceLocator": "pkg:brew/qttools@6.12.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qtwebengine-6.2e.11.2e.2",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtwebengine-6.2e.140.2e.0",
                 "name": "qtwebengine",
-                "versionInfo": "6.11.2",
+                "versionInfo": "6.140.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-3-Clause AND Apache-2.0 AND blessing AND BSD-2-Clause AND LGPL-2.1-or-later AND libpng-2.0 AND MIT AND MPL-1.1 AND NCL AND SGI-B-2.0 AND SunPro AND Zlib AND LicenseRef-Homebrew-public-domain",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtwebengine-6.11.2.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtwebengine-6.140.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "e4df84e96bdbafdcdfdd0afb06870b4ff4fb3328d1476e2ede8021608dbc6131"
+                    "checksumValue": "9e8b9ae9f807315e1c7a609f533c9588346b4d5fea3913ea248ba81012b30dc9"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qtwebengine@6.11.2",
+                    "referenceLocator": "pkg:brew/qtwebengine@6.140.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -1132,6 +1236,16 @@
               }
             ],
             "relationships": [
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
+              },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
@@ -1163,7 +1277,12 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
@@ -1188,12 +1307,17 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-harfbuzz-14.2e.6.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
@@ -1203,17 +1327,17 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.0.2e.3",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
@@ -1223,37 +1347,37 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.0.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.0.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.0.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qtserialport-6.2e.12.2e.0.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtserialport-6.2e.12.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qtpositioning-6.2e.12.2e.0.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtpositioning-6.2e.12.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qtwebchannel-6.2e.12.2e.0.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtwebchannel-6.2e.12.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
@@ -1268,12 +1392,12 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qttools-6.2e.12.2e.0.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qttools-6.2e.12.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qtwebengine-6.2e.11.2e.2",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtwebengine-6.2e.140.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtwebview"
               },
@@ -1307,10 +1431,10 @@
             "include/QtWebViewQuick/qtwebviewquickexports.h",
             "include/QtWebViewQuick/qtwebviewquickversion.h",
             "lib/QtWebView.framework/QtWebView",
-            "lib/QtWebView.framework/Versions/A/Headers/6.12.0/QtWebView/private/qtwebview-config_p.h",
-            "lib/QtWebView.framework/Versions/A/Headers/6.12.0/QtWebView/private/qwebview_p.h",
-            "lib/QtWebView.framework/Versions/A/Headers/6.12.0/QtWebView/private/qwebviewfactory_p.h",
-            "lib/QtWebView.framework/Versions/A/Headers/6.12.0/QtWebView/private/qwebviewplugin_p.h",
+            "lib/QtWebView.framework/Versions/A/Headers/6.12.1/QtWebView/private/qtwebview-config_p.h",
+            "lib/QtWebView.framework/Versions/A/Headers/6.12.1/QtWebView/private/qwebview_p.h",
+            "lib/QtWebView.framework/Versions/A/Headers/6.12.1/QtWebView/private/qwebviewfactory_p.h",
+            "lib/QtWebView.framework/Versions/A/Headers/6.12.1/QtWebView/private/qwebviewplugin_p.h",
             "lib/QtWebView.framework/Versions/A/Headers/QWebView",
             "lib/QtWebView.framework/Versions/A/Headers/QWebViewLoadingInfo",
             "lib/QtWebView.framework/Versions/A/Headers/QWebViewSettings",
@@ -1329,10 +1453,10 @@
             "lib/QtWebView.framework/Versions/A/Resources/PrivacyInfo.xcprivacy",
             "lib/QtWebView.framework/Versions/A/Resources/QtWebView.prl",
             "lib/QtWebViewQuick.framework/QtWebViewQuick",
-            "lib/QtWebViewQuick.framework/Versions/A/Headers/6.12.0/QtWebViewQuick/private/qquickwebview_p.h",
-            "lib/QtWebViewQuick.framework/Versions/A/Headers/6.12.0/QtWebViewQuick/private/qquickwebviewloadrequest_p.h",
-            "lib/QtWebViewQuick.framework/Versions/A/Headers/6.12.0/QtWebViewQuick/private/qquickwebviewsettings_p.h",
-            "lib/QtWebViewQuick.framework/Versions/A/Headers/6.12.0/QtWebViewQuick/private/qtwebviewquickglobal_p.h",
+            "lib/QtWebViewQuick.framework/Versions/A/Headers/6.12.1/QtWebViewQuick/private/qquickwebview_p.h",
+            "lib/QtWebViewQuick.framework/Versions/A/Headers/6.12.1/QtWebViewQuick/private/qquickwebviewloadrequest_p.h",
+            "lib/QtWebViewQuick.framework/Versions/A/Headers/6.12.1/QtWebViewQuick/private/qquickwebviewsettings_p.h",
+            "lib/QtWebViewQuick.framework/Versions/A/Headers/6.12.1/QtWebViewQuick/private/qtwebviewquickglobal_p.h",
             "lib/QtWebViewQuick.framework/Versions/A/Headers/QtWebViewQuick",
             "lib/QtWebViewQuick.framework/Versions/A/Headers/QtWebViewQuickDepends",
             "lib/QtWebViewQuick.framework/Versions/A/Headers/QtWebViewQuickVersion",
@@ -1420,9 +1544,9 @@
             "share/qt/qml/QtWebView/libqtwebviewquickplugin.dylib",
             "share/qt/qml/QtWebView/plugins.qmltypes",
             "share/qt/qml/QtWebView/qmldir",
-            "share/qt/sbom/qtwebview-6.12.0.spdx"
+            "share/qt/sbom/qtwebview-6.12.1.spdx"
           ],
-          "installed_size": 643725
+          "installed_size": 643992
         }
       }
     }
