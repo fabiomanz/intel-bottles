@@ -1,52 +1,51 @@
 {
-  "qtshadertools": {
+  "qtnetworkauth": {
     "formula": {
-      "name": "qtshadertools",
-      "pkg_version": "6.12.0_1",
-      "path": "Library/Taps/homebrew/homebrew-core/Formula/q/qtshadertools.rb",
-      "tap_git_path": "Formula/q/qtshadertools.rb",
-      "tap_git_revision": "724558a4b08eda98896e46d392e0336f97406323",
+      "name": "qtnetworkauth",
+      "pkg_version": "6.12.1",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/q/qtnetworkauth.rb",
+      "tap_git_path": "Formula/q/qtnetworkauth.rb",
+      "tap_git_revision": "351c942a520ebdf1d57a2d351ccffe367d9cc81b",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
-      "desc": "Provides tools for the cross-platform Qt shader pipeline",
-      "license": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND (Apache-2.0 AND MIT-Khronos-old) AND (BSD-3-Clause AND MIT-Khronos-old AND Apache-2.0 AND AML-glslang AND (GPL-3.0-or-later WITH Bison-exception-2.2)) AND BSD-3-Clause",
+      "desc": "Provides support for OAuth-based authorization to online services",
+      "license": "GPL-3.0-only AND BSD-3-Clause",
       "homepage": "https://www.qt.io/"
     },
     "bottle": {
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-10-19T11:55:22Z",
+      "date": "2026-11-30T16:55:06Z",
       "tags": {
         "tahoe": {
-          "filename": "qtshadertools-6.12.0_1.tahoe.bottle.tar.gz",
-          "local_filename": "qtshadertools--6.12.0_1.tahoe.bottle.tar.gz",
-          "sha256": "4519d14a091d0a560957bd2c0d26368b5ae86f23b587356b6a374e27a1be1241",
+          "filename": "qtnetworkauth-6.12.1.tahoe.bottle.tar.gz",
+          "local_filename": "qtnetworkauth--6.12.1.tahoe.bottle.tar.gz",
+          "sha256": "180ef42c46fbfa3b338ce1ac97a2534aa530b1f65cf5bd84ac50441b368fdb5e",
           "tab": {
-            "homebrew_version": "7.0.9",
+            "homebrew_version": "7.0.18",
             "changed_files": [],
             "linkage_files": [
-              "bin/qsb",
-              "lib/QtShaderTools.framework/Versions/A/QtShaderTools"
+              "lib/QtNetworkAuth.framework/Versions/A/QtNetworkAuth"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1790417490,
+            "source_modified_time": 1794846117,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "brotli",
-                "version": "1.2.0",
+                "version": "1.2.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.2.0",
+                "pkg_version": "1.2.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "dbus",
-                "version": "1.16.2",
-                "revision": 1,
+                "version": "1.16.4",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.16.2_1",
+                "pkg_version": "1.16.4",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -92,7 +91,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "0.19",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "libunistring",
@@ -114,19 +114,19 @@
               },
               {
                 "full_name": "glib",
-                "version": "2.90.1",
+                "version": "2.90.2",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2.90.1",
+                "pkg_version": "2.90.2",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "fontconfig",
-                "version": "2.18.3",
+                "version": "2.18.4",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2.18.3",
+                "pkg_version": "2.18.4",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -199,7 +199,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "2.10",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "pixman",
@@ -216,7 +217,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "1.18.6",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "graphite2",
@@ -224,32 +226,33 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "1.3.15",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
-                "full_name": "icu4c@78",
-                "version": "78.3",
+                "full_name": "icu4c@79",
+                "version": "79.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "78.3",
+                "pkg_version": "79.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "harfbuzz",
-                "version": "14.6.0",
+                "version": "15.2.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "14.6.0",
+                "pkg_version": "15.2.0",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "jpeg-turbo",
-                "version": "3.2.0",
+                "version": "3.2.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "3.2.0",
+                "pkg_version": "3.2.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -268,32 +271,35 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "0.6.0",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "ca-certificates",
-                "version": "2026-09-25",
+                "version": "2026-11-05",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-09-25",
+                "pkg_version": "2026-11-05",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "openssl@4",
-                "version": "4.0.3",
+                "version": "4.1.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "4.0.3",
-                "declared_directly": false
+                "pkg_version": "4.1.0",
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "lz4",
-                "version": "1.10.0",
+                "version": "1.11.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.10.0",
-                "declared_directly": false
+                "pkg_version": "1.11.1",
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "xz",
@@ -306,21 +312,21 @@
               },
               {
                 "full_name": "zstd",
-                "version": "1.5.7",
-                "revision": 1,
+                "version": "1.6.0",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.5.7_1",
+                "pkg_version": "1.6.0",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "qtbase",
-                "version": "6.12.0",
-                "revision": 1,
+                "version": "6.12.1",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.12.0_1",
+                "pkg_version": "6.12.1",
                 "declared_directly": true,
-                "compatibility_version": 1
+                "compatibility_version": 2
               }
             ],
             "arch": "x86_64",
@@ -336,29 +342,79 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
+              "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+              "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
               "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
               "SPDXRef-Package-SPDXRef-freetype-2.2e.15.2e.0",
               "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
               "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
               "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
               "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
-              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+              "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
               "SPDXRef-Package-SPDXRef-xorgproto-2026.2e.1",
               "SPDXRef-Package-SPDXRef-libx11-1.2e.8.2e.14",
               "SPDXRef-Package-SPDXRef-libxrender-0.2e.9.2e.13",
               "SPDXRef-Package-SPDXRef-cairo-1.2e.18.2e.6",
-              "SPDXRef-Package-SPDXRef-harfbuzz-14.2e.6.2e.0",
-              "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.0",
+              "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
+              "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
+              "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
               "SPDXRef-Package-SPDXRef-md4c-0.2e.6.2e.0",
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
-              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.0.2e.3",
-              "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+              "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
               "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-              "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
-              "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.0.5f.1",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
+              "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
               "SPDXRef-Compiler"
             ],
             "packages": [
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+                "name": "brotli",
+                "versionInfo": "1.2.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/brotli-1.2.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "7591babe56002fd1d796a33d695c3e8fb53605a244608fa37b03ec206f7b804e"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/brotli@1.2.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
+                "name": "dbus",
+                "versionInfo": "1.16.4",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "AFL-2.1 OR GPL-2.0-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/dbus-1.16.4.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "464f342103647ee30b766119eb2d21b2243a1401ac54ed9a5ae258f956e641c0"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/dbus@1.16.4",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
               {
                 "SPDXID": "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
                 "name": "libpng",
@@ -498,24 +554,47 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
                 "name": "glib",
-                "versionInfo": "2.90.1",
+                "versionInfo": "2.90.2",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "LGPL-2.1-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.2.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "3b0aaa12be31d6f764cdca91e2a75efe6f317eabba79a48bdf1467217a0ccbab"
+                    "checksumValue": "47cd058b8abc01f0833895f19872816790313c2a48891e21ef458c3566ab55b8"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/glib@2.90.1",
+                    "referenceLocator": "pkg:brew/glib@2.90.2",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
+                "name": "fontconfig",
+                "versionInfo": "2.18.4",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "HPND-sell-variant AND Unicode-3.0 AND MIT-Modern-Variant AND MIT AND LicenseRef-Homebrew-public-domain",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/fontconfig-2.18.4.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "32c90cd9ecef3b2f192bd2ca31c8cfa38d5e2a269768e9e81e49a1f5b84a41b4"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/fontconfig@2.18.4",
                     "referenceType": "purl"
                   }
                 ]
@@ -613,47 +692,70 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-harfbuzz-14.2e.6.2e.0",
-                "name": "harfbuzz",
-                "versionInfo": "14.6.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
+                "name": "icu4c@79",
+                "versionInfo": "79.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/harfbuzz-14.6.0.tahoe.bottle.tar.gz",
+                "licenseConcluded": "Unicode-3.0",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/icu4c%4079-79.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "38958915ce3b608419a3e9f5c1f87f1c97be753b1f39f058317824798d26f34d"
+                    "checksumValue": "e8776ada73e3c33e467cd8f6bbedb6f7d6936c25419c24086f764e681397f47b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/harfbuzz@14.6.0",
+                    "referenceLocator": "pkg:brew/icu4c%4079@79.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.0",
-                "name": "jpeg-turbo",
-                "versionInfo": "3.2.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
+                "name": "harfbuzz",
+                "versionInfo": "15.2.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "IJG AND Zlib AND BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/jpeg-turbo-3.2.0.tahoe.bottle.tar.gz",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/harfbuzz-15.2.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "3c7d19c475389bbb48a07f78f52473c8f49f458bd45b4453457cfec9c01601ed"
+                    "checksumValue": "9da46cbf7b2f1d60e3eddfdba6fc20a7dca1cd6103845dba0f8947ca6292e1a3"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/jpeg-turbo@3.2.0",
+                    "referenceLocator": "pkg:brew/harfbuzz@15.2.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
+                "name": "jpeg-turbo",
+                "versionInfo": "3.2.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "IJG AND Zlib AND BSD-3-Clause",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/jpeg-turbo-3.2.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "1bb37d07262582aba709ca3f07596fbdf0649606f690b6800e72c6e99af2f9dd"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/jpeg-turbo@3.2.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -682,70 +784,70 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
                 "name": "ca-certificates",
-                "versionInfo": "2026-09-25",
+                "versionInfo": "2026-11-05",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:81804ad8a70a7a8d2a0a964d106765ff88716b310decaeffb4b4895a3252186a",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "81804ad8a70a7a8d2a0a964d106765ff88716b310decaeffb4b4895a3252186a"
+                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-09-25",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.0.2e.3",
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
                 "name": "openssl@4",
-                "versionInfo": "4.0.3",
+                "versionInfo": "4.1.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.0.3.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "e596e1de7a23a2479968082dc230ad07de22c2ff31cf3ff7b307923d15fdfdcb"
+                    "checksumValue": "665a16d966b1a4542d1e9dd6022bba18468402ce6a82edd578a484de82a1429f"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/openssl%404@4.0.3",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.0",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
                 "name": "lz4",
-                "versionInfo": "1.10.0",
+                "versionInfo": "1.11.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-2-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.10.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.11.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "62eef88749aa17e5722eecc527fadab7bcc525375a5733f3da7507cabfd19b24"
+                    "checksumValue": "48d8c38df9412e0a3198698367f3afe9ada2c8055a77f5468cd59d85cb408f9a"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/lz4@1.10.0",
+                    "referenceLocator": "pkg:brew/lz4@1.11.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -774,47 +876,47 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "name": "zstd",
-                "versionInfo": "1.5.7_1",
+                "versionInfo": "1.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/zstd-1.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6"
+                    "checksumValue": "349623cbea2d97e70864ff9f5edea34d0e0eb5c9f9be39e0a9b9749cf7195e9b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/zstd@1.5.7_1",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.0.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
                 "name": "qtbase",
-                "versionInfo": "6.12.0_1",
+                "versionInfo": "6.12.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-3-Clause AND GFDL-1.3-no-invariants-only",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtbase-6.12.0_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtbase-6.12.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "4f6789a5aaa0cc5153ee3998749fee7dac76326cc40e4a91e4c8eb0151b3c6b2"
+                    "checksumValue": "355923685005230ab9d19d228dd1cd82c578a4cb44ab8da9a867a711cea95d7f"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qtbase@6.12.0_1",
+                    "referenceLocator": "pkg:brew/qtbase@6.12.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -834,181 +936,233 @@
             ],
             "relationships": [
               {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
+              },
+              {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-freetype-2.2e.15.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-xorgproto-2026.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-libx11-1.2e.8.2e.14",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-libxrender-0.2e.9.2e.13",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-cairo-1.2e.18.2e.6",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-harfbuzz-14.2e.6.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-md4c-0.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.0.2e.3",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.0.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtshadertools"
+                "relatedSpdxElement": "SPDXRef-Bottle-qtnetworkauth"
               },
               {
                 "spdxElementId": "SPDXRef-Compiler",
                 "relationshipType": "BUILD_TOOL_OF",
-                "relatedSpdxElement": "SPDXRef-Archive-qtshadertools-src"
+                "relatedSpdxElement": "SPDXRef-Archive-qtnetworkauth-src"
               }
             ]
           },
-          "path_exec_files": [
-            "bin/qsb"
-          ],
+          "path_exec_files": [],
           "all_files": [
-            ".brew/qtshadertools.rb",
+            ".brew/qtnetworkauth.rb",
             "INSTALL_RECEIPT.json",
-            "bin/qsb",
-            "include/QtShaderTools/QtShaderTools",
-            "include/QtShaderTools/QtShaderToolsDepends",
-            "include/QtShaderTools/QtShaderToolsVersion",
-            "include/QtShaderTools/qtshadertoolsexports.h",
-            "include/QtShaderTools/qtshadertoolsglobal.h",
-            "include/QtShaderTools/qtshadertoolsversion.h",
-            "lib/QtShaderTools.framework/QtShaderTools",
-            "lib/QtShaderTools.framework/Versions/A/Headers/6.12.0/QtShaderTools/private/qshaderrewriter_p.h",
-            "lib/QtShaderTools.framework/Versions/A/Headers/6.12.0/QtShaderTools/private/qspirvcompiler_p.h",
-            "lib/QtShaderTools.framework/Versions/A/Headers/6.12.0/QtShaderTools/private/qspirvshader_p.h",
-            "lib/QtShaderTools.framework/Versions/A/Headers/6.12.0/QtShaderTools/private/qspirvshaderremap_p.h",
-            "lib/QtShaderTools.framework/Versions/A/Headers/6.12.0/QtShaderTools/private/qtshadertoolsglobal_p.h",
-            "lib/QtShaderTools.framework/Versions/A/Headers/6.12.0/QtShaderTools/rhi/qshaderbaker.h",
-            "lib/QtShaderTools.framework/Versions/A/Headers/QtShaderTools",
-            "lib/QtShaderTools.framework/Versions/A/Headers/QtShaderToolsDepends",
-            "lib/QtShaderTools.framework/Versions/A/Headers/QtShaderToolsVersion",
-            "lib/QtShaderTools.framework/Versions/A/Headers/qtshadertoolsexports.h",
-            "lib/QtShaderTools.framework/Versions/A/Headers/qtshadertoolsglobal.h",
-            "lib/QtShaderTools.framework/Versions/A/Headers/qtshadertoolsversion.h",
-            "lib/QtShaderTools.framework/Versions/A/QtShaderTools",
-            "lib/QtShaderTools.framework/Versions/A/Resources/Info.plist",
-            "lib/QtShaderTools.framework/Versions/A/Resources/PrivacyInfo.xcprivacy",
-            "lib/QtShaderTools.framework/Versions/A/Resources/QtShaderTools.prl",
-            "lib/cmake/Qt6BuildInternals/StandaloneTests/QtShaderToolsTestsConfig.cmake",
-            "lib/cmake/Qt6ShaderTools/Qt6ShaderToolsAdditionalTargetInfo.cmake",
-            "lib/cmake/Qt6ShaderTools/Qt6ShaderToolsConfig.cmake",
-            "lib/cmake/Qt6ShaderTools/Qt6ShaderToolsConfigVersion.cmake",
-            "lib/cmake/Qt6ShaderTools/Qt6ShaderToolsConfigVersionImpl.cmake",
-            "lib/cmake/Qt6ShaderTools/Qt6ShaderToolsDependencies.cmake",
-            "lib/cmake/Qt6ShaderTools/Qt6ShaderToolsTargets-release.cmake",
-            "lib/cmake/Qt6ShaderTools/Qt6ShaderToolsTargets.cmake",
-            "lib/cmake/Qt6ShaderTools/Qt6ShaderToolsTargetsPrecheck.cmake",
-            "lib/cmake/Qt6ShaderTools/Qt6ShaderToolsVersionlessAliasTargets.cmake",
-            "lib/cmake/Qt6ShaderTools/Qt6ShaderToolsVersionlessTargets.cmake",
-            "lib/cmake/Qt6ShaderToolsPrivate/Qt6ShaderToolsPrivateAdditionalTargetInfo.cmake",
-            "lib/cmake/Qt6ShaderToolsPrivate/Qt6ShaderToolsPrivateConfig.cmake",
-            "lib/cmake/Qt6ShaderToolsPrivate/Qt6ShaderToolsPrivateConfigVersion.cmake",
-            "lib/cmake/Qt6ShaderToolsPrivate/Qt6ShaderToolsPrivateConfigVersionImpl.cmake",
-            "lib/cmake/Qt6ShaderToolsPrivate/Qt6ShaderToolsPrivateDependencies.cmake",
-            "lib/cmake/Qt6ShaderToolsPrivate/Qt6ShaderToolsPrivateTargets.cmake",
-            "lib/cmake/Qt6ShaderToolsPrivate/Qt6ShaderToolsPrivateTargetsPrecheck.cmake",
-            "lib/cmake/Qt6ShaderToolsPrivate/Qt6ShaderToolsPrivateVersionlessAliasTargets.cmake",
-            "lib/cmake/Qt6ShaderToolsPrivate/Qt6ShaderToolsPrivateVersionlessTargets.cmake",
-            "lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsMacros.cmake",
-            "lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsAdditionalTargetInfo.cmake",
-            "lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsConfig.cmake",
-            "lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsConfigVersion.cmake",
-            "lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsConfigVersionImpl.cmake",
-            "lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsDependencies.cmake",
-            "lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsTargets-release.cmake",
-            "lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsTargets.cmake",
-            "lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsTargetsPrecheck.cmake",
-            "lib/cmake/Qt6ShaderToolsTools/Qt6ShaderToolsToolsVersionlessTargets.cmake",
-            "lib/pkgconfig/Qt6ShaderTools.pc",
+            "include/QtNetworkAuth/QAbstractOAuth",
+            "include/QtNetworkAuth/QAbstractOAuth2",
+            "include/QtNetworkAuth/QAbstractOAuthReplyHandler",
+            "include/QtNetworkAuth/QOAuth1",
+            "include/QtNetworkAuth/QOAuth1Signature",
+            "include/QtNetworkAuth/QOAuth2AuthorizationCodeFlow",
+            "include/QtNetworkAuth/QOAuth2DeviceAuthorizationFlow",
+            "include/QtNetworkAuth/QOAuthHttpServerReplyHandler",
+            "include/QtNetworkAuth/QOAuthOobReplyHandler",
+            "include/QtNetworkAuth/QOAuthUriSchemeReplyHandler",
+            "include/QtNetworkAuth/QtNetworkAuth",
+            "include/QtNetworkAuth/QtNetworkAuthDepends",
+            "include/QtNetworkAuth/QtNetworkAuthVersion",
+            "include/QtNetworkAuth/qabstractoauth.h",
+            "include/QtNetworkAuth/qabstractoauth2.h",
+            "include/QtNetworkAuth/qabstractoauthreplyhandler.h",
+            "include/QtNetworkAuth/qoauth1.h",
+            "include/QtNetworkAuth/qoauth1signature.h",
+            "include/QtNetworkAuth/qoauth2authorizationcodeflow.h",
+            "include/QtNetworkAuth/qoauth2deviceauthorizationflow.h",
+            "include/QtNetworkAuth/qoauthglobal.h",
+            "include/QtNetworkAuth/qoauthhttpserverreplyhandler.h",
+            "include/QtNetworkAuth/qoauthoobreplyhandler.h",
+            "include/QtNetworkAuth/qoauthurischemereplyhandler.h",
+            "include/QtNetworkAuth/qtnetworkauth-config.h",
+            "include/QtNetworkAuth/qtnetworkauthversion.h",
+            "lib/QtNetworkAuth.framework/QtNetworkAuth",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/6.12.1/QtNetworkAuth/private/qabstractoauth2_p.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/6.12.1/QtNetworkAuth/private/qabstractoauth_p.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/6.12.1/QtNetworkAuth/private/qabstractoauthreplyhandler_p.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/6.12.1/QtNetworkAuth/private/qoauth1_p.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/6.12.1/QtNetworkAuth/private/qoauth1signature_p.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/6.12.1/QtNetworkAuth/private/qoauth2authorizationcodeflow_p.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/6.12.1/QtNetworkAuth/private/qoauth2deviceauthorizationflow_p.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/6.12.1/QtNetworkAuth/private/qoauthhttpserverreplyhandler_p.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/6.12.1/QtNetworkAuth/private/qoauthoobreplyhandler_p.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/6.12.1/QtNetworkAuth/private/qoauthurischemereplyhandler_p.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/6.12.1/QtNetworkAuth/private/qtnetworkauth-config_p.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/QAbstractOAuth",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/QAbstractOAuth2",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/QAbstractOAuthReplyHandler",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/QOAuth1",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/QOAuth1Signature",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/QOAuth2AuthorizationCodeFlow",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/QOAuth2DeviceAuthorizationFlow",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/QOAuthHttpServerReplyHandler",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/QOAuthOobReplyHandler",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/QOAuthUriSchemeReplyHandler",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/QtNetworkAuth",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/QtNetworkAuthDepends",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/QtNetworkAuthVersion",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/qabstractoauth.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/qabstractoauth2.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/qabstractoauthreplyhandler.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/qoauth1.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/qoauth1signature.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/qoauth2authorizationcodeflow.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/qoauth2deviceauthorizationflow.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/qoauthglobal.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/qoauthhttpserverreplyhandler.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/qoauthoobreplyhandler.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/qoauthurischemereplyhandler.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/qtnetworkauth-config.h",
+            "lib/QtNetworkAuth.framework/Versions/A/Headers/qtnetworkauthversion.h",
+            "lib/QtNetworkAuth.framework/Versions/A/QtNetworkAuth",
+            "lib/QtNetworkAuth.framework/Versions/A/Resources/Info.plist",
+            "lib/QtNetworkAuth.framework/Versions/A/Resources/PrivacyInfo.xcprivacy",
+            "lib/QtNetworkAuth.framework/Versions/A/Resources/QtNetworkAuth.prl",
+            "lib/cmake/Qt6BuildInternals/StandaloneTests/QtNetworkAuthTestsConfig.cmake",
+            "lib/cmake/Qt6NetworkAuth/Qt6NetworkAuthAdditionalTargetInfo.cmake",
+            "lib/cmake/Qt6NetworkAuth/Qt6NetworkAuthConfig.cmake",
+            "lib/cmake/Qt6NetworkAuth/Qt6NetworkAuthConfigVersion.cmake",
+            "lib/cmake/Qt6NetworkAuth/Qt6NetworkAuthConfigVersionImpl.cmake",
+            "lib/cmake/Qt6NetworkAuth/Qt6NetworkAuthDependencies.cmake",
+            "lib/cmake/Qt6NetworkAuth/Qt6NetworkAuthTargets-release.cmake",
+            "lib/cmake/Qt6NetworkAuth/Qt6NetworkAuthTargets.cmake",
+            "lib/cmake/Qt6NetworkAuth/Qt6NetworkAuthTargetsPrecheck.cmake",
+            "lib/cmake/Qt6NetworkAuth/Qt6NetworkAuthVersionlessAliasTargets.cmake",
+            "lib/cmake/Qt6NetworkAuth/Qt6NetworkAuthVersionlessTargets.cmake",
+            "lib/cmake/Qt6NetworkAuthPrivate/Qt6NetworkAuthPrivateAdditionalTargetInfo.cmake",
+            "lib/cmake/Qt6NetworkAuthPrivate/Qt6NetworkAuthPrivateConfig.cmake",
+            "lib/cmake/Qt6NetworkAuthPrivate/Qt6NetworkAuthPrivateConfigVersion.cmake",
+            "lib/cmake/Qt6NetworkAuthPrivate/Qt6NetworkAuthPrivateConfigVersionImpl.cmake",
+            "lib/cmake/Qt6NetworkAuthPrivate/Qt6NetworkAuthPrivateDependencies.cmake",
+            "lib/cmake/Qt6NetworkAuthPrivate/Qt6NetworkAuthPrivateTargets.cmake",
+            "lib/cmake/Qt6NetworkAuthPrivate/Qt6NetworkAuthPrivateTargetsPrecheck.cmake",
+            "lib/cmake/Qt6NetworkAuthPrivate/Qt6NetworkAuthPrivateVersionlessAliasTargets.cmake",
+            "lib/cmake/Qt6NetworkAuthPrivate/Qt6NetworkAuthPrivateVersionlessTargets.cmake",
+            "lib/pkgconfig/Qt6NetworkAuth.pc",
             "sbom.spdx.json",
-            "share/qt/metatypes/qt6shadertools_metatypes.json",
-            "share/qt/mkspecs/modules/qt_lib_shadertools.pri",
-            "share/qt/mkspecs/modules/qt_lib_shadertools_private.pri",
-            "share/qt/modules/ShaderTools.json",
-            "share/qt/sbom/qtshadertools-6.12.0.spdx"
+            "share/qt/metatypes/qt6networkauth_metatypes.json",
+            "share/qt/mkspecs/modules/qt_lib_networkauth.pri",
+            "share/qt/mkspecs/modules/qt_lib_networkauth_private.pri",
+            "share/qt/modules/NetworkAuth.json",
+            "share/qt/sbom/qtnetworkauth-6.12.1.spdx"
           ],
-          "installed_size": 6222785
+          "installed_size": 562206
         }
       }
     }

@@ -1,0 +1,1350 @@
+{
+  "qtconnectivity": {
+    "formula": {
+      "name": "qtconnectivity",
+      "pkg_version": "6.12.1",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/q/qtconnectivity.rb",
+      "tap_git_path": "Formula/q/qtconnectivity.rb",
+      "tap_git_revision": "351c942a520ebdf1d57a2d351ccffe367d9cc81b",
+      "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
+      "desc": "Provides access to Bluetooth hardware",
+      "license": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause",
+      "homepage": "https://www.qt.io/"
+    },
+    "bottle": {
+      "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
+      "cellar": "any",
+      "rebuild": 0,
+      "date": "2026-11-30T16:51:49Z",
+      "tags": {
+        "tahoe": {
+          "filename": "qtconnectivity-6.12.1.tahoe.bottle.tar.gz",
+          "local_filename": "qtconnectivity--6.12.1.tahoe.bottle.tar.gz",
+          "sha256": "b7dc28c0a2259214dfa9fd6b5d3cb81846a790076cdae8fd2948db892f59a4c5",
+          "tab": {
+            "homebrew_version": "7.0.18",
+            "changed_files": [],
+            "linkage_files": [
+              "lib/QtBluetooth.framework/Versions/A/QtBluetooth",
+              "lib/QtNfc.framework/Versions/A/QtNfc"
+            ],
+            "binary_relocation_files": [],
+            "source_modified_time": 1794865622,
+            "compiler": "clang",
+            "runtime_dependencies": [
+              {
+                "full_name": "brotli",
+                "version": "1.2.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.2.1",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "dbus",
+                "version": "1.16.4",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.16.4",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "double-conversion",
+                "version": "3.4.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "3.4.0",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libpng",
+                "version": "1.6.59",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.6.59",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "freetype",
+                "version": "2.15.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "2.15.0",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "pcre2",
+                "version": "10.49",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "10.49",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "json-c",
+                "version": "0.19",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "0.19",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libunistring",
+                "version": "1.5",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.5",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "gettext",
+                "version": "1.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.0",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "glib",
+                "version": "2.90.2",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "2.90.2",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "fontconfig",
+                "version": "2.18.4",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "2.18.4",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "xorgproto",
+                "version": "2026.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "2026.1",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxau",
+                "version": "1.0.12",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.0.12",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxdmcp",
+                "version": "1.1.5",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.1.5",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxcb",
+                "version": "1.17.0",
+                "revision": 0,
+                "bottle_rebuild": 1,
+                "pkg_version": "1.17.0",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libx11",
+                "version": "1.8.14",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.8.14",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxext",
+                "version": "1.3.7",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.3.7",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libxrender",
+                "version": "0.9.13",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "0.9.13",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "lzo",
+                "version": "2.10",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "2.10",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "pixman",
+                "version": "0.46.4",
+                "revision": 0,
+                "bottle_rebuild": 1,
+                "pkg_version": "0.46.4",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "cairo",
+                "version": "1.18.6",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.18.6",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "graphite2",
+                "version": "1.3.15",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.3.15",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "icu4c@79",
+                "version": "79.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "79.1",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "harfbuzz",
+                "version": "15.2.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "15.2.0",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "jpeg-turbo",
+                "version": "3.2.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "3.2.1",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libb2",
+                "version": "0.98.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "0.98.1",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "md4c",
+                "version": "0.6.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "0.6.0",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "ca-certificates",
+                "version": "2026-11-05",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "2026-11-05",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "openssl@4",
+                "version": "4.1.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "4.1.0",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "lz4",
+                "version": "1.11.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.11.1",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "xz",
+                "version": "5.8.4",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "5.8.4",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "zstd",
+                "version": "1.6.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.6.0",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "qtbase",
+                "version": "6.12.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "6.12.1",
+                "declared_directly": true,
+                "compatibility_version": 2
+              }
+            ],
+            "arch": "x86_64",
+            "built_on": {
+              "os": "Macintosh",
+              "os_version": "macOS 26.6",
+              "cpu_family": "ivybridge",
+              "xcode": "26.6",
+              "clt": "26.6.0.0.1781586589",
+              "preferred_perl": "5.34"
+            }
+          },
+          "binary_relocation_diagnostics": [],
+          "sbom": {
+            "documentDescribes": [
+              "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+              "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
+              "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
+              "SPDXRef-Package-SPDXRef-freetype-2.2e.15.2e.0",
+              "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+              "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
+              "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
+              "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
+              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+              "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
+              "SPDXRef-Package-SPDXRef-xorgproto-2026.2e.1",
+              "SPDXRef-Package-SPDXRef-libx11-1.2e.8.2e.14",
+              "SPDXRef-Package-SPDXRef-libxrender-0.2e.9.2e.13",
+              "SPDXRef-Package-SPDXRef-cairo-1.2e.18.2e.6",
+              "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
+              "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
+              "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
+              "SPDXRef-Package-SPDXRef-md4c-0.2e.6.2e.0",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+              "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
+              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
+              "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
+              "SPDXRef-Compiler"
+            ],
+            "packages": [
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+                "name": "brotli",
+                "versionInfo": "1.2.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/brotli-1.2.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "7591babe56002fd1d796a33d695c3e8fb53605a244608fa37b03ec206f7b804e"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/brotli@1.2.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
+                "name": "dbus",
+                "versionInfo": "1.16.4",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "AFL-2.1 OR GPL-2.0-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/dbus-1.16.4.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "464f342103647ee30b766119eb2d21b2243a1401ac54ed9a5ae258f956e641c0"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/dbus@1.16.4",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
+                "name": "libpng",
+                "versionInfo": "1.6.59",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "libpng-2.0",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libpng-1.6.59.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "983550222f14d7db234a39119dc66c0de74d9b79b74f83ecf4b81a6b694d40de"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libpng@1.6.59",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-freetype-2.2e.15.2e.0",
+                "name": "freetype",
+                "versionInfo": "2.15.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "FTL",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/freetype-2.15.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "df5ad00e9d611b80d19df81741a935c2d9bceef6feb79b4c322dda96507d5d36"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/freetype@2.15.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+                "name": "pcre2",
+                "versionInfo": "10.49",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-3-Clause",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/pcre2-10.49.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "7fe75e3ba297623163ee0e3a262e417d0eb36342f6cda4135ede90412ff03040"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/pcre2@10.49",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
+                "name": "json-c",
+                "versionInfo": "0.19",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/json-c-0.19.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "188833fbe1b5b869c90375609885592f87f0ac77580a512e266e9b426cf0a154"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/json-c@0.19",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
+                "name": "libunistring",
+                "versionInfo": "1.5",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libunistring-1.5.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "9914a8c6c3e193c9f0b20df1d04a32f25d247f0cb62fd1501abf321e1d1d7757"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libunistring@1.5",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
+                "name": "gettext",
+                "versionInfo": "1.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-3.0-or-later AND LGPL-2.1-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/gettext-1.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "fe9d5337ff31e4f40b827b3463bd3fdc61b8f377277769f71e93baad0443bc96"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/gettext@1.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+                "name": "glib",
+                "versionInfo": "2.90.2",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.1-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.2.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "47cd058b8abc01f0833895f19872816790313c2a48891e21ef458c3566ab55b8"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/glib@2.90.2",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
+                "name": "fontconfig",
+                "versionInfo": "2.18.4",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "HPND-sell-variant AND Unicode-3.0 AND MIT-Modern-Variant AND MIT AND LicenseRef-Homebrew-public-domain",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/fontconfig-2.18.4.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "32c90cd9ecef3b2f192bd2ca31c8cfa38d5e2a269768e9e81e49a1f5b84a41b4"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/fontconfig@2.18.4",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-xorgproto-2026.2e.1",
+                "name": "xorgproto",
+                "versionInfo": "2026.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xorgproto-2026.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "5286465a0d9c7954041bcec0ebee5641b6c8018b3f679eaa8595b029a44c2af9"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/xorgproto@2026.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libx11-1.2e.8.2e.14",
+                "name": "libx11",
+                "versionInfo": "1.8.14",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libx11-1.8.14.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "c6d26e6032e1a786e706b9c8679d0592276fd0a3007caadf760498808e1f0163"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libx11@1.8.14",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libxrender-0.2e.9.2e.13",
+                "name": "libxrender",
+                "versionInfo": "0.9.13",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libxrender-0.9.13.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "aebc979e80b79b0064a432ebeea298ceec187e5df77855f413e6fcb51571b769"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libxrender@0.9.13",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-cairo-1.2e.18.2e.6",
+                "name": "cairo",
+                "versionInfo": "1.18.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.1-only OR MPL-1.1",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/cairo-1.18.6.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "82e98b7ba1ba8aadca23d85b6ee4aaec38273d61c453dba9ad3905675cfb2a84"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/cairo@1.18.6",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
+                "name": "icu4c@79",
+                "versionInfo": "79.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Unicode-3.0",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/icu4c%4079-79.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "e8776ada73e3c33e467cd8f6bbedb6f7d6936c25419c24086f764e681397f47b"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/icu4c%4079@79.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
+                "name": "harfbuzz",
+                "versionInfo": "15.2.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/harfbuzz-15.2.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "9da46cbf7b2f1d60e3eddfdba6fc20a7dca1cd6103845dba0f8947ca6292e1a3"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/harfbuzz@15.2.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
+                "name": "jpeg-turbo",
+                "versionInfo": "3.2.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "IJG AND Zlib AND BSD-3-Clause",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/jpeg-turbo-3.2.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "1bb37d07262582aba709ca3f07596fbdf0649606f690b6800e72c6e99af2f9dd"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/jpeg-turbo@3.2.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-md4c-0.2e.6.2e.0",
+                "name": "md4c",
+                "versionInfo": "0.6.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/md4c-0.6.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "7eee913872dd63d67f6662053fdfa26bfb96516b768cace41d21d37ea37ddfe3"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/md4c@0.6.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+                "name": "ca-certificates",
+                "versionInfo": "2026-11-05",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MPL-2.0",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "name": "openssl@4",
+                "versionInfo": "4.1.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Apache-2.0",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "665a16d966b1a4542d1e9dd6022bba18468402ce6a82edd578a484de82a1429f"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
+                "name": "lz4",
+                "versionInfo": "1.11.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "BSD-2-Clause",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.11.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "48d8c38df9412e0a3198698367f3afe9ada2c8055a77f5468cd59d85cb408f9a"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/lz4@1.11.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "name": "xz",
+                "versionInfo": "5.8.4",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "0BSD AND GPL-2.0-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.4.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "54a648c4197b0299ee2d37527ca6a23447abe65342f8f8c0ed68e154f4593b0f"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/xz@5.8.4",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
+                "name": "zstd",
+                "versionInfo": "1.6.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/zstd-1.6.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "349623cbea2d97e70864ff9f5edea34d0e0eb5c9f9be39e0a9b9749cf7195e9b"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
+                "name": "qtbase",
+                "versionInfo": "6.12.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-3-Clause AND GFDL-1.3-no-invariants-only",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtbase-6.12.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "355923685005230ab9d19d228dd1cd82c578a4cb44ab8da9a867a711cea95d7f"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/qtbase@6.12.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Compiler",
+                "name": "clang",
+                "versionInfo": "26.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "NOASSERTION",
+                "copyrightText": "NOASSERTION",
+                "downloadLocation": "NOASSERTION",
+                "checksums": [],
+                "externalRefs": []
+              }
+            ],
+            "relationships": [
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-freetype-2.2e.15.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-xorgproto-2026.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libx11-1.2e.8.2e.14",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libxrender-0.2e.9.2e.13",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-cairo-1.2e.18.2e.6",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-md4c-0.2e.6.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtconnectivity"
+              },
+              {
+                "spdxElementId": "SPDXRef-Compiler",
+                "relationshipType": "BUILD_TOOL_OF",
+                "relatedSpdxElement": "SPDXRef-Archive-qtconnectivity-src"
+              }
+            ]
+          },
+          "path_exec_files": [],
+          "all_files": [
+            ".brew/qtconnectivity.rb",
+            "INSTALL_RECEIPT.json",
+            "include/QtBluetooth/QBluetoothAddress",
+            "include/QtBluetooth/QBluetoothDeviceDiscoveryAgent",
+            "include/QtBluetooth/QBluetoothDeviceInfo",
+            "include/QtBluetooth/QBluetoothHostInfo",
+            "include/QtBluetooth/QBluetoothLocalDevice",
+            "include/QtBluetooth/QBluetoothServer",
+            "include/QtBluetooth/QBluetoothServiceDiscoveryAgent",
+            "include/QtBluetooth/QBluetoothServiceInfo",
+            "include/QtBluetooth/QBluetoothSocket",
+            "include/QtBluetooth/QBluetoothUuid",
+            "include/QtBluetooth/QLowEnergyAdvertisingData",
+            "include/QtBluetooth/QLowEnergyAdvertisingParameters",
+            "include/QtBluetooth/QLowEnergyCharacteristic",
+            "include/QtBluetooth/QLowEnergyCharacteristicData",
+            "include/QtBluetooth/QLowEnergyConnectionParameters",
+            "include/QtBluetooth/QLowEnergyController",
+            "include/QtBluetooth/QLowEnergyDescriptor",
+            "include/QtBluetooth/QLowEnergyDescriptorData",
+            "include/QtBluetooth/QLowEnergyHandle",
+            "include/QtBluetooth/QLowEnergyService",
+            "include/QtBluetooth/QLowEnergyServiceData",
+            "include/QtBluetooth/QtBluetooth",
+            "include/QtBluetooth/QtBluetoothDepends",
+            "include/QtBluetooth/QtBluetoothVersion",
+            "include/QtBluetooth/qbluetooth.h",
+            "include/QtBluetooth/qbluetoothaddress.h",
+            "include/QtBluetooth/qbluetoothdevicediscoveryagent.h",
+            "include/QtBluetooth/qbluetoothdeviceinfo.h",
+            "include/QtBluetooth/qbluetoothhostinfo.h",
+            "include/QtBluetooth/qbluetoothlocaldevice.h",
+            "include/QtBluetooth/qbluetoothserver.h",
+            "include/QtBluetooth/qbluetoothservicediscoveryagent.h",
+            "include/QtBluetooth/qbluetoothserviceinfo.h",
+            "include/QtBluetooth/qbluetoothsocket.h",
+            "include/QtBluetooth/qbluetoothuuid.h",
+            "include/QtBluetooth/qlowenergyadvertisingdata.h",
+            "include/QtBluetooth/qlowenergyadvertisingparameters.h",
+            "include/QtBluetooth/qlowenergycharacteristic.h",
+            "include/QtBluetooth/qlowenergycharacteristicdata.h",
+            "include/QtBluetooth/qlowenergyconnectionparameters.h",
+            "include/QtBluetooth/qlowenergycontroller.h",
+            "include/QtBluetooth/qlowenergydescriptor.h",
+            "include/QtBluetooth/qlowenergydescriptordata.h",
+            "include/QtBluetooth/qlowenergyservice.h",
+            "include/QtBluetooth/qlowenergyservicedata.h",
+            "include/QtBluetooth/qtbluetooth-config.h",
+            "include/QtBluetooth/qtbluetoothexports.h",
+            "include/QtBluetooth/qtbluetoothglobal.h",
+            "include/QtBluetooth/qtbluetoothversion.h",
+            "include/QtConnectivity/6.12.1/QtConnectivity/private/qtconnectivity-config_p.h",
+            "include/QtConnectivity/QtConnectivity",
+            "include/QtConnectivity/QtConnectivityDepends",
+            "include/QtConnectivity/QtConnectivityVersion",
+            "include/QtConnectivity/qtconnectivity-config.h",
+            "include/QtConnectivity/qtconnectivityversion.h",
+            "include/QtNfc/QNdefFilter",
+            "include/QtNfc/QNdefMessage",
+            "include/QtNfc/QNdefNfcIconRecord",
+            "include/QtNfc/QNdefNfcSmartPosterRecord",
+            "include/QtNfc/QNdefNfcTextRecord",
+            "include/QtNfc/QNdefNfcUriRecord",
+            "include/QtNfc/QNdefRecord",
+            "include/QtNfc/QNearFieldManager",
+            "include/QtNfc/QNearFieldTarget",
+            "include/QtNfc/QtNfc",
+            "include/QtNfc/QtNfcDepends",
+            "include/QtNfc/QtNfcVersion",
+            "include/QtNfc/qndeffilter.h",
+            "include/QtNfc/qndefmessage.h",
+            "include/QtNfc/qndefnfcsmartposterrecord.h",
+            "include/QtNfc/qndefnfctextrecord.h",
+            "include/QtNfc/qndefnfcurirecord.h",
+            "include/QtNfc/qndefrecord.h",
+            "include/QtNfc/qnearfieldmanager.h",
+            "include/QtNfc/qnearfieldtarget.h",
+            "include/QtNfc/qtnfc-config.h",
+            "include/QtNfc/qtnfcexports.h",
+            "include/QtNfc/qtnfcglobal.h",
+            "include/QtNfc/qtnfcversion.h",
+            "lib/QtBluetooth.framework/QtBluetooth",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btcentralmanager_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btconnectionmonitor_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btdelegates_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btdeviceinquiry_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btdevicepair_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btgcdtimer_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btl2capchannel_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btledeviceinquiry_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btnotifier_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btperipheralmanager_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btraii_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btrfcommchannel_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btsdpinquiry_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btservicerecord_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btsocketlistener_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/btutility_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/lecmaccalculator_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qbluetoothdevicediscoveryagent_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qbluetoothdeviceinfo_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qbluetoothhostinfo_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qbluetoothlocaldevice_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qbluetoothserver_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qbluetoothservicediscoveryagent_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qbluetoothserviceinfo_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qbluetoothsocket_macos_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qbluetoothsocketbase_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qlowenergycontroller_darwin_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qlowenergycontrollerbase_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qlowenergyserviceprivate_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qprivatelinearbuffer_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qtbluetooth-config_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/qtbluetoothglobal_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/6.12.1/QtBluetooth/private/uistrings_p.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QBluetoothAddress",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QBluetoothDeviceDiscoveryAgent",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QBluetoothDeviceInfo",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QBluetoothHostInfo",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QBluetoothLocalDevice",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QBluetoothServer",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QBluetoothServiceDiscoveryAgent",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QBluetoothServiceInfo",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QBluetoothSocket",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QBluetoothUuid",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QLowEnergyAdvertisingData",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QLowEnergyAdvertisingParameters",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QLowEnergyCharacteristic",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QLowEnergyCharacteristicData",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QLowEnergyConnectionParameters",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QLowEnergyController",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QLowEnergyDescriptor",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QLowEnergyDescriptorData",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QLowEnergyHandle",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QLowEnergyService",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QLowEnergyServiceData",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QtBluetooth",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QtBluetoothDepends",
+            "lib/QtBluetooth.framework/Versions/A/Headers/QtBluetoothVersion",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qbluetooth.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qbluetoothaddress.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qbluetoothdevicediscoveryagent.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qbluetoothdeviceinfo.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qbluetoothhostinfo.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qbluetoothlocaldevice.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qbluetoothserver.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qbluetoothservicediscoveryagent.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qbluetoothserviceinfo.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qbluetoothsocket.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qbluetoothuuid.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qlowenergyadvertisingdata.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qlowenergyadvertisingparameters.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qlowenergycharacteristic.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qlowenergycharacteristicdata.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qlowenergyconnectionparameters.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qlowenergycontroller.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qlowenergydescriptor.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qlowenergydescriptordata.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qlowenergyservice.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qlowenergyservicedata.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qtbluetooth-config.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qtbluetoothexports.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qtbluetoothglobal.h",
+            "lib/QtBluetooth.framework/Versions/A/Headers/qtbluetoothversion.h",
+            "lib/QtBluetooth.framework/Versions/A/QtBluetooth",
+            "lib/QtBluetooth.framework/Versions/A/Resources/Info.plist",
+            "lib/QtBluetooth.framework/Versions/A/Resources/PrivacyInfo.xcprivacy",
+            "lib/QtBluetooth.framework/Versions/A/Resources/QtBluetooth.prl",
+            "lib/QtNfc.framework/QtNfc",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qapduutils_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qndefaccessfsm_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qndefnfcsmartposterrecord_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qndefrecord_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qnearfieldmanager_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qnearfieldmanager_pcsc_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qnearfieldtarget_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qnearfieldtarget_pcsc_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qnfctagtype4ndeffsm_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qpcsc_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qpcsccard_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qpcscmanager_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qpcscslot_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qtnfc-config_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/6.12.1/QtNfc/private/qtnfcglobal_p.h",
+            "lib/QtNfc.framework/Versions/A/Headers/QNdefFilter",
+            "lib/QtNfc.framework/Versions/A/Headers/QNdefMessage",
+            "lib/QtNfc.framework/Versions/A/Headers/QNdefNfcIconRecord",
+            "lib/QtNfc.framework/Versions/A/Headers/QNdefNfcSmartPosterRecord",
+            "lib/QtNfc.framework/Versions/A/Headers/QNdefNfcTextRecord",
+            "lib/QtNfc.framework/Versions/A/Headers/QNdefNfcUriRecord",
+            "lib/QtNfc.framework/Versions/A/Headers/QNdefRecord",
+            "lib/QtNfc.framework/Versions/A/Headers/QNearFieldManager",
+            "lib/QtNfc.framework/Versions/A/Headers/QNearFieldTarget",
+            "lib/QtNfc.framework/Versions/A/Headers/QtNfc",
+            "lib/QtNfc.framework/Versions/A/Headers/QtNfcDepends",
+            "lib/QtNfc.framework/Versions/A/Headers/QtNfcVersion",
+            "lib/QtNfc.framework/Versions/A/Headers/qndeffilter.h",
+            "lib/QtNfc.framework/Versions/A/Headers/qndefmessage.h",
+            "lib/QtNfc.framework/Versions/A/Headers/qndefnfcsmartposterrecord.h",
+            "lib/QtNfc.framework/Versions/A/Headers/qndefnfctextrecord.h",
+            "lib/QtNfc.framework/Versions/A/Headers/qndefnfcurirecord.h",
+            "lib/QtNfc.framework/Versions/A/Headers/qndefrecord.h",
+            "lib/QtNfc.framework/Versions/A/Headers/qnearfieldmanager.h",
+            "lib/QtNfc.framework/Versions/A/Headers/qnearfieldtarget.h",
+            "lib/QtNfc.framework/Versions/A/Headers/qtnfc-config.h",
+            "lib/QtNfc.framework/Versions/A/Headers/qtnfcexports.h",
+            "lib/QtNfc.framework/Versions/A/Headers/qtnfcglobal.h",
+            "lib/QtNfc.framework/Versions/A/Headers/qtnfcversion.h",
+            "lib/QtNfc.framework/Versions/A/QtNfc",
+            "lib/QtNfc.framework/Versions/A/Resources/Info.plist",
+            "lib/QtNfc.framework/Versions/A/Resources/PrivacyInfo.xcprivacy",
+            "lib/QtNfc.framework/Versions/A/Resources/QtNfc.prl",
+            "lib/cmake/Qt6/FindBlueZ.cmake",
+            "lib/cmake/Qt6/FindPCSCLITE.cmake",
+            "lib/cmake/Qt6Bluetooth/Qt6BluetoothAdditionalTargetInfo.cmake",
+            "lib/cmake/Qt6Bluetooth/Qt6BluetoothConfig.cmake",
+            "lib/cmake/Qt6Bluetooth/Qt6BluetoothConfigVersion.cmake",
+            "lib/cmake/Qt6Bluetooth/Qt6BluetoothConfigVersionImpl.cmake",
+            "lib/cmake/Qt6Bluetooth/Qt6BluetoothDependencies.cmake",
+            "lib/cmake/Qt6Bluetooth/Qt6BluetoothTargets-release.cmake",
+            "lib/cmake/Qt6Bluetooth/Qt6BluetoothTargets.cmake",
+            "lib/cmake/Qt6Bluetooth/Qt6BluetoothTargetsPrecheck.cmake",
+            "lib/cmake/Qt6Bluetooth/Qt6BluetoothVersionlessAliasTargets.cmake",
+            "lib/cmake/Qt6Bluetooth/Qt6BluetoothVersionlessTargets.cmake",
+            "lib/cmake/Qt6BluetoothPrivate/Qt6BluetoothPrivateAdditionalTargetInfo.cmake",
+            "lib/cmake/Qt6BluetoothPrivate/Qt6BluetoothPrivateConfig.cmake",
+            "lib/cmake/Qt6BluetoothPrivate/Qt6BluetoothPrivateConfigVersion.cmake",
+            "lib/cmake/Qt6BluetoothPrivate/Qt6BluetoothPrivateConfigVersionImpl.cmake",
+            "lib/cmake/Qt6BluetoothPrivate/Qt6BluetoothPrivateDependencies.cmake",
+            "lib/cmake/Qt6BluetoothPrivate/Qt6BluetoothPrivateTargets.cmake",
+            "lib/cmake/Qt6BluetoothPrivate/Qt6BluetoothPrivateTargetsPrecheck.cmake",
+            "lib/cmake/Qt6BluetoothPrivate/Qt6BluetoothPrivateVersionlessAliasTargets.cmake",
+            "lib/cmake/Qt6BluetoothPrivate/Qt6BluetoothPrivateVersionlessTargets.cmake",
+            "lib/cmake/Qt6BuildInternals/StandaloneTests/QtConnectivityTestsConfig.cmake",
+            "lib/cmake/Qt6Connectivity/Qt6ConnectivityAdditionalTargetInfo.cmake",
+            "lib/cmake/Qt6Connectivity/Qt6ConnectivityConfig.cmake",
+            "lib/cmake/Qt6Connectivity/Qt6ConnectivityConfigVersion.cmake",
+            "lib/cmake/Qt6Connectivity/Qt6ConnectivityConfigVersionImpl.cmake",
+            "lib/cmake/Qt6Connectivity/Qt6ConnectivityExtraProperties.cmake",
+            "lib/cmake/Qt6Connectivity/Qt6ConnectivityTargets.cmake",
+            "lib/cmake/Qt6Connectivity/Qt6ConnectivityTargetsPrecheck.cmake",
+            "lib/cmake/Qt6Connectivity/Qt6ConnectivityVersionlessAliasTargets.cmake",
+            "lib/cmake/Qt6Connectivity/Qt6ConnectivityVersionlessTargets.cmake",
+            "lib/cmake/Qt6Nfc/Qt6NfcAdditionalTargetInfo.cmake",
+            "lib/cmake/Qt6Nfc/Qt6NfcConfig.cmake",
+            "lib/cmake/Qt6Nfc/Qt6NfcConfigVersion.cmake",
+            "lib/cmake/Qt6Nfc/Qt6NfcConfigVersionImpl.cmake",
+            "lib/cmake/Qt6Nfc/Qt6NfcDependencies.cmake",
+            "lib/cmake/Qt6Nfc/Qt6NfcTargets-release.cmake",
+            "lib/cmake/Qt6Nfc/Qt6NfcTargets.cmake",
+            "lib/cmake/Qt6Nfc/Qt6NfcTargetsPrecheck.cmake",
+            "lib/cmake/Qt6Nfc/Qt6NfcVersionlessAliasTargets.cmake",
+            "lib/cmake/Qt6Nfc/Qt6NfcVersionlessTargets.cmake",
+            "lib/cmake/Qt6NfcPrivate/Qt6NfcPrivateAdditionalTargetInfo.cmake",
+            "lib/cmake/Qt6NfcPrivate/Qt6NfcPrivateConfig.cmake",
+            "lib/cmake/Qt6NfcPrivate/Qt6NfcPrivateConfigVersion.cmake",
+            "lib/cmake/Qt6NfcPrivate/Qt6NfcPrivateConfigVersionImpl.cmake",
+            "lib/cmake/Qt6NfcPrivate/Qt6NfcPrivateDependencies.cmake",
+            "lib/cmake/Qt6NfcPrivate/Qt6NfcPrivateTargets.cmake",
+            "lib/cmake/Qt6NfcPrivate/Qt6NfcPrivateTargetsPrecheck.cmake",
+            "lib/cmake/Qt6NfcPrivate/Qt6NfcPrivateVersionlessAliasTargets.cmake",
+            "lib/cmake/Qt6NfcPrivate/Qt6NfcPrivateVersionlessTargets.cmake",
+            "lib/pkgconfig/Qt6Bluetooth.pc",
+            "lib/pkgconfig/Qt6Nfc.pc",
+            "sbom.spdx.json",
+            "share/qt/metatypes/qt6bluetooth_metatypes.json",
+            "share/qt/metatypes/qt6nfc_metatypes.json",
+            "share/qt/mkspecs/modules/qt_lib_bluetooth.pri",
+            "share/qt/mkspecs/modules/qt_lib_bluetooth_private.pri",
+            "share/qt/mkspecs/modules/qt_lib_connectivity_private.pri",
+            "share/qt/mkspecs/modules/qt_lib_nfc.pri",
+            "share/qt/mkspecs/modules/qt_lib_nfc_private.pri",
+            "share/qt/modules/Bluetooth.json",
+            "share/qt/modules/Connectivity.json",
+            "share/qt/modules/Nfc.json",
+            "share/qt/sbom/qtconnectivity-6.12.1.spdx"
+          ],
+          "installed_size": 1666967
+        }
+      }
+    }
+  }
+}
