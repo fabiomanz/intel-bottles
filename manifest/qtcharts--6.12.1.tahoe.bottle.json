@@ -2,10 +2,10 @@
   "qtcharts": {
     "formula": {
       "name": "qtcharts",
-      "pkg_version": "6.12.0_1",
+      "pkg_version": "6.12.1",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/q/qtcharts.rb",
       "tap_git_path": "Formula/q/qtcharts.rb",
-      "tap_git_revision": "6c68ff7bc7c96bfecbbb73ed9eaf4bcc77900b2f",
+      "tap_git_revision": "71b3874458a68685b5d14fdf77ee072dccd1edfb",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "UI Components for displaying visually pleasing charts",
       "license": "GPL-3.0-only AND BSD-3-Clause",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-10-19T13:07:55Z",
+      "date": "2026-11-30T18:31:40Z",
       "tags": {
         "tahoe": {
-          "filename": "qtcharts-6.12.0_1.tahoe.bottle.tar.gz",
-          "local_filename": "qtcharts--6.12.0_1.tahoe.bottle.tar.gz",
-          "sha256": "b9a9ec979a2c4ef89431b38dcffb040d99d0756db2e10489de680d7ac33b4ad8",
+          "filename": "qtcharts-6.12.1.tahoe.bottle.tar.gz",
+          "local_filename": "qtcharts--6.12.1.tahoe.bottle.tar.gz",
+          "sha256": "3a9a00f38b2fdcbbd7b048726db3e210a71b8d467a202673855b7544551a3770",
           "tab": {
-            "homebrew_version": "7.0.9",
+            "homebrew_version": "7.0.18",
             "changed_files": [],
             "linkage_files": [
               "lib/QtCharts.framework/Versions/A/QtCharts",
@@ -30,24 +30,24 @@
               "share/qt/qml/QtCharts/libqtchartsqml2plugin.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1790444719,
+            "source_modified_time": 1794900244,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "brotli",
-                "version": "1.2.0",
+                "version": "1.2.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.2.0",
+                "pkg_version": "1.2.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "dbus",
-                "version": "1.16.2",
-                "revision": 1,
+                "version": "1.16.4",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.16.2_1",
+                "pkg_version": "1.16.4",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -93,7 +93,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "0.19",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "libunistring",
@@ -115,19 +116,19 @@
               },
               {
                 "full_name": "glib",
-                "version": "2.90.1",
+                "version": "2.90.2",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2.90.1",
+                "pkg_version": "2.90.2",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "fontconfig",
-                "version": "2.18.3",
+                "version": "2.18.4",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2.18.3",
+                "pkg_version": "2.18.4",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -200,7 +201,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "2.10",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "pixman",
@@ -217,7 +219,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "1.18.6",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "graphite2",
@@ -225,32 +228,33 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "1.3.15",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
-                "full_name": "icu4c@78",
-                "version": "78.3",
+                "full_name": "icu4c@79",
+                "version": "79.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "78.3",
+                "pkg_version": "79.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "harfbuzz",
-                "version": "14.6.0",
+                "version": "15.2.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "14.6.0",
+                "pkg_version": "15.2.0",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "jpeg-turbo",
-                "version": "3.2.0",
+                "version": "3.2.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "3.2.0",
+                "pkg_version": "3.2.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -269,32 +273,35 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "0.6.0",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "ca-certificates",
-                "version": "2026-09-25",
+                "version": "2026-11-05",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-09-25",
+                "pkg_version": "2026-11-05",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "openssl@4",
-                "version": "4.0.3",
+                "version": "4.1.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "4.0.3",
-                "declared_directly": false
+                "pkg_version": "4.1.0",
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "lz4",
-                "version": "1.10.0",
+                "version": "1.11.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.10.0",
-                "declared_directly": false
+                "pkg_version": "1.11.1",
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "xz",
@@ -307,39 +314,39 @@
               },
               {
                 "full_name": "zstd",
-                "version": "1.5.7",
-                "revision": 1,
+                "version": "1.6.0",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.5.7_1",
+                "pkg_version": "1.6.0",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "qtbase",
-                "version": "6.12.0",
-                "revision": 1,
+                "version": "6.12.1",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.12.0_1",
+                "pkg_version": "6.12.1",
                 "declared_directly": true,
-                "compatibility_version": 1
+                "compatibility_version": 2
               },
               {
                 "full_name": "qtsvg",
-                "version": "6.12.0",
-                "revision": 1,
+                "version": "6.12.1",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.12.0_1",
+                "pkg_version": "6.12.1",
                 "declared_directly": false,
-                "compatibility_version": 1
+                "compatibility_version": 2
               },
               {
                 "full_name": "qtdeclarative",
-                "version": "6.12.0",
-                "revision": 1,
+                "version": "6.12.1",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.12.0_1",
+                "pkg_version": "6.12.1",
                 "declared_directly": true,
-                "compatibility_version": 1
+                "compatibility_version": 2
               }
             ],
             "arch": "x86_64",
@@ -355,31 +362,81 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
+              "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+              "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
               "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
               "SPDXRef-Package-SPDXRef-freetype-2.2e.15.2e.0",
               "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
               "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
               "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
               "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
-              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+              "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
               "SPDXRef-Package-SPDXRef-xorgproto-2026.2e.1",
               "SPDXRef-Package-SPDXRef-libx11-1.2e.8.2e.14",
               "SPDXRef-Package-SPDXRef-libxrender-0.2e.9.2e.13",
               "SPDXRef-Package-SPDXRef-cairo-1.2e.18.2e.6",
-              "SPDXRef-Package-SPDXRef-harfbuzz-14.2e.6.2e.0",
-              "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.0",
+              "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
+              "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
+              "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
               "SPDXRef-Package-SPDXRef-md4c-0.2e.6.2e.0",
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
-              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.0.2e.3",
-              "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+              "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
               "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-              "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
-              "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.0.5f.1",
-              "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.0.5f.1",
-              "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.0.5f.1",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
+              "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
+              "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.1",
+              "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.1",
               "SPDXRef-Compiler"
             ],
             "packages": [
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+                "name": "brotli",
+                "versionInfo": "1.2.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/brotli-1.2.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "7591babe56002fd1d796a33d695c3e8fb53605a244608fa37b03ec206f7b804e"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/brotli@1.2.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
+                "name": "dbus",
+                "versionInfo": "1.16.4",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "AFL-2.1 OR GPL-2.0-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/dbus-1.16.4.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "464f342103647ee30b766119eb2d21b2243a1401ac54ed9a5ae258f956e641c0"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/dbus@1.16.4",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
               {
                 "SPDXID": "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
                 "name": "libpng",
@@ -519,24 +576,47 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
                 "name": "glib",
-                "versionInfo": "2.90.1",
+                "versionInfo": "2.90.2",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "LGPL-2.1-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.2.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "3b0aaa12be31d6f764cdca91e2a75efe6f317eabba79a48bdf1467217a0ccbab"
+                    "checksumValue": "47cd058b8abc01f0833895f19872816790313c2a48891e21ef458c3566ab55b8"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/glib@2.90.1",
+                    "referenceLocator": "pkg:brew/glib@2.90.2",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
+                "name": "fontconfig",
+                "versionInfo": "2.18.4",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "HPND-sell-variant AND Unicode-3.0 AND MIT-Modern-Variant AND MIT AND LicenseRef-Homebrew-public-domain",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/fontconfig-2.18.4.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "32c90cd9ecef3b2f192bd2ca31c8cfa38d5e2a269768e9e81e49a1f5b84a41b4"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/fontconfig@2.18.4",
                     "referenceType": "purl"
                   }
                 ]
@@ -634,47 +714,70 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-harfbuzz-14.2e.6.2e.0",
-                "name": "harfbuzz",
-                "versionInfo": "14.6.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
+                "name": "icu4c@79",
+                "versionInfo": "79.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/harfbuzz-14.6.0.tahoe.bottle.tar.gz",
+                "licenseConcluded": "Unicode-3.0",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/icu4c%4079-79.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "38958915ce3b608419a3e9f5c1f87f1c97be753b1f39f058317824798d26f34d"
+                    "checksumValue": "e8776ada73e3c33e467cd8f6bbedb6f7d6936c25419c24086f764e681397f47b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/harfbuzz@14.6.0",
+                    "referenceLocator": "pkg:brew/icu4c%4079@79.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.0",
-                "name": "jpeg-turbo",
-                "versionInfo": "3.2.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
+                "name": "harfbuzz",
+                "versionInfo": "15.2.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "IJG AND Zlib AND BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/jpeg-turbo-3.2.0.tahoe.bottle.tar.gz",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/harfbuzz-15.2.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "3c7d19c475389bbb48a07f78f52473c8f49f458bd45b4453457cfec9c01601ed"
+                    "checksumValue": "9da46cbf7b2f1d60e3eddfdba6fc20a7dca1cd6103845dba0f8947ca6292e1a3"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/jpeg-turbo@3.2.0",
+                    "referenceLocator": "pkg:brew/harfbuzz@15.2.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
+                "name": "jpeg-turbo",
+                "versionInfo": "3.2.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "IJG AND Zlib AND BSD-3-Clause",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/jpeg-turbo-3.2.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "1bb37d07262582aba709ca3f07596fbdf0649606f690b6800e72c6e99af2f9dd"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/jpeg-turbo@3.2.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -703,70 +806,70 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
                 "name": "ca-certificates",
-                "versionInfo": "2026-09-25",
+                "versionInfo": "2026-11-05",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:81804ad8a70a7a8d2a0a964d106765ff88716b310decaeffb4b4895a3252186a",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "81804ad8a70a7a8d2a0a964d106765ff88716b310decaeffb4b4895a3252186a"
+                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-09-25",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.0.2e.3",
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
                 "name": "openssl@4",
-                "versionInfo": "4.0.3",
+                "versionInfo": "4.1.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.0.3.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "e596e1de7a23a2479968082dc230ad07de22c2ff31cf3ff7b307923d15fdfdcb"
+                    "checksumValue": "665a16d966b1a4542d1e9dd6022bba18468402ce6a82edd578a484de82a1429f"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/openssl%404@4.0.3",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.0",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
                 "name": "lz4",
-                "versionInfo": "1.10.0",
+                "versionInfo": "1.11.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-2-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.10.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.11.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "62eef88749aa17e5722eecc527fadab7bcc525375a5733f3da7507cabfd19b24"
+                    "checksumValue": "48d8c38df9412e0a3198698367f3afe9ada2c8055a77f5468cd59d85cb408f9a"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/lz4@1.10.0",
+                    "referenceLocator": "pkg:brew/lz4@1.11.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -795,93 +898,93 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "name": "zstd",
-                "versionInfo": "1.5.7_1",
+                "versionInfo": "1.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/zstd-1.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6"
+                    "checksumValue": "349623cbea2d97e70864ff9f5edea34d0e0eb5c9f9be39e0a9b9749cf7195e9b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/zstd@1.5.7_1",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.0.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
                 "name": "qtbase",
-                "versionInfo": "6.12.0_1",
+                "versionInfo": "6.12.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-3-Clause AND GFDL-1.3-no-invariants-only",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtbase-6.12.0_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtbase-6.12.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "4f6789a5aaa0cc5153ee3998749fee7dac76326cc40e4a91e4c8eb0151b3c6b2"
+                    "checksumValue": "355923685005230ab9d19d228dd1cd82c578a4cb44ab8da9a867a711cea95d7f"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qtbase@6.12.0_1",
+                    "referenceLocator": "pkg:brew/qtbase@6.12.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.0.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.1",
                 "name": "qtsvg",
-                "versionInfo": "6.12.0_1",
+                "versionInfo": "6.12.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtsvg-6.12.0_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtsvg-6.12.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "94e1d53db39a654aafcd9b73cdd0827f63fe7b40de2fd17ee2f07fc210036660"
+                    "checksumValue": "29d8cd2d78f643475fb5e73df6618fdd696889228a1fa14c1fb0544f2f071529"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qtsvg@6.12.0_1",
+                    "referenceLocator": "pkg:brew/qtsvg@6.12.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.0.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.1",
                 "name": "qtdeclarative",
-                "versionInfo": "6.12.0_1",
+                "versionInfo": "6.12.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-2-Clause AND BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtdeclarative-6.12.0_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtdeclarative-6.12.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "d2d2e1d7f095d12cb51a0a0fe86bf44695bdf3a74ddd44cc224b60d9e383ad2e"
+                    "checksumValue": "bcf49dcad786c973cacd6d5bf38b450c3d347359a0dca5399770be724cf4788b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qtdeclarative@6.12.0_1",
+                    "referenceLocator": "pkg:brew/qtdeclarative@6.12.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -900,6 +1003,16 @@
               }
             ],
             "relationships": [
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
+              },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
@@ -931,7 +1044,12 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
               },
@@ -956,12 +1074,17 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-harfbuzz-14.2e.6.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
               },
@@ -971,17 +1094,17 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.0.2e.3",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
               },
@@ -991,22 +1114,22 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.0.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.0.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.0.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtcharts"
               },
@@ -1142,154 +1265,154 @@
             "include/QtChartsQml/qtchartsqmlexports.h",
             "include/QtChartsQml/qtchartsqmlversion.h",
             "lib/QtCharts.framework/QtCharts",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/abstractbarchartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/abstractchartlayout_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/abstractdomain_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/areachartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/axisanimation_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/bar_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/baranimation_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/barchartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/boxplotanimation_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/boxplotchartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/boxwhiskers_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/boxwhiskersanimation_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/boxwhiskersdata_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/candlestick_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/candlestickanimation_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/candlestickbodywicksanimation_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/candlestickchartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/candlestickdata_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/cartesianchartaxis_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/cartesianchartlayout_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartanimation_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartaxiselement_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartbackground_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartbarcategoryaxisx_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartbarcategoryaxisy_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartcategoryaxisx_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartcategoryaxisy_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartcoloraxisx_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartcoloraxisy_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartconfig_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartdataset_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartdatetimeaxisx_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartdatetimeaxisy_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartelement_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/charthelpers_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartlogvalueaxisx_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartlogvalueaxisy_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartpresenter_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/charttheme_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartthemebluecerulean_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartthemeblueicy_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartthemebluencs_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartthemebrownsand_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartthemedark_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartthemehighcontrast_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartthemelight_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartthememanager_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartthemeqt_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartthemesystem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/charttitle_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartvalueaxisx_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/chartvalueaxisy_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/datetimeaxislabel_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/editableaxislabel_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/glwidget_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/glxyseriesdata_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/horizontalaxis_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/horizontalbarchartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/horizontalpercentbarchartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/horizontalstackedbarchartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/legendlayout_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/legendmarkeritem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/legendmoveresizehandler_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/legendscroller_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/linearrowitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/linechartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/logxlogydomain_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/logxlogypolardomain_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/logxydomain_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/logxypolardomain_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/percentbarchartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/pieanimation_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/piechartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/piesliceanimation_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/pieslicedata_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/piesliceitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/polarchartaxis_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/polarchartaxisangular_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/polarchartaxisradial_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/polarchartcategoryaxisangular_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/polarchartcategoryaxisradial_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/polarchartdatetimeaxisangular_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/polarchartdatetimeaxisradial_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/polarchartlayout_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/polarchartlogvalueaxisangular_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/polarchartlogvalueaxisradial_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/polarchartvalueaxisangular_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/polarchartvalueaxisradial_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/polardomain_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qabstractaxis_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qabstractbarseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qabstractseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qarealegendmarker_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qareaseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qbarcategoryaxis_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qbarlegendmarker_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qbarmodelmapper_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qbarseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qbarset_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qboxplotlegendmarker_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qboxplotmodelmapper_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qboxplotseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qboxset_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qcandlesticklegendmarker_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qcandlestickmodelmapper_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qcandlestickseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qcandlestickset_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qcategoryaxis_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qchart_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qchartglobal_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qchartview_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qcoloraxis_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qdatetimeaxis_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qhorizontalbarseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qhorizontalpercentbarseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qhorizontalstackedbarseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qlegend_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qlegendmarker_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qlineseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qlogvalueaxis_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qpercentbarseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qpielegendmarker_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qpiemodelmapper_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qpieseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qpieslice_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qscatterseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qsplineseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qstackedbarseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qtcharts-config_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qvalueaxis_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qxylegendmarker_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qxymodelmapper_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/qxyseries_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/scatteranimation_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/scatterchartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/scroller_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/splineanimation_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/splinechartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/stackedbarchartitem_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/valueaxislabel_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/verticalaxis_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/xlogydomain_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/xlogypolardomain_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/xyanimation_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/xychart_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/xydomain_p.h",
-            "lib/QtCharts.framework/Versions/A/Headers/6.12.0/QtCharts/private/xypolardomain_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/abstractbarchartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/abstractchartlayout_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/abstractdomain_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/areachartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/axisanimation_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/bar_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/baranimation_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/barchartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/boxplotanimation_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/boxplotchartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/boxwhiskers_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/boxwhiskersanimation_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/boxwhiskersdata_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/candlestick_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/candlestickanimation_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/candlestickbodywicksanimation_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/candlestickchartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/candlestickdata_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/cartesianchartaxis_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/cartesianchartlayout_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartanimation_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartaxiselement_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartbackground_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartbarcategoryaxisx_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartbarcategoryaxisy_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartcategoryaxisx_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartcategoryaxisy_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartcoloraxisx_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartcoloraxisy_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartconfig_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartdataset_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartdatetimeaxisx_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartdatetimeaxisy_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartelement_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/charthelpers_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartlogvalueaxisx_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartlogvalueaxisy_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartpresenter_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/charttheme_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartthemebluecerulean_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartthemeblueicy_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartthemebluencs_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartthemebrownsand_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartthemedark_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartthemehighcontrast_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartthemelight_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartthememanager_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartthemeqt_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartthemesystem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/charttitle_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartvalueaxisx_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/chartvalueaxisy_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/datetimeaxislabel_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/editableaxislabel_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/glwidget_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/glxyseriesdata_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/horizontalaxis_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/horizontalbarchartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/horizontalpercentbarchartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/horizontalstackedbarchartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/legendlayout_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/legendmarkeritem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/legendmoveresizehandler_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/legendscroller_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/linearrowitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/linechartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/logxlogydomain_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/logxlogypolardomain_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/logxydomain_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/logxypolardomain_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/percentbarchartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/pieanimation_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/piechartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/piesliceanimation_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/pieslicedata_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/piesliceitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/polarchartaxis_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/polarchartaxisangular_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/polarchartaxisradial_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/polarchartcategoryaxisangular_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/polarchartcategoryaxisradial_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/polarchartdatetimeaxisangular_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/polarchartdatetimeaxisradial_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/polarchartlayout_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/polarchartlogvalueaxisangular_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/polarchartlogvalueaxisradial_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/polarchartvalueaxisangular_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/polarchartvalueaxisradial_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/polardomain_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qabstractaxis_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qabstractbarseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qabstractseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qarealegendmarker_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qareaseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qbarcategoryaxis_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qbarlegendmarker_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qbarmodelmapper_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qbarseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qbarset_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qboxplotlegendmarker_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qboxplotmodelmapper_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qboxplotseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qboxset_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qcandlesticklegendmarker_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qcandlestickmodelmapper_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qcandlestickseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qcandlestickset_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qcategoryaxis_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qchart_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qchartglobal_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qchartview_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qcoloraxis_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qdatetimeaxis_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qhorizontalbarseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qhorizontalpercentbarseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qhorizontalstackedbarseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qlegend_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qlegendmarker_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qlineseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qlogvalueaxis_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qpercentbarseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qpielegendmarker_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qpiemodelmapper_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qpieseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qpieslice_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qscatterseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qsplineseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qstackedbarseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qtcharts-config_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qvalueaxis_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qxylegendmarker_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qxymodelmapper_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/qxyseries_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/scatteranimation_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/scatterchartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/scroller_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/splineanimation_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/splinechartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/stackedbarchartitem_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/valueaxislabel_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/verticalaxis_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/xlogydomain_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/xlogypolardomain_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/xyanimation_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/xychart_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/xydomain_p.h",
+            "lib/QtCharts.framework/Versions/A/Headers/6.12.1/QtCharts/private/xypolardomain_p.h",
             "lib/QtCharts.framework/Versions/A/Headers/QAbstractAxis",
             "lib/QtCharts.framework/Versions/A/Headers/QAbstractBarSeries",
             "lib/QtCharts.framework/Versions/A/Headers/QAbstractSeries",
@@ -1409,26 +1532,26 @@
             "lib/QtCharts.framework/Versions/A/Resources/PrivacyInfo.xcprivacy",
             "lib/QtCharts.framework/Versions/A/Resources/QtCharts.prl",
             "lib/QtChartsQml.framework/QtChartsQml",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativeabstractrendernode_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativeareaseries_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativeaxes_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativebarseries_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativeboxplotseries_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativecandlestickseries_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativecategoryaxis_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativechart_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativechartglobal_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativechartnode_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativeforeigntypes_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativelineseries_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativemargins_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativeopenglrendernode_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativepieseries_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativepolarchart_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativescatterseries_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativesplineseries_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativexypoint_p.h",
-            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.0/QtChartsQml/private/declarativexyseries_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativeabstractrendernode_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativeareaseries_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativeaxes_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativebarseries_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativeboxplotseries_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativecandlestickseries_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativecategoryaxis_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativechart_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativechartglobal_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativechartnode_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativeforeigntypes_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativelineseries_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativemargins_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativeopenglrendernode_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativepieseries_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativepolarchart_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativescatterseries_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativesplineseries_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativexypoint_p.h",
+            "lib/QtChartsQml.framework/Versions/A/Headers/6.12.1/QtChartsQml/private/declarativexyseries_p.h",
             "lib/QtChartsQml.framework/Versions/A/Headers/QtChartsQml",
             "lib/QtChartsQml.framework/Versions/A/Headers/QtChartsQmlDepends",
             "lib/QtChartsQml.framework/Versions/A/Headers/QtChartsQmlVersion",
@@ -1548,9 +1671,9 @@
             "share/qt/qml/QtCharts/libqtchartsqml2plugin.dylib",
             "share/qt/qml/QtCharts/plugins.qmltypes",
             "share/qt/qml/QtCharts/qmldir",
-            "share/qt/sbom/qtcharts-6.12.0.spdx"
+            "share/qt/sbom/qtcharts-6.12.1.spdx"
           ],
-          "installed_size": 4871269
+          "installed_size": 4873888
         }
       }
     }

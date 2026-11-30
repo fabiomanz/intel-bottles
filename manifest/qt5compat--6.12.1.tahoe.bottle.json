@@ -1,54 +1,62 @@
 {
-  "qtcanvaspainter": {
+  "qt5compat": {
     "formula": {
-      "name": "qtcanvaspainter",
-      "pkg_version": "6.12.0_1",
-      "path": "Library/Taps/homebrew/homebrew-core/Formula/q/qtcanvaspainter.rb",
-      "tap_git_path": "Formula/q/qtcanvaspainter.rb",
-      "tap_git_revision": "6c68ff7bc7c96bfecbbb73ed9eaf4bcc77900b2f",
+      "name": "qt5compat",
+      "pkg_version": "6.12.1",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/q/qt5compat.rb",
+      "tap_git_path": "Formula/q/qt5compat.rb",
+      "tap_git_revision": "71b3874458a68685b5d14fdf77ee072dccd1edfb",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
-      "desc": "Accelerated 2D painting solution for Qt Quick and QRhi-based render targets",
-      "license": "GPL-3.0-only AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-3-Clause AND Zlib",
+      "desc": "Qt 5 Core APIs that were removed in Qt 6",
+      "license": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND BSD-2-Clause AND BSD-3-Clause",
       "homepage": "https://www.qt.io/"
     },
     "bottle": {
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-10-19T13:07:51Z",
+      "date": "2026-11-30T18:25:55Z",
       "tags": {
         "tahoe": {
-          "filename": "qtcanvaspainter-6.12.0_1.tahoe.bottle.tar.gz",
-          "local_filename": "qtcanvaspainter--6.12.0_1.tahoe.bottle.tar.gz",
-          "sha256": "24437fee97e0c2762037bafe67accbee7b44b9d131468ce04a64e0a8bad8f683",
+          "filename": "qt5compat-6.12.1.tahoe.bottle.tar.gz",
+          "local_filename": "qt5compat--6.12.1.tahoe.bottle.tar.gz",
+          "sha256": "f73bf4ae822a1ec4de76b69f82801ea2d73b3e0e8271a89fc0d8de7b46aab06f",
           "tab": {
-            "homebrew_version": "7.0.9",
+            "homebrew_version": "7.0.18",
             "changed_files": [],
             "linkage_files": [
-              "bin/qcshadergen",
-              "lib/QtCanvas2D.framework/Versions/A/QtCanvas2D",
-              "lib/QtCanvasPainter.framework/Versions/A/QtCanvasPainter",
-              "share/qt/qml/QtCanvas2D/libcanvas2dplugin.dylib"
+              "lib/QtCore5Compat.framework/Versions/A/QtCore5Compat",
+              "share/qt/qml/Qt5Compat/GraphicalEffects/libqtgraphicaleffectsplugin.dylib",
+              "share/qt/qml/Qt5Compat/GraphicalEffects/private/libqtgraphicaleffectsprivateplugin.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1790432799,
+            "source_modified_time": 1794865644,
             "compiler": "clang",
             "runtime_dependencies": [
               {
-                "full_name": "brotli",
-                "version": "1.2.0",
+                "full_name": "icu4c@79",
+                "version": "79.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.2.0",
+                "pkg_version": "79.1",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "brotli",
+                "version": "1.2.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.2.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "dbus",
-                "version": "1.16.2",
-                "revision": 1,
+                "version": "1.16.4",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.16.2_1",
+                "pkg_version": "1.16.4",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -94,7 +102,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "0.19",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "libunistring",
@@ -116,19 +125,19 @@
               },
               {
                 "full_name": "glib",
-                "version": "2.90.1",
+                "version": "2.90.2",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2.90.1",
+                "pkg_version": "2.90.2",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "fontconfig",
-                "version": "2.18.3",
+                "version": "2.18.4",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2.18.3",
+                "pkg_version": "2.18.4",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -201,7 +210,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "2.10",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "pixman",
@@ -218,7 +228,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "1.18.6",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "graphite2",
@@ -226,32 +237,24 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "1.3.15",
-                "declared_directly": false
-              },
-              {
-                "full_name": "icu4c@78",
-                "version": "78.3",
-                "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "78.3",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "harfbuzz",
-                "version": "14.6.0",
+                "version": "15.2.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "14.6.0",
+                "pkg_version": "15.2.0",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "jpeg-turbo",
-                "version": "3.2.0",
+                "version": "3.2.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "3.2.0",
+                "pkg_version": "3.2.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -270,32 +273,35 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "0.6.0",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "ca-certificates",
-                "version": "2026-09-25",
+                "version": "2026-11-05",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-09-25",
+                "pkg_version": "2026-11-05",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "openssl@4",
-                "version": "4.0.3",
+                "version": "4.1.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "4.0.3",
-                "declared_directly": false
+                "pkg_version": "4.1.0",
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "lz4",
-                "version": "1.10.0",
+                "version": "1.11.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.10.0",
-                "declared_directly": false
+                "pkg_version": "1.11.1",
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "xz",
@@ -308,39 +314,48 @@
               },
               {
                 "full_name": "zstd",
-                "version": "1.5.7",
-                "revision": 1,
+                "version": "1.6.0",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.5.7_1",
+                "pkg_version": "1.6.0",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "qtbase",
-                "version": "6.12.0",
-                "revision": 1,
+                "version": "6.12.1",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.12.0_1",
+                "pkg_version": "6.12.1",
                 "declared_directly": true,
-                "compatibility_version": 1
+                "compatibility_version": 2
               },
               {
                 "full_name": "qtsvg",
-                "version": "6.12.0",
-                "revision": 1,
+                "version": "6.12.1",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.12.0_1",
+                "pkg_version": "6.12.1",
                 "declared_directly": false,
-                "compatibility_version": 1
+                "compatibility_version": 2
               },
               {
                 "full_name": "qtdeclarative",
-                "version": "6.12.0",
-                "revision": 1,
+                "version": "6.12.1",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "6.12.0_1",
+                "pkg_version": "6.12.1",
                 "declared_directly": true,
-                "compatibility_version": 1
+                "compatibility_version": 2
+              },
+              {
+                "full_name": "qtshadertools",
+                "version": "6.12.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "6.12.1",
+                "declared_directly": true,
+                "compatibility_version": 2
               }
             ],
             "arch": "x86_64",
@@ -356,31 +371,105 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
+              "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
+              "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+              "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
               "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
               "SPDXRef-Package-SPDXRef-freetype-2.2e.15.2e.0",
               "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
               "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
               "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
               "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
-              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+              "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
               "SPDXRef-Package-SPDXRef-xorgproto-2026.2e.1",
               "SPDXRef-Package-SPDXRef-libx11-1.2e.8.2e.14",
               "SPDXRef-Package-SPDXRef-libxrender-0.2e.9.2e.13",
               "SPDXRef-Package-SPDXRef-cairo-1.2e.18.2e.6",
-              "SPDXRef-Package-SPDXRef-harfbuzz-14.2e.6.2e.0",
-              "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.0",
+              "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
+              "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
               "SPDXRef-Package-SPDXRef-md4c-0.2e.6.2e.0",
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
-              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.0.2e.3",
-              "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+              "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
               "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-              "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
-              "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.0.5f.1",
-              "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.0.5f.1",
-              "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.0.5f.1",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
+              "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
+              "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.1",
+              "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.1",
+              "SPDXRef-Package-SPDXRef-qtshadertools-6.2e.12.2e.1",
               "SPDXRef-Compiler"
             ],
             "packages": [
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
+                "name": "icu4c@79",
+                "versionInfo": "79.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Unicode-3.0",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/icu4c%4079-79.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "e8776ada73e3c33e467cd8f6bbedb6f7d6936c25419c24086f764e681397f47b"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/icu4c%4079@79.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+                "name": "brotli",
+                "versionInfo": "1.2.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/brotli-1.2.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "7591babe56002fd1d796a33d695c3e8fb53605a244608fa37b03ec206f7b804e"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/brotli@1.2.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
+                "name": "dbus",
+                "versionInfo": "1.16.4",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "AFL-2.1 OR GPL-2.0-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/dbus-1.16.4.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "464f342103647ee30b766119eb2d21b2243a1401ac54ed9a5ae258f956e641c0"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/dbus@1.16.4",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
               {
                 "SPDXID": "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
                 "name": "libpng",
@@ -520,24 +609,47 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
                 "name": "glib",
-                "versionInfo": "2.90.1",
+                "versionInfo": "2.90.2",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "LGPL-2.1-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.2.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "3b0aaa12be31d6f764cdca91e2a75efe6f317eabba79a48bdf1467217a0ccbab"
+                    "checksumValue": "47cd058b8abc01f0833895f19872816790313c2a48891e21ef458c3566ab55b8"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/glib@2.90.1",
+                    "referenceLocator": "pkg:brew/glib@2.90.2",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
+                "name": "fontconfig",
+                "versionInfo": "2.18.4",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "HPND-sell-variant AND Unicode-3.0 AND MIT-Modern-Variant AND MIT AND LicenseRef-Homebrew-public-domain",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/fontconfig-2.18.4.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "32c90cd9ecef3b2f192bd2ca31c8cfa38d5e2a269768e9e81e49a1f5b84a41b4"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/fontconfig@2.18.4",
                     "referenceType": "purl"
                   }
                 ]
@@ -635,47 +747,47 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-harfbuzz-14.2e.6.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
                 "name": "harfbuzz",
-                "versionInfo": "14.6.0",
+                "versionInfo": "15.2.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/harfbuzz-14.6.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/harfbuzz-15.2.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "38958915ce3b608419a3e9f5c1f87f1c97be753b1f39f058317824798d26f34d"
+                    "checksumValue": "9da46cbf7b2f1d60e3eddfdba6fc20a7dca1cd6103845dba0f8947ca6292e1a3"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/harfbuzz@14.6.0",
+                    "referenceLocator": "pkg:brew/harfbuzz@15.2.0",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
                 "name": "jpeg-turbo",
-                "versionInfo": "3.2.0",
+                "versionInfo": "3.2.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "IJG AND Zlib AND BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/jpeg-turbo-3.2.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/jpeg-turbo-3.2.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "3c7d19c475389bbb48a07f78f52473c8f49f458bd45b4453457cfec9c01601ed"
+                    "checksumValue": "1bb37d07262582aba709ca3f07596fbdf0649606f690b6800e72c6e99af2f9dd"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/jpeg-turbo@3.2.0",
+                    "referenceLocator": "pkg:brew/jpeg-turbo@3.2.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -704,70 +816,70 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
                 "name": "ca-certificates",
-                "versionInfo": "2026-09-25",
+                "versionInfo": "2026-11-05",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:81804ad8a70a7a8d2a0a964d106765ff88716b310decaeffb4b4895a3252186a",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "81804ad8a70a7a8d2a0a964d106765ff88716b310decaeffb4b4895a3252186a"
+                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-09-25",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.0.2e.3",
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
                 "name": "openssl@4",
-                "versionInfo": "4.0.3",
+                "versionInfo": "4.1.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.0.3.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "e596e1de7a23a2479968082dc230ad07de22c2ff31cf3ff7b307923d15fdfdcb"
+                    "checksumValue": "665a16d966b1a4542d1e9dd6022bba18468402ce6a82edd578a484de82a1429f"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/openssl%404@4.0.3",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.0",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
                 "name": "lz4",
-                "versionInfo": "1.10.0",
+                "versionInfo": "1.11.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-2-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.10.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.11.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "62eef88749aa17e5722eecc527fadab7bcc525375a5733f3da7507cabfd19b24"
+                    "checksumValue": "48d8c38df9412e0a3198698367f3afe9ada2c8055a77f5468cd59d85cb408f9a"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/lz4@1.10.0",
+                    "referenceLocator": "pkg:brew/lz4@1.11.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -796,93 +908,116 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "name": "zstd",
-                "versionInfo": "1.5.7_1",
+                "versionInfo": "1.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/zstd-1.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6"
+                    "checksumValue": "349623cbea2d97e70864ff9f5edea34d0e0eb5c9f9be39e0a9b9749cf7195e9b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/zstd@1.5.7_1",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.0.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
                 "name": "qtbase",
-                "versionInfo": "6.12.0_1",
+                "versionInfo": "6.12.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-3-Clause AND GFDL-1.3-no-invariants-only",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtbase-6.12.0_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtbase-6.12.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "4f6789a5aaa0cc5153ee3998749fee7dac76326cc40e4a91e4c8eb0151b3c6b2"
+                    "checksumValue": "355923685005230ab9d19d228dd1cd82c578a4cb44ab8da9a867a711cea95d7f"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qtbase@6.12.0_1",
+                    "referenceLocator": "pkg:brew/qtbase@6.12.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.0.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.1",
                 "name": "qtsvg",
-                "versionInfo": "6.12.0_1",
+                "versionInfo": "6.12.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtsvg-6.12.0_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtsvg-6.12.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "94e1d53db39a654aafcd9b73cdd0827f63fe7b40de2fd17ee2f07fc210036660"
+                    "checksumValue": "29d8cd2d78f643475fb5e73df6618fdd696889228a1fa14c1fb0544f2f071529"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qtsvg@6.12.0_1",
+                    "referenceLocator": "pkg:brew/qtsvg@6.12.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.0.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.1",
                 "name": "qtdeclarative",
-                "versionInfo": "6.12.0_1",
+                "versionInfo": "6.12.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-2-Clause AND BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtdeclarative-6.12.0_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtdeclarative-6.12.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "d2d2e1d7f095d12cb51a0a0fe86bf44695bdf3a74ddd44cc224b60d9e383ad2e"
+                    "checksumValue": "bcf49dcad786c973cacd6d5bf38b450c3d347359a0dca5399770be724cf4788b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/qtdeclarative@6.12.0_1",
+                    "referenceLocator": "pkg:brew/qtdeclarative@6.12.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-qtshadertools-6.2e.12.2e.1",
+                "name": "qtshadertools",
+                "versionInfo": "6.12.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "(LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND (Apache-2.0 AND MIT-Khronos-old) AND (BSD-3-Clause AND MIT-Khronos-old AND Apache-2.0 AND AML-glslang AND (GPL-3.0-or-later WITH Bison-exception-2.2)) AND BSD-3-Clause",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/qtshadertools-6.12.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "650384665980e02655b1ae41db66eaa737bf4b2dddd1bc6611fbf639af11d502"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/qtshadertools@6.12.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -902,338 +1037,328 @@
             ],
             "relationships": [
               {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.4",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
+              },
+              {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-freetype-2.2e.15.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-xorgproto-2026.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-libx11-1.2e.8.2e.14",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-libxrender-0.2e.9.2e.13",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-cairo-1.2e.18.2e.6",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-harfbuzz-14.2e.6.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-md4c-0.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.0.2e.3",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.0.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtbase-6.2e.12.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.0.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtsvg-6.2e.12.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.0.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtdeclarative-6.2e.12.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-qtcanvaspainter"
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-qtshadertools-6.2e.12.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qt5compat"
               },
               {
                 "spdxElementId": "SPDXRef-Compiler",
                 "relationshipType": "BUILD_TOOL_OF",
-                "relatedSpdxElement": "SPDXRef-Archive-qtcanvaspainter-src"
+                "relatedSpdxElement": "SPDXRef-Archive-qt5compat-src"
               }
             ]
           },
-          "path_exec_files": [
-            "bin/qcshadergen"
-          ],
+          "path_exec_files": [],
           "all_files": [
-            ".brew/qtcanvaspainter.rb",
+            ".brew/qt5compat.rb",
             "INSTALL_RECEIPT.json",
-            "bin/qcshadergen",
-            "include/QtCanvas2D/QtCanvas2D",
-            "include/QtCanvas2D/QtCanvas2DDepends",
-            "include/QtCanvas2D/QtCanvas2DVersion",
-            "include/QtCanvas2D/qtcanvas2dexports.h",
-            "include/QtCanvas2D/qtcanvas2dversion.h",
-            "include/QtCanvasPainter/QCanvasBoxGradient",
-            "include/QtCanvasPainter/QCanvasBoxShadow",
-            "include/QtCanvasPainter/QCanvasBrush",
-            "include/QtCanvasPainter/QCanvasConicalGradient",
-            "include/QtCanvasPainter/QCanvasCustomBrush",
-            "include/QtCanvasPainter/QCanvasGradient",
-            "include/QtCanvasPainter/QCanvasGradientStop",
-            "include/QtCanvasPainter/QCanvasGradientStops",
-            "include/QtCanvasPainter/QCanvasGridPattern",
-            "include/QtCanvasPainter/QCanvasImage",
-            "include/QtCanvasPainter/QCanvasImagePattern",
-            "include/QtCanvasPainter/QCanvasLinearGradient",
-            "include/QtCanvasPainter/QCanvasOffscreenCanvas",
-            "include/QtCanvasPainter/QCanvasPainter",
-            "include/QtCanvasPainter/QCanvasPainterFactory",
-            "include/QtCanvasPainter/QCanvasPainterItem",
-            "include/QtCanvasPainter/QCanvasPainterItemRenderer",
-            "include/QtCanvasPainter/QCanvasPainterWidget",
-            "include/QtCanvasPainter/QCanvasPath",
-            "include/QtCanvasPainter/QCanvasRadialGradient",
-            "include/QtCanvasPainter/QCanvasRhiPaintDriver",
-            "include/QtCanvasPainter/QtCanvasPainter",
-            "include/QtCanvasPainter/QtCanvasPainterDepends",
-            "include/QtCanvasPainter/QtCanvasPainterVersion",
-            "include/QtCanvasPainter/qcanvasboxgradient.h",
-            "include/QtCanvasPainter/qcanvasboxshadow.h",
-            "include/QtCanvasPainter/qcanvasbrush.h",
-            "include/QtCanvasPainter/qcanvasconicalgradient.h",
-            "include/QtCanvasPainter/qcanvascustombrush.h",
-            "include/QtCanvasPainter/qcanvasgradient.h",
-            "include/QtCanvasPainter/qcanvasgridpattern.h",
-            "include/QtCanvasPainter/qcanvasimage.h",
-            "include/QtCanvasPainter/qcanvasimagepattern.h",
-            "include/QtCanvasPainter/qcanvaslineargradient.h",
-            "include/QtCanvasPainter/qcanvasoffscreencanvas.h",
-            "include/QtCanvasPainter/qcanvaspainter.h",
-            "include/QtCanvasPainter/qcanvaspainterfactory.h",
-            "include/QtCanvasPainter/qcanvaspainteritem.h",
-            "include/QtCanvasPainter/qcanvaspainteritemrenderer.h",
-            "include/QtCanvasPainter/qcanvaspainterwidget.h",
-            "include/QtCanvasPainter/qcanvaspath.h",
-            "include/QtCanvasPainter/qcanvasradialgradient.h",
-            "include/QtCanvasPainter/qcanvasrhipaintdriver.h",
-            "include/QtCanvasPainter/qtcanvaspainterexports.h",
-            "include/QtCanvasPainter/qtcanvaspainterglobal.h",
-            "include/QtCanvasPainter/qtcanvaspainterversion.h",
-            "lib/QtCanvas2D.framework/QtCanvas2D",
-            "lib/QtCanvas2D.framework/Versions/A/Headers/6.12.0/QtCanvas2D/private/qcanvas2dbrushvaluetype_p.h",
-            "lib/QtCanvas2D.framework/Versions/A/Headers/6.12.0/QtCanvas2D/private/qcanvas2dcommandbuffer_p.h",
-            "lib/QtCanvas2D.framework/Versions/A/Headers/6.12.0/QtCanvas2D/private/qcanvas2dcontext_p.h",
-            "lib/QtCanvas2D.framework/Versions/A/Headers/6.12.0/QtCanvas2D/private/qcanvas2ditem_p.h",
-            "lib/QtCanvas2D.framework/Versions/A/Headers/6.12.0/QtCanvas2D/private/qcanvas2ditemrenderer_p.h",
-            "lib/QtCanvas2D.framework/Versions/A/Headers/6.12.0/QtCanvas2D/private/qcanvas2dpathvaluetype_p.h",
-            "lib/QtCanvas2D.framework/Versions/A/Headers/6.12.0/QtCanvas2D/private/qcanvas2dtransformvaluetype_p.h",
-            "lib/QtCanvas2D.framework/Versions/A/Headers/6.12.0/QtCanvas2D/private/qcanvas2dutils_p.h",
-            "lib/QtCanvas2D.framework/Versions/A/Headers/6.12.0/QtCanvas2D/private/qtcanvas2dglobal_p.h",
-            "lib/QtCanvas2D.framework/Versions/A/Headers/QtCanvas2D",
-            "lib/QtCanvas2D.framework/Versions/A/Headers/QtCanvas2DDepends",
-            "lib/QtCanvas2D.framework/Versions/A/Headers/QtCanvas2DVersion",
-            "lib/QtCanvas2D.framework/Versions/A/Headers/qtcanvas2dexports.h",
-            "lib/QtCanvas2D.framework/Versions/A/Headers/qtcanvas2dversion.h",
-            "lib/QtCanvas2D.framework/Versions/A/QtCanvas2D",
-            "lib/QtCanvas2D.framework/Versions/A/Resources/Info.plist",
-            "lib/QtCanvas2D.framework/Versions/A/Resources/PrivacyInfo.xcprivacy",
-            "lib/QtCanvas2D.framework/Versions/A/Resources/QtCanvas2D.prl",
-            "lib/QtCanvasPainter.framework/QtCanvasPainter",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvasboxshadow_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvasbrush_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvascustombrush_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvasdebugcountervisualizer_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvasgradient_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvasgridpattern_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvasimage_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvasimagepattern_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvasoffscreencanvas_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvaspainter_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvaspainterfactory_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvaspainteritem_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvaspainteritemrenderer_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvaspainterwidget_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvaspath_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcanvasrhipaintdriver_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcareaallocator_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcdistancefieldglyphcache_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcpaint_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcpainterengine_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcpainterengineutils_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcpainterrhirenderer_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcrhicolorglyphcache_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qcrhidistancefieldglyphcache_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qctextlayout_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/6.12.0/QtCanvasPainter/private/qtcanvaspainterglobal_p.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasBoxGradient",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasBoxShadow",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasBrush",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasConicalGradient",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasCustomBrush",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasGradient",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasGradientStop",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasGradientStops",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasGridPattern",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasImage",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasImagePattern",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasLinearGradient",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasOffscreenCanvas",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasPainter",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasPainterFactory",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasPainterItem",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasPainterItemRenderer",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasPainterWidget",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasPath",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasRadialGradient",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QCanvasRhiPaintDriver",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QtCanvasPainter",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QtCanvasPainterDepends",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/QtCanvasPainterVersion",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvasboxgradient.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvasboxshadow.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvasbrush.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvasconicalgradient.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvascustombrush.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvasgradient.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvasgridpattern.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvasimage.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvasimagepattern.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvaslineargradient.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvasoffscreencanvas.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvaspainter.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvaspainterfactory.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvaspainteritem.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvaspainteritemrenderer.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvaspainterwidget.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvaspath.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvasradialgradient.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qcanvasrhipaintdriver.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qtcanvaspainterexports.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qtcanvaspainterglobal.h",
-            "lib/QtCanvasPainter.framework/Versions/A/Headers/qtcanvaspainterversion.h",
-            "lib/QtCanvasPainter.framework/Versions/A/QtCanvasPainter",
-            "lib/QtCanvasPainter.framework/Versions/A/Resources/Info.plist",
-            "lib/QtCanvasPainter.framework/Versions/A/Resources/PrivacyInfo.xcprivacy",
-            "lib/QtCanvasPainter.framework/Versions/A/Resources/QtCanvasPainter.prl",
-            "lib/cmake/Qt6BuildInternals/StandaloneTests/QtCanvasPainterTestsConfig.cmake",
-            "lib/cmake/Qt6Canvas2DPrivate/Qt6Canvas2DPrivateAdditionalTargetInfo.cmake",
-            "lib/cmake/Qt6Canvas2DPrivate/Qt6Canvas2DPrivateConfig.cmake",
-            "lib/cmake/Qt6Canvas2DPrivate/Qt6Canvas2DPrivateConfigVersion.cmake",
-            "lib/cmake/Qt6Canvas2DPrivate/Qt6Canvas2DPrivateConfigVersionImpl.cmake",
-            "lib/cmake/Qt6Canvas2DPrivate/Qt6Canvas2DPrivateDependencies.cmake",
-            "lib/cmake/Qt6Canvas2DPrivate/Qt6Canvas2DPrivateTargets-release.cmake",
-            "lib/cmake/Qt6Canvas2DPrivate/Qt6Canvas2DPrivateTargets.cmake",
-            "lib/cmake/Qt6Canvas2DPrivate/Qt6Canvas2DPrivateTargetsPrecheck.cmake",
-            "lib/cmake/Qt6Canvas2DPrivate/Qt6Canvas2DPrivateVersionlessAliasTargets.cmake",
-            "lib/cmake/Qt6Canvas2DPrivate/Qt6Canvas2DPrivateVersionlessTargets.cmake",
-            "lib/cmake/Qt6CanvasPainter/Qt6CanvasPainterAdditionalTargetInfo.cmake",
-            "lib/cmake/Qt6CanvasPainter/Qt6CanvasPainterConfig.cmake",
-            "lib/cmake/Qt6CanvasPainter/Qt6CanvasPainterConfigVersion.cmake",
-            "lib/cmake/Qt6CanvasPainter/Qt6CanvasPainterConfigVersionImpl.cmake",
-            "lib/cmake/Qt6CanvasPainter/Qt6CanvasPainterDependencies.cmake",
-            "lib/cmake/Qt6CanvasPainter/Qt6CanvasPainterTargets-release.cmake",
-            "lib/cmake/Qt6CanvasPainter/Qt6CanvasPainterTargets.cmake",
-            "lib/cmake/Qt6CanvasPainter/Qt6CanvasPainterTargetsPrecheck.cmake",
-            "lib/cmake/Qt6CanvasPainter/Qt6CanvasPainterVersionlessAliasTargets.cmake",
-            "lib/cmake/Qt6CanvasPainter/Qt6CanvasPainterVersionlessTargets.cmake",
-            "lib/cmake/Qt6CanvasPainterPrivate/Qt6CanvasPainterPrivateAdditionalTargetInfo.cmake",
-            "lib/cmake/Qt6CanvasPainterPrivate/Qt6CanvasPainterPrivateConfig.cmake",
-            "lib/cmake/Qt6CanvasPainterPrivate/Qt6CanvasPainterPrivateConfigVersion.cmake",
-            "lib/cmake/Qt6CanvasPainterPrivate/Qt6CanvasPainterPrivateConfigVersionImpl.cmake",
-            "lib/cmake/Qt6CanvasPainterPrivate/Qt6CanvasPainterPrivateDependencies.cmake",
-            "lib/cmake/Qt6CanvasPainterPrivate/Qt6CanvasPainterPrivateTargets.cmake",
-            "lib/cmake/Qt6CanvasPainterPrivate/Qt6CanvasPainterPrivateTargetsPrecheck.cmake",
-            "lib/cmake/Qt6CanvasPainterPrivate/Qt6CanvasPainterPrivateVersionlessAliasTargets.cmake",
-            "lib/cmake/Qt6CanvasPainterPrivate/Qt6CanvasPainterPrivateVersionlessTargets.cmake",
-            "lib/cmake/Qt6CanvasPainterTools/Qt6CanvasPainterMacros.cmake",
-            "lib/cmake/Qt6CanvasPainterTools/Qt6CanvasPainterToolsAdditionalTargetInfo.cmake",
-            "lib/cmake/Qt6CanvasPainterTools/Qt6CanvasPainterToolsConfig.cmake",
-            "lib/cmake/Qt6CanvasPainterTools/Qt6CanvasPainterToolsConfigVersion.cmake",
-            "lib/cmake/Qt6CanvasPainterTools/Qt6CanvasPainterToolsConfigVersionImpl.cmake",
-            "lib/cmake/Qt6CanvasPainterTools/Qt6CanvasPainterToolsDependencies.cmake",
-            "lib/cmake/Qt6CanvasPainterTools/Qt6CanvasPainterToolsTargets-release.cmake",
-            "lib/cmake/Qt6CanvasPainterTools/Qt6CanvasPainterToolsTargets.cmake",
-            "lib/cmake/Qt6CanvasPainterTools/Qt6CanvasPainterToolsTargetsPrecheck.cmake",
-            "lib/cmake/Qt6CanvasPainterTools/Qt6CanvasPainterToolsVersionlessTargets.cmake",
-            "lib/cmake/Qt6Qml/QmlPlugins/Qt6canvas2dpluginAdditionalTargetInfo.cmake",
-            "lib/cmake/Qt6Qml/QmlPlugins/Qt6canvas2dpluginConfig.cmake",
-            "lib/cmake/Qt6Qml/QmlPlugins/Qt6canvas2dpluginConfigVersion.cmake",
-            "lib/cmake/Qt6Qml/QmlPlugins/Qt6canvas2dpluginConfigVersionImpl.cmake",
-            "lib/cmake/Qt6Qml/QmlPlugins/Qt6canvas2dpluginTargets-release.cmake",
-            "lib/cmake/Qt6Qml/QmlPlugins/Qt6canvas2dpluginTargets.cmake",
-            "lib/cmake/Qt6Qml/QmlPlugins/Qt6canvas2dpluginTargetsPrecheck.cmake",
-            "lib/pkgconfig/Qt6CanvasPainter.pc",
+            "include/QtCore5Compat/QBinaryJson",
+            "include/QtCore5Compat/QLinkedList",
+            "include/QtCore5Compat/QLinkedListData",
+            "include/QtCore5Compat/QLinkedListIterator",
+            "include/QtCore5Compat/QLinkedListNode",
+            "include/QtCore5Compat/QMutableLinkedListIterator",
+            "include/QtCore5Compat/QRegExp",
+            "include/QtCore5Compat/QStringRef",
+            "include/QtCore5Compat/QTextCodec",
+            "include/QtCore5Compat/QTextDecoder",
+            "include/QtCore5Compat/QTextEncoder",
+            "include/QtCore5Compat/QXmlAttributes",
+            "include/QtCore5Compat/QXmlContentHandler",
+            "include/QtCore5Compat/QXmlDTDHandler",
+            "include/QtCore5Compat/QXmlDeclHandler",
+            "include/QtCore5Compat/QXmlDefaultHandler",
+            "include/QtCore5Compat/QXmlEntityResolver",
+            "include/QtCore5Compat/QXmlErrorHandler",
+            "include/QtCore5Compat/QXmlInputSource",
+            "include/QtCore5Compat/QXmlLexicalHandler",
+            "include/QtCore5Compat/QXmlLocator",
+            "include/QtCore5Compat/QXmlNamespaceSupport",
+            "include/QtCore5Compat/QXmlParseException",
+            "include/QtCore5Compat/QXmlReader",
+            "include/QtCore5Compat/QXmlSimpleReader",
+            "include/QtCore5Compat/QtCore5Compat",
+            "include/QtCore5Compat/QtCore5CompatDepends",
+            "include/QtCore5Compat/QtCore5CompatVersion",
+            "include/QtCore5Compat/qbinaryjson.h",
+            "include/QtCore5Compat/qcore5global.h",
+            "include/QtCore5Compat/qlinkedlist.h",
+            "include/QtCore5Compat/qregexp.h",
+            "include/QtCore5Compat/qstringref.h",
+            "include/QtCore5Compat/qtcore5compat-config.h",
+            "include/QtCore5Compat/qtcore5compatexports.h",
+            "include/QtCore5Compat/qtcore5compatversion.h",
+            "include/QtCore5Compat/qtextcodec.h",
+            "include/QtCore5Compat/qxml.h",
+            "lib/QtCore5Compat.framework/QtCore5Compat",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/6.12.1/QtCore5Compat/private/qbinaryjson_p.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/6.12.1/QtCore5Compat/private/qbinaryjsonarray_p.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/6.12.1/QtCore5Compat/private/qbinaryjsonobject_p.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/6.12.1/QtCore5Compat/private/qbinaryjsonvalue_p.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/6.12.1/QtCore5Compat/private/qcodecmacros_p.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/6.12.1/QtCore5Compat/private/qicucodec_p.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/6.12.1/QtCore5Compat/private/qisciicodec_p.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/6.12.1/QtCore5Compat/private/qlatincodec_p.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/6.12.1/QtCore5Compat/private/qsimplecodec_p.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/6.12.1/QtCore5Compat/private/qtcore5compat-config_p.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/6.12.1/QtCore5Compat/private/qtextcodec_p.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/6.12.1/QtCore5Compat/private/qtsciicodec_p.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/6.12.1/QtCore5Compat/private/qutfcodec_p.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/6.12.1/QtCore5Compat/private/qxml_p.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QBinaryJson",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QLinkedList",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QLinkedListData",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QLinkedListIterator",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QLinkedListNode",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QMutableLinkedListIterator",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QRegExp",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QStringRef",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QTextCodec",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QTextDecoder",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QTextEncoder",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QXmlAttributes",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QXmlContentHandler",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QXmlDTDHandler",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QXmlDeclHandler",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QXmlDefaultHandler",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QXmlEntityResolver",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QXmlErrorHandler",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QXmlInputSource",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QXmlLexicalHandler",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QXmlLocator",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QXmlNamespaceSupport",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QXmlParseException",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QXmlReader",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QXmlSimpleReader",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QtCore5Compat",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QtCore5CompatDepends",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/QtCore5CompatVersion",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/qbinaryjson.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/qcore5global.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/qlinkedlist.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/qregexp.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/qstringref.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/qtcore5compat-config.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/qtcore5compatexports.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/qtcore5compatversion.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/qtextcodec.h",
+            "lib/QtCore5Compat.framework/Versions/A/Headers/qxml.h",
+            "lib/QtCore5Compat.framework/Versions/A/QtCore5Compat",
+            "lib/QtCore5Compat.framework/Versions/A/Resources/Info.plist",
+            "lib/QtCore5Compat.framework/Versions/A/Resources/PrivacyInfo.xcprivacy",
+            "lib/QtCore5Compat.framework/Versions/A/Resources/QtCore5Compat.prl",
+            "lib/cmake/Qt6/FindWrapIconv.cmake",
+            "lib/cmake/Qt6BuildInternals/StandaloneTests/Qt5CompatTestsConfig.cmake",
+            "lib/cmake/Qt6Core5Compat/Qt6Core5CompatAdditionalTargetInfo.cmake",
+            "lib/cmake/Qt6Core5Compat/Qt6Core5CompatConfig.cmake",
+            "lib/cmake/Qt6Core5Compat/Qt6Core5CompatConfigVersion.cmake",
+            "lib/cmake/Qt6Core5Compat/Qt6Core5CompatConfigVersionImpl.cmake",
+            "lib/cmake/Qt6Core5Compat/Qt6Core5CompatDependencies.cmake",
+            "lib/cmake/Qt6Core5Compat/Qt6Core5CompatTargets-release.cmake",
+            "lib/cmake/Qt6Core5Compat/Qt6Core5CompatTargets.cmake",
+            "lib/cmake/Qt6Core5Compat/Qt6Core5CompatTargetsPrecheck.cmake",
+            "lib/cmake/Qt6Core5Compat/Qt6Core5CompatVersionlessAliasTargets.cmake",
+            "lib/cmake/Qt6Core5Compat/Qt6Core5CompatVersionlessTargets.cmake",
+            "lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateAdditionalTargetInfo.cmake",
+            "lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateConfig.cmake",
+            "lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateConfigVersion.cmake",
+            "lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateConfigVersionImpl.cmake",
+            "lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateDependencies.cmake",
+            "lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateTargets.cmake",
+            "lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateTargetsPrecheck.cmake",
+            "lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateVersionlessAliasTargets.cmake",
+            "lib/cmake/Qt6Core5CompatPrivate/Qt6Core5CompatPrivateVersionlessTargets.cmake",
+            "lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectspluginAdditionalTargetInfo.cmake",
+            "lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectspluginConfig.cmake",
+            "lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectspluginConfigVersion.cmake",
+            "lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectspluginConfigVersionImpl.cmake",
+            "lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectspluginTargets-release.cmake",
+            "lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectspluginTargets.cmake",
+            "lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectspluginTargetsPrecheck.cmake",
+            "lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectsprivateAdditionalTargetInfo.cmake",
+            "lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectsprivateConfig.cmake",
+            "lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectsprivateConfigVersion.cmake",
+            "lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectsprivateConfigVersionImpl.cmake",
+            "lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectsprivateTargets-release.cmake",
+            "lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectsprivateTargets.cmake",
+            "lib/cmake/Qt6Qml/QmlPlugins/Qt6qtgraphicaleffectsprivateTargetsPrecheck.cmake",
+            "lib/pkgconfig/Qt6Core5Compat.pc",
             "sbom.spdx.json",
-            "share/qt/metatypes/qt6canvas2dprivate_metatypes.json",
-            "share/qt/metatypes/qt6canvaspainter_metatypes.json",
-            "share/qt/mkspecs/modules/qt_lib_canvas2d_private.pri",
-            "share/qt/mkspecs/modules/qt_lib_canvaspainter.pri",
-            "share/qt/mkspecs/modules/qt_lib_canvaspainter_private.pri",
-            "share/qt/modules/Canvas2DPrivate.json",
-            "share/qt/modules/CanvasPainter.json",
-            "share/qt/qml/QtCanvas2D/libcanvas2dplugin.dylib",
-            "share/qt/qml/QtCanvas2D/plugins.qmltypes",
-            "share/qt/qml/QtCanvas2D/qmldir",
-            "share/qt/sbom/qtcanvaspainter-6.12.0.spdx"
+            "share/qt/metatypes/qt6core5compat_metatypes.json",
+            "share/qt/mkspecs/modules/qt_lib_core5compat.pri",
+            "share/qt/mkspecs/modules/qt_lib_core5compat_private.pri",
+            "share/qt/modules/Core5Compat.json",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/Blend.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/BrightnessContrast.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/ColorOverlay.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/Colorize.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/ConicalGradient.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/Desaturate.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/DirectionalBlur.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/Displace.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/DropShadow.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/FastBlur.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/GammaAdjust.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/GaussianBlur.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/Glow.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/HueSaturation.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/InnerShadow.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/LevelAdjust.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/LinearGradient.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/MaskedBlur.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/OpacityMask.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/RadialBlur.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/RadialGradient.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/RectangularGlow.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/RecursiveBlur.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/ThresholdMask.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/ZoomBlur.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/libqtgraphicaleffectsplugin.dylib",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/private/DropShadowBase.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/private/FastGlow.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/private/FastInnerShadow.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/private/GaussianDirectionalBlur.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/private/GaussianGlow.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/private/GaussianInnerShadow.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/private/GaussianMaskedBlur.qml",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/private/libqtgraphicaleffectsprivateplugin.dylib",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/private/plugins.qmltypes",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/private/qmldir",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/qmldir",
+            "share/qt/qml/Qt5Compat/GraphicalEffects/qtgraphicaleffectsplugin.qmltypes",
+            "share/qt/sbom/qt5compat-6.12.1.spdx"
           ],
-          "installed_size": 1955614
+          "installed_size": 3552381
         }
       }
     }
