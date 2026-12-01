@@ -2,10 +2,10 @@
   "qemu": {
     "formula": {
       "name": "qemu",
-      "pkg_version": "11.1.3",
+      "pkg_version": "11.1.4",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/q/qemu.rb",
       "tap_git_path": "Formula/q/qemu.rb",
-      "tap_git_revision": "f6680e7ccaf7b4ab83f4e86cc74f0e78551f2073",
+      "tap_git_revision": "be0714ffea47945b43ccc96d2e5d4790f22f616e",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Generic machine emulator and virtualizer",
       "license": "GPL-2.0-only",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "/usr/local/Cellar",
       "rebuild": 0,
-      "date": "2026-10-31T11:43:36Z",
+      "date": "2026-12-01T23:35:13Z",
       "tags": {
         "tahoe": {
-          "filename": "qemu-11.1.3.tahoe.bottle.tar.gz",
-          "local_filename": "qemu--11.1.3.tahoe.bottle.tar.gz",
-          "sha256": "fa15d3f81ea43fef73ba2ea8cef9ad884e2f782f52cd7c818ec30dd777138e56",
+          "filename": "qemu-11.1.4.tahoe.bottle.tar.gz",
+          "local_filename": "qemu--11.1.4.tahoe.bottle.tar.gz",
+          "sha256": "3cb07e308c7830bbfca0243b8bb285316ce383ec0d708499f0a083e925013333",
           "tab": {
-            "homebrew_version": "7.0.11",
+            "homebrew_version": "7.0.18",
             "changed_files": [
               "share/qemu/firmware/50-edk2-i386-secure.json",
               "share/qemu/firmware/50-edk2-x86_64-secure.json",
@@ -106,7 +106,7 @@
               "bin/qemu-system-xtensa",
               "bin/qemu-system-xtensaeb"
             ],
-            "source_modified_time": 1793217765,
+            "source_modified_time": 1796062052,
             "compiler": "clang",
             "runtime_dependencies": [
               {
@@ -147,10 +147,10 @@
               },
               {
                 "full_name": "libyaml",
-                "version": "0.2.5",
+                "version": "0.2.7",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "0.2.5",
+                "pkg_version": "0.2.7",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -174,19 +174,19 @@
               },
               {
                 "full_name": "glib",
-                "version": "2.90.1",
+                "version": "2.90.2",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2.90.1",
+                "pkg_version": "2.90.2",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
               {
                 "full_name": "ca-certificates",
-                "version": "2026-10-20",
+                "version": "2026-11-05",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-10-20",
+                "pkg_version": "2026-11-05",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -228,19 +228,19 @@
               },
               {
                 "full_name": "p11-kit",
-                "version": "0.26.5",
+                "version": "0.26.6",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "0.26.5",
+                "pkg_version": "0.26.6",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "gnutls",
-                "version": "3.8.13",
-                "revision": 2,
-                "bottle_rebuild": 1,
-                "pkg_version": "3.8.13_2",
+                "version": "3.8.14",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "3.8.14",
                 "declared_directly": true,
                 "compatibility_version": 2
               },
@@ -345,10 +345,10 @@
               },
               {
                 "full_name": "lz4",
-                "version": "1.10.0",
+                "version": "1.11.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.10.0",
+                "pkg_version": "1.11.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -363,10 +363,10 @@
               },
               {
                 "full_name": "zstd",
-                "version": "1.5.7",
-                "revision": 1,
+                "version": "1.6.0",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.5.7_1",
+                "pkg_version": "1.6.0",
                 "declared_directly": true,
                 "compatibility_version": 1
               }
@@ -384,503 +384,503 @@
           "binary_relocation_diagnostics": [
             {
               "path": "bin/qemu-system-alpha",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 4620704
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 4624144
             },
             {
               "path": "bin/qemu-system-alpha",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 5422268
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 5426318
             },
             {
               "path": "bin/qemu-system-alpha",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 5422427
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 5426477
             },
             {
               "path": "bin/qemu-system-alpha",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 5425423
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 5429473
             },
             {
               "path": "bin/qemu-system-sparc",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 3493474
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 3495202
             },
             {
               "path": "bin/qemu-system-sparc",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 4095665
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 4097630
             },
             {
               "path": "bin/qemu-system-sparc",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 4095824
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 4097789
             },
             {
               "path": "bin/qemu-system-sparc",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 4098820
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 4100785
             },
             {
               "path": "bin/qemu-storage-daemon",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 1535991
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 1537079
             },
             {
               "path": "bin/qemu-storage-daemon",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 1536150
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 1537238
             },
             {
               "path": "bin/qemu-system-sh4",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 4613819
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 4617243
             },
             {
               "path": "bin/qemu-system-sh4",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 5419762
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 5423780
             },
             {
               "path": "bin/qemu-system-sh4",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 5419921
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 5423939
             },
             {
               "path": "bin/qemu-system-sh4",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 5422917
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 5426935
             },
             {
               "path": "bin/qemu-img",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 1330896
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 1331952
             },
             {
               "path": "bin/qemu-img",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 1331055
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 1332111
             },
             {
               "path": "bin/qemu-system-xtensa",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 5094173
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 5097677
             },
             {
               "path": "bin/qemu-system-xtensa",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 5967942
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 5972040
             },
             {
               "path": "bin/qemu-system-xtensa",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 5968101
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 5972199
             },
             {
               "path": "bin/qemu-system-xtensa",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 5971097
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 5975195
             },
             {
               "path": "bin/qemu-system-avr",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 3333076
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 3334996
             },
             {
               "path": "bin/qemu-system-avr",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 3885625
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 3887798
             },
             {
               "path": "bin/qemu-system-avr",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 3885784
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 3887957
             },
             {
               "path": "bin/qemu-system-avr",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 3888780
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 3890953
             },
             {
               "path": "bin/qemu-system-sparc64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 4704894
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 4707822
             },
             {
               "path": "bin/qemu-system-sparc64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 5511783
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 5515305
             },
             {
               "path": "bin/qemu-system-sparc64",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 5511942
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 5515464
             },
             {
               "path": "bin/qemu-system-sparc64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 5514938
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 5518460
             },
             {
               "path": "bin/qemu-system-riscv32",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 5738541
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 5742045
             },
             {
               "path": "bin/qemu-system-riscv32",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 6624377
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 6628507
             },
             {
               "path": "bin/qemu-system-riscv32",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 6624536
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 6628666
             },
             {
               "path": "bin/qemu-system-riscv32",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 6627532
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 6631662
             },
             {
               "path": "bin/qemu-system-m68k",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 3852512
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 3854576
             },
             {
               "path": "bin/qemu-system-m68k",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 4503600
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 4505917
             },
             {
               "path": "bin/qemu-system-m68k",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 4503759
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 4506076
             },
             {
               "path": "bin/qemu-system-m68k",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 4506755
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 4509072
             },
             {
               "path": "bin/qemu-system-tricore",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 3435284
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 3437220
             },
             {
               "path": "bin/qemu-system-tricore",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 3976468
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 3978673
             },
             {
               "path": "bin/qemu-system-tricore",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 3976627
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 3978832
             },
             {
               "path": "bin/qemu-system-tricore",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 3979623
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 3981828
             },
             {
               "path": "bin/qemu-system-microblaze",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 3412192
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 3414176
             },
             {
               "path": "bin/qemu-system-microblaze",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 3987311
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 3989532
             },
             {
               "path": "bin/qemu-system-microblaze",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 3987470
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 3989691
             },
             {
               "path": "bin/qemu-system-microblaze",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 3990466
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 3992687
             },
             {
               "path": "bin/qemu-system-mipsel",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 5279132
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 5284556
             },
             {
               "path": "bin/qemu-system-mipsel",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 6115589
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 6121671
             },
             {
               "path": "bin/qemu-system-mipsel",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 6115748
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 6121830
             },
             {
               "path": "bin/qemu-system-mipsel",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 6118744
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 6124826
             },
             {
               "path": "bin/qemu-system-sh4eb",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 4613819
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 4617243
             },
             {
               "path": "bin/qemu-system-sh4eb",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 5419760
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 5423778
             },
             {
               "path": "bin/qemu-system-sh4eb",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 5419919
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 5423937
             },
             {
               "path": "bin/qemu-system-sh4eb",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 5422915
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 5426933
             },
             {
               "path": "bin/qemu-system-aarch64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 8860422
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 8866006
             },
             {
               "path": "bin/qemu-system-aarch64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 10045398
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 10051784
             },
             {
               "path": "bin/qemu-system-aarch64",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 10045557
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 10051943
             },
             {
               "path": "bin/qemu-system-aarch64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 10048553
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 10054939
             },
             {
               "path": "bin/qemu-nbd",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 1383644
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 1384748
             },
             {
               "path": "bin/qemu-nbd",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 1383803
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 1384907
             },
             {
               "path": "bin/qemu-edid",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
               "offset": 328220
             },
             {
               "path": "bin/qemu-edid",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
+              "string": "/usr/local/Cellar/qemu/11.1.4",
               "offset": 328379
             },
             {
               "path": "bin/qemu-system-loongarch64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 5214105
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 5217385
             },
             {
               "path": "bin/qemu-system-loongarch64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 6045797
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 6049671
             },
             {
               "path": "bin/qemu-system-loongarch64",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 6045956
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 6049830
             },
             {
               "path": "bin/qemu-system-loongarch64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 6048952
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 6052826
             },
             {
               "path": "bin/qemu-system-ppc",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 5610992
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 5614480
             },
             {
               "path": "bin/qemu-system-ppc",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 6521622
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 6525688
             },
             {
               "path": "bin/qemu-system-ppc",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 6521781
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 6525847
             },
             {
               "path": "bin/qemu-system-ppc",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 6524777
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 6528843
             },
             {
               "path": "bin/qemu-system-hppa",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 4706455
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 4709898
             },
             {
               "path": "bin/qemu-system-hppa",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 5512573
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 5516607
             },
             {
               "path": "bin/qemu-system-hppa",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 5512732
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 5516766
             },
             {
               "path": "bin/qemu-system-hppa",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 5515728
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 5519762
             },
             {
               "path": "bin/qemu-system-mips64el",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 5507846
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 5513142
             },
             {
               "path": "bin/qemu-system-mips64el",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 6371531
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 6377469
             },
             {
               "path": "bin/qemu-system-mips64el",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 6371690
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 6377628
             },
             {
               "path": "bin/qemu-system-mips64el",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 6374686
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 6380624
             },
             {
               "path": "bin/qemu-system-or1k",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 4544900
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 4548388
             },
             {
               "path": "bin/qemu-system-or1k",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 5339038
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 5343104
             },
             {
               "path": "bin/qemu-system-or1k",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 5339197
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 5343263
             },
             {
               "path": "bin/qemu-system-or1k",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 5342193
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 5346259
             },
             {
               "path": "bin/qemu-system-i386",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 5527512
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 5533048
             },
             {
               "path": "bin/qemu-system-i386",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 6452672
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 6458898
             },
             {
               "path": "bin/qemu-system-i386",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 6452831
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 6459057
             },
             {
               "path": "bin/qemu-system-i386",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 6455827
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 6462053
             },
             {
               "path": "bin/qemu-system-mips64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 5346444
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 5351772
             },
             {
               "path": "bin/qemu-system-mips64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 6187660
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 6193630
             },
             {
               "path": "bin/qemu-system-mips64",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 6187819
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 6193789
             },
             {
               "path": "bin/qemu-system-mips64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 6190815
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 6196785
             },
             {
               "path": "bin/qemu-system-rx",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 3364164
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 3365780
             },
             {
               "path": "bin/qemu-system-rx",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 3909206
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 3911075
             },
             {
               "path": "bin/qemu-system-rx",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 3909365
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 3911234
             },
             {
               "path": "bin/qemu-system-rx",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 3912361
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 3914230
             },
             {
               "path": "bin/qemu-system-riscv64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 5807517
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 5811229
             },
             {
               "path": "bin/qemu-system-riscv64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 6700618
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 6704956
             },
             {
               "path": "bin/qemu-system-riscv64",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 6700777
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 6705115
             },
             {
               "path": "bin/qemu-system-riscv64",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 6703773
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 6708111
             },
             {
               "path": "bin/qemu-system-xtensaeb",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/icons/hicolor/512x512/apps/qemu.png",
-              "offset": 5082461
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/icons/hicolor/512x512/apps/qemu.png",
+              "offset": 5085949
             },
             {
               "path": "bin/qemu-system-xtensaeb",
-              "string": "/usr/local/Cellar/qemu/11.1.3/bin",
-              "offset": 5956132
+              "string": "/usr/local/Cellar/qemu/11.1.4/bin",
+              "offset": 5960214
             },
             {
               "path": "bin/qemu-system-xtensaeb",
-              "string": "/usr/local/Cellar/qemu/11.1.3",
-              "offset": 5956291
+              "string": "/usr/local/Cellar/qemu/11.1.4",
+              "offset": 5960373
             },
             {
               "path": "bin/qemu-system-xtensaeb",
-              "string": "/usr/local/Cellar/qemu/11.1.3/share/qemu",
-              "offset": 5959287
+              "string": "/usr/local/Cellar/qemu/11.1.4/share/qemu",
+              "offset": 5963369
             }
           ],
           "sbom": {
@@ -888,20 +888,22 @@
               "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
               "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
               "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
+              "SPDXRef-Package-SPDXRef-libyaml-0.2e.2.2e.7",
               "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
-              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
+              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
               "SPDXRef-Package-SPDXRef-gmp-6.2e.3.2e.0",
-              "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.5",
+              "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.6",
+              "SPDXRef-Package-SPDXRef-gnutls-3.2e.8.2e.14",
               "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
               "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
               "SPDXRef-Package-SPDXRef-libslirp-4.2e.9.2e.7",
               "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
               "SPDXRef-Package-SPDXRef-libssh-0.2e.12.2e.2.5f.1",
               "SPDXRef-Package-SPDXRef-snappy-1.2e.3.2e.1",
-              "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+              "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
               "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-              "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
               "SPDXRef-Compiler"
             ],
             "packages": [
@@ -975,6 +977,29 @@
                 ]
               },
               {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libyaml-0.2e.2.2e.7",
+                "name": "libyaml",
+                "versionInfo": "0.2.7",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libyaml-0.2.7.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "363ccaa07524550b0bdf803122bb4774de2e833d403ad280905fc571936828b7"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libyaml@0.2.7",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
                 "SPDXID": "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
                 "name": "pcre2",
                 "versionInfo": "10.49",
@@ -998,47 +1023,47 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
                 "name": "glib",
-                "versionInfo": "2.90.1",
+                "versionInfo": "2.90.2",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "LGPL-2.1-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.2.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "3b0aaa12be31d6f764cdca91e2a75efe6f317eabba79a48bdf1467217a0ccbab"
+                    "checksumValue": "47cd058b8abc01f0833895f19872816790313c2a48891e21ef458c3566ab55b8"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/glib@2.90.1",
+                    "referenceLocator": "pkg:brew/glib@2.90.2",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
                 "name": "ca-certificates",
-                "versionInfo": "2026-10-20",
+                "versionInfo": "2026-11-05",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8589f4e61b3afcc5ea375aab11af1c891ec4c94421c699c2a5a4765078de4443",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "8589f4e61b3afcc5ea375aab11af1c891ec4c94421c699c2a5a4765078de4443"
+                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-10-20",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
                     "referenceType": "purl"
                   }
                 ]
@@ -1067,24 +1092,47 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.5",
+                "SPDXID": "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.6",
                 "name": "p11-kit",
-                "versionInfo": "0.26.5",
+                "versionInfo": "0.26.6",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/p11-kit-0.26.5.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/p11-kit-0.26.6.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "28df4ce7bd92b899411a8adc39fe2c6ba25e8042fcc96718d2cb677c23720ca6"
+                    "checksumValue": "8d1cd54c106dc57f3b83542bd7085d27cbedc4a74e06e20d10551c7adb136682"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/p11-kit@0.26.5",
+                    "referenceLocator": "pkg:brew/p11-kit@0.26.6",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-gnutls-3.2e.8.2e.14",
+                "name": "gnutls",
+                "versionInfo": "3.8.14",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.1-or-later AND GPL-3.0-only",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/gnutls-3.8.14.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "d0709a7a9622755aae019742b6d8d2c56e32d0ffa608aaf3e24d0617aaa812f2"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/gnutls@3.8.14",
                     "referenceType": "purl"
                   }
                 ]
@@ -1228,24 +1276,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
                 "name": "lz4",
-                "versionInfo": "1.10.0",
+                "versionInfo": "1.11.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-2-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.10.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.11.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "62eef88749aa17e5722eecc527fadab7bcc525375a5733f3da7507cabfd19b24"
+                    "checksumValue": "48d8c38df9412e0a3198698367f3afe9ada2c8055a77f5468cd59d85cb408f9a"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/lz4@1.10.0",
+                    "referenceLocator": "pkg:brew/lz4@1.11.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -1274,24 +1322,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "name": "zstd",
-                "versionInfo": "1.5.7_1",
+                "versionInfo": "1.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/zstd-1.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6"
+                    "checksumValue": "349623cbea2d97e70864ff9f5edea34d0e0eb5c9f9be39e0a9b9749cf7195e9b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/zstd@1.5.7_1",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -1326,17 +1374,22 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qemu"
               },
               {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libyaml-0.2e.2.2e.7",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qemu"
+              },
+              {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qemu"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qemu"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qemu"
               },
@@ -1346,7 +1399,12 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qemu"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.5",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.6",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-qemu"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-gnutls-3.2e.8.2e.14",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qemu"
               },
@@ -1381,7 +1439,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qemu"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qemu"
               },
@@ -1391,7 +1449,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qemu"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qemu"
               },
@@ -1611,7 +1669,7 @@
             "share/qemu/vof-nvram.bin",
             "share/qemu/vof.bin"
           ],
-          "installed_size": 716061472
+          "installed_size": 716233070
         }
       }
     }
