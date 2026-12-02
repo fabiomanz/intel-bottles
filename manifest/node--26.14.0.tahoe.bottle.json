@@ -2,10 +2,10 @@
   "node": {
     "formula": {
       "name": "node",
-      "pkg_version": "26.13.1_4",
+      "pkg_version": "26.14.0",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/n/node.rb",
       "tap_git_path": "Formula/n/node.rb",
-      "tap_git_revision": "d80cdc78e2714f6320c2e99cd0a48ecb68c8e4b7",
+      "tap_git_revision": "0df1aa777bf93150e2d7e7384389a715d09bd3be",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Open-source, cross-platform JavaScript runtime environment",
       "license": "MIT",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "/usr/local/Cellar",
       "rebuild": 0,
-      "date": "2026-11-25T17:57:36Z",
+      "date": "2026-12-02T03:19:35Z",
       "tags": {
         "tahoe": {
-          "filename": "node-26.13.1_4.tahoe.bottle.tar.gz",
-          "local_filename": "node--26.13.1_4.tahoe.bottle.tar.gz",
-          "sha256": "77639fd27a1751d2ff43f4b1159208a7098cabad2d3da4bb92ad093ca7958518",
+          "filename": "node-26.14.0.tahoe.bottle.tar.gz",
+          "local_filename": "node--26.14.0.tahoe.bottle.tar.gz",
+          "sha256": "e8ed54d1b33c27546b56a0a270f80f7e1b515b2c9ff5cb1205befc08e01c1576",
           "tab": {
-            "homebrew_version": "7.0.16",
+            "homebrew_version": "7.0.18",
             "changed_files": [
               "include/node/config.gypi"
             ],
@@ -33,7 +33,7 @@
             "binary_relocation_files": [
               "lib/libnode.147.dylib"
             ],
-            "source_modified_time": 1794356420,
+            "source_modified_time": 1796077765,
             "compiler": "clang",
             "runtime_dependencies": [
               {
@@ -65,10 +65,10 @@
               },
               {
                 "full_name": "simdutf",
-                "version": "9.5.0",
+                "version": "9.5.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "9.5.0",
+                "pkg_version": "9.5.1",
                 "declared_directly": true,
                 "compatibility_version": 9
               },
@@ -110,10 +110,10 @@
               },
               {
                 "full_name": "libffi",
-                "version": "3.8.1",
+                "version": "3.8.2",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "3.8.1",
+                "pkg_version": "3.8.2",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -266,115 +266,130 @@
           "binary_relocation_diagnostics": [
             {
               "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/llhttp/include",
-              "offset": 24876370
-            },
-            {
-              "path": "lib/libnode.147.dylib",
               "string": "/usr/local/opt/libuv/include",
-              "offset": 24876414
-            },
-            {
-              "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/abseil/include",
-              "offset": 24876458
-            },
-            {
-              "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/ada-url/include",
-              "offset": 24876502
-            },
-            {
-              "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/simdjson/include",
-              "offset": 24876546
-            },
-            {
-              "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/simdutf/include",
-              "offset": 24876590
-            },
-            {
-              "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/brotli/include",
-              "offset": 24876634
-            },
-            {
-              "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/c-ares/include",
-              "offset": 24876678
-            },
-            {
-              "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/hdrhistogram_c/include",
-              "offset": 24876722
-            },
-            {
-              "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/highway/include",
-              "offset": 24876774
-            },
-            {
-              "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/merve/include",
-              "offset": 24876818
-            },
-            {
-              "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/nbytes/include",
-              "offset": 24876862
-            },
-            {
-              "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/libnghttp2/include",
-              "offset": 24876906
+              "offset": 25085203
             },
             {
               "path": "lib/libnode.147.dylib",
               "string": "/usr/local/opt/sqlite/include",
-              "offset": 24876958
-            },
-            {
-              "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/libffi/include",
-              "offset": 24877002
-            },
-            {
-              "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/uvwasi/include",
-              "offset": 24877046
-            },
-            {
-              "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/opt/zstd/include",
-              "offset": 24877090
+              "offset": 25085247
             },
             {
               "path": "lib/libnode.147.dylib",
               "string": "/usr/local/opt/openssl@4/include",
-              "offset": 24877134
+              "offset": 25085291
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/llhttp/include",
+              "offset": 25085451
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/libuv/include",
+              "offset": 25085495
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/abseil/include",
+              "offset": 25085539
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/ada-url/include",
+              "offset": 25085583
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/simdjson/include",
+              "offset": 25085627
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/simdutf/include",
+              "offset": 25085671
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/brotli/include",
+              "offset": 25085715
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/c-ares/include",
+              "offset": 25085759
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/hdrhistogram_c/include",
+              "offset": 25085803
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/highway/include",
+              "offset": 25085855
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/merve/include",
+              "offset": 25085899
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/nbytes/include",
+              "offset": 25085943
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/libnghttp2/include",
+              "offset": 25085987
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/sqlite/include",
+              "offset": 25086039
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/libffi/include",
+              "offset": 25086083
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/uvwasi/include",
+              "offset": 25086127
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/zstd/include",
+              "offset": 25086171
+            },
+            {
+              "path": "lib/libnode.147.dylib",
+              "string": "/usr/local/opt/openssl@4/include",
+              "offset": 25086215
             },
             {
               "path": "lib/libnode.147.dylib",
               "string": "/usr/local/opt/icu4c@79/include",
-              "offset": 24877178
+              "offset": 25086259
             },
             {
               "path": "lib/libnode.147.dylib",
-              "string": "/usr/local/Cellar/node/26.13.1_4",
-              "offset": 24855190
+              "string": "/usr/local/Cellar/node/26.14.0",
+              "offset": 25063771
             }
           ],
           "sbom": {
             "documentDescribes": [
               "SPDXRef-Package-SPDXRef-fmt-12.2e.2.2e.1",
               "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
-              "SPDXRef-Package-SPDXRef-simdutf-9.2e.5.2e.0",
+              "SPDXRef-Package-SPDXRef-simdutf-9.2e.5.2e.1",
               "SPDXRef-Package-SPDXRef-ada-url-4.2e.1.2e.1.5f.1",
               "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
               "SPDXRef-Package-SPDXRef-c-ares-1.2e.34.2e.9",
               "SPDXRef-Package-SPDXRef-hdrhistogram.5f.c-0.2e.12.2e.1",
-              "SPDXRef-Package-SPDXRef-libffi-3.2e.8.2e.1",
+              "SPDXRef-Package-SPDXRef-libffi-3.2e.8.2e.2",
               "SPDXRef-Package-SPDXRef-libnghttp2-1.2e.71.2e.0",
               "SPDXRef-Package-SPDXRef-libuv-1.2e.53.2e.0",
               "SPDXRef-Package-SPDXRef-llhttp-9.2e.4.2e.4",
@@ -438,24 +453,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-simdutf-9.2e.5.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-simdutf-9.2e.5.2e.1",
                 "name": "simdutf",
-                "versionInfo": "9.5.0",
+                "versionInfo": "9.5.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0 OR MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/simdutf-9.5.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/simdutf-9.5.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "7b17a25e542dbc4b48c37e5ddff1864fffce851fa6f7a07067fb2d1b18d64ec3"
+                    "checksumValue": "47b84bee176993db48cee5635902b4c6019b2519fec3d79f6e262a67bfc4e352"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/simdutf@9.5.0",
+                    "referenceLocator": "pkg:brew/simdutf@9.5.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -553,24 +568,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-libffi-3.2e.8.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-libffi-3.2e.8.2e.2",
                 "name": "libffi",
-                "versionInfo": "3.8.1",
+                "versionInfo": "3.8.2",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libffi-3.8.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libffi-3.8.2.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "2544af0e05cd338450c39ec36a82a757737d706cce4b7b122d0dba8a824d6051"
+                    "checksumValue": "fad84a3894a853f86a114606978b8deec23380962ad4dab2ba4c004c3cac1d80"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/libffi@3.8.1",
+                    "referenceLocator": "pkg:brew/libffi@3.8.2",
                     "referenceType": "purl"
                   }
                 ]
@@ -899,7 +914,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-node"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-simdutf-9.2e.5.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-simdutf-9.2e.5.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-node"
               },
@@ -924,7 +939,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-node"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-libffi-3.2e.8.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libffi-3.2e.8.2e.2",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-node"
               },
@@ -2711,6 +2726,7 @@
             "libexec/lib/node_modules/npm/node_modules/semver/internal/lrucache.js",
             "libexec/lib/node_modules/npm/node_modules/semver/internal/parse-options.js",
             "libexec/lib/node_modules/npm/node_modules/semver/internal/re.js",
+            "libexec/lib/node_modules/npm/node_modules/semver/internal/trim-comparator-whitespace.js",
             "libexec/lib/node_modules/npm/node_modules/semver/package.json",
             "libexec/lib/node_modules/npm/node_modules/semver/preload.js",
             "libexec/lib/node_modules/npm/node_modules/semver/range.bnf",
@@ -3084,7 +3100,7 @@
             "share/doc/node/lldb_commands.py",
             "share/man/man1/node.1"
           ],
-          "installed_size": 75365583
+          "installed_size": 75162755
         }
       }
     }
