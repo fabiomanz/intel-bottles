@@ -1,0 +1,278 @@
+{
+  "libgpg-error": {
+    "formula": {
+      "name": "libgpg-error",
+      "pkg_version": "1.62",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/lib/libgpg-error.rb",
+      "tap_git_path": "Formula/lib/libgpg-error.rb",
+      "tap_git_revision": "8a854e86e4fdba368de928acb3044479fbff57b9",
+      "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
+      "desc": "Common error values for all GnuPG components",
+      "license": "LGPL-2.1-or-later",
+      "homepage": "https://www.gnupg.org/related_software/libgpg-error/"
+    },
+    "bottle": {
+      "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
+      "cellar": "/usr/local/Cellar",
+      "rebuild": 0,
+      "date": "2026-12-03T04:19:45Z",
+      "tags": {
+        "tahoe": {
+          "filename": "libgpg-error-1.62.tahoe.bottle.tar.gz",
+          "local_filename": "libgpg-error--1.62.tahoe.bottle.tar.gz",
+          "sha256": "f921132483455638e1c038dc0855e30fe7ff415870ea30ad2df3096d936275e5",
+          "tab": {
+            "homebrew_version": "7.0.19",
+            "changed_files": [
+              "bin/gpg-error-config",
+              "lib/pkgconfig/gpg-error.pc"
+            ],
+            "linkage_files": [
+              "bin/gpg-error",
+              "lib/libgpg-error.0.dylib"
+            ],
+            "binary_relocation_files": [
+              "bin/gpg-error",
+              "lib/libgpg-error.0.dylib",
+              "lib/libgpg-error.a"
+            ],
+            "source_modified_time": 1796043813,
+            "compiler": "clang",
+            "runtime_dependencies": [
+              {
+                "full_name": "json-c",
+                "version": "0.19",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "0.19",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libunistring",
+                "version": "1.5",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.5",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "gettext",
+                "version": "1.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.0",
+                "declared_directly": true,
+                "compatibility_version": 1
+              }
+            ],
+            "arch": "x86_64",
+            "built_on": {
+              "os": "Macintosh",
+              "os_version": "macOS 26.6",
+              "cpu_family": "ivybridge",
+              "xcode": "26.6",
+              "clt": "26.6.0.0.1781586589",
+              "preferred_perl": "5.34"
+            }
+          },
+          "binary_relocation_diagnostics": [
+            {
+              "path": "bin/gpg-error",
+              "string": "/usr/local/Cellar/libgpg-error/1.62/share/locale",
+              "offset": 27946
+            },
+            {
+              "path": "bin/gpg-error",
+              "string": "/usr/local/Cellar/libgpg-error/1.62/share/libgpg-error/errorref.txt",
+              "offset": 28218
+            },
+            {
+              "path": "lib/libgpg-error.a",
+              "string": "/usr/local/Cellar/libgpg-error/1.62/share/locale",
+              "offset": 27611
+            },
+            {
+              "path": "lib/libgpg-error.0.dylib",
+              "string": "/usr/local/Cellar/libgpg-error/1.62/share/locale",
+              "offset": 89309
+            }
+          ],
+          "sbom": {
+            "documentDescribes": [
+              "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
+              "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
+              "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
+              "SPDXRef-Compiler"
+            ],
+            "packages": [
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
+                "name": "json-c",
+                "versionInfo": "0.19",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/json-c-0.19.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "188833fbe1b5b869c90375609885592f87f0ac77580a512e266e9b426cf0a154"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/json-c@0.19",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
+                "name": "libunistring",
+                "versionInfo": "1.5",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libunistring-1.5.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "9914a8c6c3e193c9f0b20df1d04a32f25d247f0cb62fd1501abf321e1d1d7757"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libunistring@1.5",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
+                "name": "gettext",
+                "versionInfo": "1.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-3.0-or-later AND LGPL-2.1-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/gettext-1.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "fe9d5337ff31e4f40b827b3463bd3fdc61b8f377277769f71e93baad0443bc96"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/gettext@1.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Compiler",
+                "name": "clang",
+                "versionInfo": "26.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "NOASSERTION",
+                "copyrightText": "NOASSERTION",
+                "downloadLocation": "NOASSERTION",
+                "checksums": [],
+                "externalRefs": []
+              }
+            ],
+            "relationships": [
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-libgpg-error"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-libgpg-error"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-libgpg-error"
+              },
+              {
+                "spdxElementId": "SPDXRef-Compiler",
+                "relationshipType": "BUILD_TOOL_OF",
+                "relatedSpdxElement": "SPDXRef-Archive-libgpg-error-src"
+              }
+            ]
+          },
+          "path_exec_files": [
+            "bin/gpg-error",
+            "bin/gpgrt-config",
+            "bin/gpg-error-config",
+            "bin/yat2m"
+          ],
+          "all_files": [
+            ".brew/libgpg-error.rb",
+            "AUTHORS",
+            "COPYING",
+            "COPYING.LIB",
+            "ChangeLog",
+            "INSTALL_RECEIPT.json",
+            "NEWS",
+            "README",
+            "bin/gpg-error",
+            "bin/gpg-error-config",
+            "bin/gpgrt-config",
+            "bin/yat2m",
+            "include/gpg-error.h",
+            "include/gpgrt.h",
+            "lib/libgpg-error.0.dylib",
+            "lib/libgpg-error.a",
+            "lib/libgpg-error.dylib",
+            "lib/pkgconfig/gpg-error.pc",
+            "sbom.spdx.json",
+            "share/aclocal/gpg-error.m4",
+            "share/aclocal/gpgrt.m4",
+            "share/common-lisp/source/gpg-error/gpg-error-codes.lisp",
+            "share/common-lisp/source/gpg-error/gpg-error-package.lisp",
+            "share/common-lisp/source/gpg-error/gpg-error.asd",
+            "share/common-lisp/source/gpg-error/gpg-error.lisp",
+            "share/info/gpgrt.info",
+            "share/libgpg-error/errorref.txt",
+            "share/locale/cs/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/da/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/de/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/eo/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/es/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/fr/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/hu/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/it/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/ja/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/nl/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/pl/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/pt/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/ro/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/ru/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/sr/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/sv/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/tr/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/uk/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/vi/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/zh_CN/LC_MESSAGES/libgpg-error.mo",
+            "share/locale/zh_TW/LC_MESSAGES/libgpg-error.mo",
+            "share/man/man1/gpg-error-config.1",
+            "share/man/man1/gpgrt-config.1"
+          ],
+          "installed_size": 1784780
+        }
+      }
+    }
+  }
+}

@@ -2,10 +2,10 @@
   "openssl@4": {
     "formula": {
       "name": "openssl@4",
-      "pkg_version": "4.1.0",
+      "pkg_version": "4.1.1",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/o/openssl@4.rb",
       "tap_git_path": "Formula/o/openssl@4.rb",
-      "tap_git_revision": "e76f87634795c83c1559cbff4053ba045e697285",
+      "tap_git_revision": "8a854e86e4fdba368de928acb3044479fbff57b9",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Cryptography and SSL/TLS Toolkit",
       "license": "Apache-2.0",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "/usr/local/Cellar",
       "rebuild": 0,
-      "date": "2026-10-25T10:27:46Z",
+      "date": "2026-12-03T04:26:43Z",
       "tags": {
         "tahoe": {
-          "filename": "openssl%404-4.1.0.tahoe.bottle.tar.gz",
-          "local_filename": "openssl@4--4.1.0.tahoe.bottle.tar.gz",
-          "sha256": "665a16d966b1a4542d1e9dd6022bba18468402ce6a82edd578a484de82a1429f",
+          "filename": "openssl%404-4.1.1.tahoe.bottle.tar.gz",
+          "local_filename": "openssl@4--4.1.1.tahoe.bottle.tar.gz",
+          "sha256": "afb3bedcbf76e83f2bf8626107570cda7374eecd7ab4e8ddf583ccf1d553e6e5",
           "tab": {
-            "homebrew_version": "7.0.10",
+            "homebrew_version": "7.0.19",
             "changed_files": [
               "lib/pkgconfig/libcrypto.pc",
               "lib/pkgconfig/libssl.pc",
@@ -38,15 +38,15 @@
               "lib/libcrypto.4.dylib",
               "lib/libcrypto.a"
             ],
-            "source_modified_time": 1792757804,
+            "source_modified_time": 1796134114,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "ca-certificates",
-                "version": "2026-10-20",
+                "version": "2026-11-05",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-10-20",
+                "pkg_version": "2026-11-05",
                 "declared_directly": true,
                 "compatibility_version": 1
               }
@@ -64,85 +64,85 @@
           "binary_relocation_diagnostics": [
             {
               "path": "lib/libcrypto.a",
-              "string": "/usr/local/Cellar/openssl@4/4.1.0/lib/ossl-modules",
-              "offset": 3669200
+              "string": "/usr/local/Cellar/openssl@4/4.1.1/lib/ossl-modules",
+              "offset": 3670312
             },
             {
               "path": "lib/libcrypto.4.dylib",
-              "string": "/usr/local/Cellar/openssl@4/4.1.0/lib/ossl-modules",
-              "offset": 3562951
+              "string": "/usr/local/Cellar/openssl@4/4.1.1/lib/ossl-modules",
+              "offset": 3566054
             },
             {
               "path": "lib/libcrypto.a",
               "string": "/usr/local/etc/openssl@4/ct_log_list.cnf",
-              "offset": 1853096
+              "offset": 1853408
             },
             {
               "path": "lib/libcrypto.a",
               "string": "/usr/local/etc/openssl@4",
-              "offset": 6600471
+              "offset": 6602463
             },
             {
               "path": "lib/libcrypto.a",
               "string": "/usr/local/etc/openssl@4/certs",
-              "offset": 6600496
+              "offset": 6602488
             },
             {
               "path": "lib/libcrypto.a",
               "string": "/usr/local/etc/openssl@4/cert.pem",
-              "offset": 6600527
+              "offset": 6602519
             },
             {
               "path": "lib/libcrypto.4.dylib",
               "string": "/usr/local/etc/openssl@4/ct_log_list.cnf",
-              "offset": 3524861
+              "offset": 3527949
             },
             {
               "path": "lib/libcrypto.4.dylib",
               "string": "/usr/local/etc/openssl@4",
-              "offset": 3562926
+              "offset": 3566029
             },
             {
               "path": "lib/libcrypto.4.dylib",
               "string": "/usr/local/etc/openssl@4/private",
-              "offset": 3653242
+              "offset": 3656346
             },
             {
               "path": "lib/libcrypto.4.dylib",
               "string": "/usr/local/etc/openssl@4/certs",
-              "offset": 3653275
+              "offset": 3656379
             },
             {
               "path": "lib/libcrypto.4.dylib",
               "string": "/usr/local/etc/openssl@4/cert.pem",
-              "offset": 3653306
+              "offset": 3656410
             }
           ],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
               "SPDXRef-Compiler"
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
                 "name": "ca-certificates",
-                "versionInfo": "2026-10-20",
+                "versionInfo": "2026-11-05",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8589f4e61b3afcc5ea375aab11af1c891ec4c94421c699c2a5a4765078de4443",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "8589f4e61b3afcc5ea375aab11af1c891ec4c94421c699c2a5a4765078de4443"
+                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-10-20",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
                     "referenceType": "purl"
                   }
                 ]
@@ -162,7 +162,7 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-openssl.40.4"
               },
@@ -177,6 +177,15 @@
             "bin/openssl"
           ],
           "all_files": [
+            ".bottle/etc/openssl@4/certs/.keepme",
+            ".bottle/etc/openssl@4/ct_log_list.cnf",
+            ".bottle/etc/openssl@4/ct_log_list.cnf.dist",
+            ".bottle/etc/openssl@4/misc/CA.pl",
+            ".bottle/etc/openssl@4/misc/tsget",
+            ".bottle/etc/openssl@4/misc/tsget.pl",
+            ".bottle/etc/openssl@4/openssl.cnf",
+            ".bottle/etc/openssl@4/openssl.cnf.dist",
+            ".bottle/etc/openssl@4/private/.keepme",
             ".brew/openssl@4.rb",
             "AUTHORS.md",
             "CHANGES.md",
@@ -522,18 +531,22 @@
             "share/man/man3/ASN1_STRING_TABLE_add.3ssl.gz",
             "share/man/man3/ASN1_STRING_TABLE_cleanup.3ssl.gz",
             "share/man/man3/ASN1_STRING_TABLE_get.3ssl.gz",
+            "share/man/man3/ASN1_STRING_clear_free.3ssl.gz",
             "share/man/man3/ASN1_STRING_cmp.3ssl.gz",
+            "share/man/man3/ASN1_STRING_copy.3ssl.gz",
             "share/man/man3/ASN1_STRING_dup.3ssl.gz",
             "share/man/man3/ASN1_STRING_free.3ssl.gz",
             "share/man/man3/ASN1_STRING_get0_data.3ssl.gz",
             "share/man/man3/ASN1_STRING_get_length.3ssl.gz",
             "share/man/man3/ASN1_STRING_length.3ssl.gz",
+            "share/man/man3/ASN1_STRING_length_set.3ssl.gz",
             "share/man/man3/ASN1_STRING_new.3ssl.gz",
             "share/man/man3/ASN1_STRING_new_not_owned.3ssl.gz",
             "share/man/man3/ASN1_STRING_print.3ssl.gz",
             "share/man/man3/ASN1_STRING_print_ex.3ssl.gz",
             "share/man/man3/ASN1_STRING_print_ex_fp.3ssl.gz",
             "share/man/man3/ASN1_STRING_set.3ssl.gz",
+            "share/man/man3/ASN1_STRING_set0.3ssl.gz",
             "share/man/man3/ASN1_STRING_set1_data.3ssl.gz",
             "share/man/man3/ASN1_STRING_set1_string.3ssl.gz",
             "share/man/man3/ASN1_STRING_to_UTF8.3ssl.gz",
@@ -7038,7 +7051,7 @@
             "share/man/man7/ssl.7ssl.gz",
             "share/man/man7/x509.7ssl.gz"
           ],
-          "installed_size": 25134860
+          "installed_size": 25232063
         }
       }
     }
