@@ -2,10 +2,10 @@
   "awscli": {
     "formula": {
       "name": "awscli",
-      "pkg_version": "2.43.0",
+      "pkg_version": "2.43.2",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/a/awscli.rb",
       "tap_git_path": "Formula/a/awscli.rb",
-      "tap_git_revision": "be0714ffea47945b43ccc96d2e5d4790f22f616e",
+      "tap_git_revision": "ef3a510b78c5ccc84cb06b0b5926da9ebd75659b",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Official Amazon AWS command-line interface",
       "license": "Apache-2.0",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-12-01T23:24:58Z",
+      "date": "2026-12-03T04:54:31Z",
       "tags": {
         "tahoe": {
-          "filename": "awscli-2.43.0.tahoe.bottle.tar.gz",
-          "local_filename": "awscli--2.43.0.tahoe.bottle.tar.gz",
-          "sha256": "50c917af057e3e9589eb09a8c70530c6e917151ab0d2ad7b674ac34266bda387",
+          "filename": "awscli-2.43.2.tahoe.bottle.tar.gz",
+          "local_filename": "awscli--2.43.2.tahoe.bottle.tar.gz",
+          "sha256": "a36cbf2d09684297d26bff0604191cb41253ab3246052b8aad06aa4d84eef453",
           "tab": {
-            "homebrew_version": "7.0.18",
+            "homebrew_version": "7.0.19",
             "changed_files": [
               "libexec/bin/aws",
               "libexec/bin/aws_completer",
@@ -47,15 +47,14 @@
               "libexec/lib/python3.15/site-packages/_awscrt.abi3-darwin.so"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1796091823,
+            "source_modified_time": 1796228490,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "aws-c-common",
-                "version": "1.0.6",
+                "version": "1.0.7",
                 "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "1.0.6",
+                "pkg_version": "1.0.7",
                 "declared_directly": true,
                 "compatibility_version": 2
               },
@@ -70,10 +69,10 @@
               },
               {
                 "full_name": "openssl@4",
-                "version": "4.1.0",
+                "version": "4.1.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "4.1.0",
+                "pkg_version": "4.1.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -106,10 +105,9 @@
               },
               {
                 "full_name": "aws-c-io",
-                "version": "1.1.2",
+                "version": "1.1.3",
                 "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "1.1.2",
+                "pkg_version": "1.1.3",
                 "declared_directly": true,
                 "compatibility_version": 3
               },
@@ -162,6 +160,7 @@
                 "full_name": "aws-c-mqtt",
                 "version": "1.1.5",
                 "revision": 0,
+                "bottle_rebuild": 0,
                 "pkg_version": "1.1.5",
                 "declared_directly": true,
                 "compatibility_version": 4
@@ -252,18 +251,17 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-aws-c-common-1.2e.0.2e.6",
               "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
-              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
               "SPDXRef-Package-SPDXRef-aws-c-cal-1.2e.0.2e.0.5f.1",
               "SPDXRef-Package-SPDXRef-aws-c-compression-1.2e.0.2e.0",
               "SPDXRef-Package-SPDXRef-s2n-1.2e.7.2e.14",
-              "SPDXRef-Package-SPDXRef-aws-c-io-1.2e.1.2e.2",
               "SPDXRef-Package-SPDXRef-aws-c-http-1.2e.3.2e.1",
               "SPDXRef-Package-SPDXRef-aws-c-sdkutils-1.2e.0.2e.1",
               "SPDXRef-Package-SPDXRef-aws-c-auth-1.2e.1.2e.0",
               "SPDXRef-Package-SPDXRef-aws-checksums-1.2e.0.2e.1",
               "SPDXRef-Package-SPDXRef-aws-c-event-stream-1.2e.0.2e.0.5f.1",
+              "SPDXRef-Package-SPDXRef-aws-c-mqtt-1.2e.1.2e.5",
               "SPDXRef-Package-SPDXRef-aws-c-s3-1.2e.5.2e.2.5f.3",
               "SPDXRef-Package-SPDXRef-mpdecimal-4.2e.0.2e.1",
               "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
@@ -275,29 +273,6 @@
               "SPDXRef-Compiler"
             ],
             "packages": [
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-aws-c-common-1.2e.0.2e.6",
-                "name": "aws-c-common",
-                "versionInfo": "1.0.6",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/aws-c-common-1.0.6.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "4efa5ee79ca0d97ae01bdc631cb3049f899249c76aacdedfd8346522c0a20c45"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/aws-c-common@1.0.6",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
               {
                 "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
                 "name": "ca-certificates",
@@ -322,24 +297,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
                 "name": "openssl@4",
-                "versionInfo": "4.1.0",
+                "versionInfo": "4.1.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "665a16d966b1a4542d1e9dd6022bba18468402ce6a82edd578a484de82a1429f"
+                    "checksumValue": "afb3bedcbf76e83f2bf8626107570cda7374eecd7ab4e8ddf583ccf1d553e6e5"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/openssl%404@4.1.0",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -409,29 +384,6 @@
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceLocator": "pkg:brew/s2n@1.7.14",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-aws-c-io-1.2e.1.2e.2",
-                "name": "aws-c-io",
-                "versionInfo": "1.1.2",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/aws-c-io-1.1.2.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "10124b04499ce2d751e6a8391802d5328dbf91be9a87656fc6e8d62aacb51a03"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/aws-c-io@1.1.2",
                     "referenceType": "purl"
                   }
                 ]
@@ -547,6 +499,29 @@
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceLocator": "pkg:brew/aws-c-event-stream@1.0.0_1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-aws-c-mqtt-1.2e.1.2e.5",
+                "name": "aws-c-mqtt",
+                "versionInfo": "1.1.5",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Apache-2.0",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/aws-c-mqtt-1.1.5.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "99773fcb43281c5e4b6dc897e28f31d0a15d1c3ae56801046a80e461fe01a883"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/aws-c-mqtt@1.1.5",
                     "referenceType": "purl"
                   }
                 ]
@@ -750,17 +725,12 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-aws-c-common-1.2e.0.2e.6",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-awscli"
-              },
-              {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-awscli"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-awscli"
               },
@@ -776,11 +746,6 @@
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-s2n-1.2e.7.2e.14",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-awscli"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-aws-c-io-1.2e.1.2e.2",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-awscli"
               },
@@ -806,6 +771,11 @@
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-aws-c-event-stream-1.2e.0.2e.0.5f.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-awscli"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-aws-c-mqtt-1.2e.1.2e.5",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-awscli"
               },
@@ -988,6 +958,7 @@
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/acm-pca/2017-08-22/completions-1.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/acm-pca/2017-08-22/endpoint-rule-set-1.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/acm-pca/2017-08-22/paginators-1.json",
+            "libexec/lib/python3.15/site-packages/awscli/botocore/data/acm-pca/2017-08-22/paginators-1.sdk-extras.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/acm-pca/2017-08-22/service-2.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/acm-pca/2017-08-22/waiters-2.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/agent-discovery/2022-07-26/endpoint-rule-set-1.json",
@@ -1119,6 +1090,10 @@
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/artifact/2018-05-10/paginators-1.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/artifact/2018-05-10/service-2.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/artifact/2018-05-10/waiters-2.json",
+            "libexec/lib/python3.15/site-packages/awscli/botocore/data/assurance/2022-07-26/endpoint-rule-set-1.json",
+            "libexec/lib/python3.15/site-packages/awscli/botocore/data/assurance/2022-07-26/paginators-1.json",
+            "libexec/lib/python3.15/site-packages/awscli/botocore/data/assurance/2022-07-26/paginators-1.sdk-extras.json",
+            "libexec/lib/python3.15/site-packages/awscli/botocore/data/assurance/2022-07-26/service-2.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/athena/2017-05-18/completions-1.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/athena/2017-05-18/endpoint-rule-set-1.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/athena/2017-05-18/paginators-1.json",
@@ -1457,6 +1432,10 @@
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/connectscheduling/2026-07-16/endpoint-rule-set-1.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/connectscheduling/2026-07-16/paginators-1.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/connectscheduling/2026-07-16/service-2.json",
+            "libexec/lib/python3.15/site-packages/awscli/botocore/data/context/2022-07-26/endpoint-rule-set-1.json",
+            "libexec/lib/python3.15/site-packages/awscli/botocore/data/context/2022-07-26/paginators-1.json",
+            "libexec/lib/python3.15/site-packages/awscli/botocore/data/context/2022-07-26/paginators-1.sdk-extras.json",
+            "libexec/lib/python3.15/site-packages/awscli/botocore/data/context/2022-07-26/service-2.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/continuum/2022-07-26/endpoint-rule-set-1.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/continuum/2022-07-26/paginators-1.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/continuum/2022-07-26/service-2.json",
@@ -9521,11 +9500,11 @@
             "libexec/lib/python3.15/site-packages/awscli/topics/topic-tags.json",
             "libexec/lib/python3.15/site-packages/awscli/topictags.py",
             "libexec/lib/python3.15/site-packages/awscli/utils.py",
-            "libexec/lib/python3.15/site-packages/awscli-2.43.0.dist-info/INSTALLER",
-            "libexec/lib/python3.15/site-packages/awscli-2.43.0.dist-info/METADATA",
-            "libexec/lib/python3.15/site-packages/awscli-2.43.0.dist-info/REQUESTED",
-            "libexec/lib/python3.15/site-packages/awscli-2.43.0.dist-info/WHEEL",
-            "libexec/lib/python3.15/site-packages/awscli-2.43.0.dist-info/licenses/LICENSE.txt",
+            "libexec/lib/python3.15/site-packages/awscli-2.43.2.dist-info/INSTALLER",
+            "libexec/lib/python3.15/site-packages/awscli-2.43.2.dist-info/METADATA",
+            "libexec/lib/python3.15/site-packages/awscli-2.43.2.dist-info/REQUESTED",
+            "libexec/lib/python3.15/site-packages/awscli-2.43.2.dist-info/WHEEL",
+            "libexec/lib/python3.15/site-packages/awscli-2.43.2.dist-info/licenses/LICENSE.txt",
             "libexec/lib/python3.15/site-packages/awscrt/__init__.py",
             "libexec/lib/python3.15/site-packages/awscrt/_test.py",
             "libexec/lib/python3.15/site-packages/awscrt/aio/__init__.py",
@@ -16050,7 +16029,7 @@
             "share/zsh/site-functions/_aws",
             "share/zsh/site-functions/aws_zsh_completer.sh"
           ],
-          "installed_size": 180054786
+          "installed_size": 181892451
         }
       }
     }

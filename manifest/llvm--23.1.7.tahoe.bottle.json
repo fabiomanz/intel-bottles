@@ -2,10 +2,10 @@
   "llvm": {
     "formula": {
       "name": "llvm",
-      "pkg_version": "23.1.6",
+      "pkg_version": "23.1.7",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/l/llvm.rb",
       "tap_git_path": "Formula/l/llvm.rb",
-      "tap_git_revision": "3bc258c5e3f72a66803c7fd117e2769715f0cf2c",
+      "tap_git_revision": "ef3a510b78c5ccc84cb06b0b5926da9ebd75659b",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Next-gen compiler infrastructure",
       "license": "Apache-2.0 WITH LLVM-exception",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-11-18T17:31:12Z",
+      "date": "2026-12-03T08:47:32Z",
       "tags": {
         "tahoe": {
-          "filename": "llvm-23.1.6.tahoe.bottle.tar.gz",
-          "local_filename": "llvm--23.1.6.tahoe.bottle.tar.gz",
-          "sha256": "0988b1f5ad664c9fa86d36be9a7667a22579e45b61492198eda5825063f28e7c",
+          "filename": "llvm-23.1.7.tahoe.bottle.tar.gz",
+          "local_filename": "llvm--23.1.7.tahoe.bottle.tar.gz",
+          "sha256": "e3814cfada50154eb688ba09c0476d01f23027d2292a61b3bf06f2ea7a5687f4",
           "tab": {
-            "homebrew_version": "7.0.14",
+            "homebrew_version": "7.0.19",
             "changed_files": [
               "lib/python3.10/site-packages/clang/cindex.py",
               "lib/python3.11/site-packages/clang/cindex.py",
@@ -84,7 +84,7 @@
               "lib/unwind/libunwind.1.0.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1794833175,
+            "source_modified_time": 1796071322,
             "compiler": "clang",
             "runtime_dependencies": [
               {
@@ -107,10 +107,10 @@
               },
               {
                 "full_name": "zstd",
-                "version": "1.5.7",
-                "revision": 1,
+                "version": "1.6.0",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.5.7_1",
+                "pkg_version": "1.6.0",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -139,7 +139,7 @@
             "documentDescribes": [
               "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
               "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-              "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
               "SPDXRef-Package-SPDXRef-z3-5.2e.4.2e.1",
               "SPDXRef-Compiler"
             ],
@@ -191,24 +191,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "name": "zstd",
-                "versionInfo": "1.5.7_1",
+                "versionInfo": "1.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/zstd-1.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6"
+                    "checksumValue": "349623cbea2d97e70864ff9f5edea34d0e0eb5c9f9be39e0a9b9749cf7195e9b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/zstd@1.5.7_1",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -261,7 +261,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-llvm"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-llvm"
               },
@@ -450,7 +450,7 @@
             "INSTALL_RECEIPT.json",
             "LICENSE.TXT",
             "README.md",
-            "Toolchains/LLVM23.1.6.xctoolchain/Info.plist",
+            "Toolchains/LLVM23.1.7.xctoolchain/Info.plist",
             "bin/FileCheck",
             "bin/UnicodeNameMappingGenerator",
             "bin/amdgpu-arch",
@@ -9784,7 +9784,7 @@
             "share/vim/vimfiles/syntax/mlir.vim",
             "share/vim/vimfiles/syntax/tablegen.vim"
           ],
-          "installed_size": 1662532499
+          "installed_size": 1662534167
         }
       }
     }

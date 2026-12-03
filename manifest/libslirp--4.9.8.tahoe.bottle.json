@@ -2,10 +2,10 @@
   "libslirp": {
     "formula": {
       "name": "libslirp",
-      "pkg_version": "4.9.7",
+      "pkg_version": "4.9.8",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/lib/libslirp.rb",
       "tap_git_path": "Formula/lib/libslirp.rb",
-      "tap_git_revision": "f1755b40e90c30529ec736309e2543ab53ff410d",
+      "tap_git_revision": "ef3a510b78c5ccc84cb06b0b5926da9ebd75659b",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "General purpose TCP-IP emulator",
       "license": "BSD-3-Clause",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-10-30T11:50:56Z",
+      "date": "2026-12-03T04:52:07Z",
       "tags": {
         "tahoe": {
-          "filename": "libslirp-4.9.7.tahoe.bottle.tar.gz",
-          "local_filename": "libslirp--4.9.7.tahoe.bottle.tar.gz",
-          "sha256": "47d9eff8616a35515ac9dfdd650fcabc282e8bf7610f906ab65609e091666e1d",
+          "filename": "libslirp-4.9.8.tahoe.bottle.tar.gz",
+          "local_filename": "libslirp--4.9.8.tahoe.bottle.tar.gz",
+          "sha256": "a2a795ff5ad5e556b7acdac6a65c08b1045a3576a6d7b2b561e0a69ab6b3ae5d",
           "tab": {
-            "homebrew_version": "7.0.11",
+            "homebrew_version": "7.0.19",
             "changed_files": [
               "lib/pkgconfig/slirp.pc"
             ],
@@ -30,7 +30,7 @@
               "lib/libslirp.0.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1793323373,
+            "source_modified_time": 1796255137,
             "compiler": "clang",
             "runtime_dependencies": [
               {
@@ -48,7 +48,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "0.19",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "libunistring",
@@ -70,10 +71,10 @@
               },
               {
                 "full_name": "glib",
-                "version": "2.90.1",
+                "version": "2.90.2",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2.90.1",
+                "pkg_version": "2.90.2",
                 "declared_directly": true,
                 "compatibility_version": 1
               }
@@ -95,7 +96,7 @@
               "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
               "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
               "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
-              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
               "SPDXRef-Compiler"
             ],
             "packages": [
@@ -192,24 +193,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
                 "name": "glib",
-                "versionInfo": "2.90.1",
+                "versionInfo": "2.90.2",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "LGPL-2.1-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.2.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "3b0aaa12be31d6f764cdca91e2a75efe6f317eabba79a48bdf1467217a0ccbab"
+                    "checksumValue": "47cd058b8abc01f0833895f19872816790313c2a48891e21ef458c3566ab55b8"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/glib@2.90.1",
+                    "referenceLocator": "pkg:brew/glib@2.90.2",
                     "referenceType": "purl"
                   }
                 ]
@@ -249,7 +250,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-libslirp"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-libslirp"
               },
@@ -276,7 +277,7 @@
             "lib/pkgconfig/slirp.pc",
             "sbom.spdx.json"
           ],
-          "installed_size": 378055
+          "installed_size": 378372
         }
       }
     }
