@@ -2,10 +2,10 @@
   "mpg123": {
     "formula": {
       "name": "mpg123",
-      "pkg_version": "1.33.7",
+      "pkg_version": "1.34.0",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/m/mpg123.rb",
       "tap_git_path": "Formula/m/mpg123.rb",
-      "tap_git_revision": "52b61f5ef99b03c18032c38a4a3de85d226a0e7e",
+      "tap_git_revision": "5e58fab8e8c1416b8e4461a1d5764310ac49db39",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "MP3 player for Linux and UNIX",
       "license": "LGPL-2.1-only",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "/usr/local/Cellar",
       "rebuild": 0,
-      "date": "2026-09-30T18:44:17Z",
+      "date": "2026-12-04T05:39:26Z",
       "tags": {
         "tahoe": {
-          "filename": "mpg123-1.33.7.tahoe.bottle.tar.gz",
-          "local_filename": "mpg123--1.33.7.tahoe.bottle.tar.gz",
-          "sha256": "568914f036d13546b887cd973a9f56526e1c3992c619d83a2b80fc0b9757ddc1",
+          "filename": "mpg123-1.34.0.tahoe.bottle.tar.gz",
+          "local_filename": "mpg123--1.34.0.tahoe.bottle.tar.gz",
+          "sha256": "9aead5288cdfd8439279544c9eb7fbc2865a2148eb4de684985d7248c1797609",
           "tab": {
-            "homebrew_version": "7.0.7",
+            "homebrew_version": "7.0.19",
             "changed_files": [
               "lib/pkgconfig/libmpg123.pc",
               "lib/pkgconfig/libout123.pc",
@@ -41,7 +41,7 @@
               "lib/libout123.0.dylib",
               "lib/libout123.a"
             ],
-            "source_modified_time": 1785706166,
+            "source_modified_time": 1796347262,
             "compiler": "clang",
             "runtime_dependencies": [],
             "arch": "x86_64",
@@ -57,13 +57,13 @@
           "binary_relocation_diagnostics": [
             {
               "path": "lib/libout123.a",
-              "string": "/usr/local/Cellar/mpg123/1.33.7/lib/mpg123",
-              "offset": 60909
+              "string": "/usr/local/Cellar/mpg123/1.34.0/lib/mpg123",
+              "offset": 60925
             },
             {
               "path": "lib/libout123.0.dylib",
-              "string": "/usr/local/Cellar/mpg123/1.33.7/lib/mpg123",
-              "offset": 34529
+              "string": "/usr/local/Cellar/mpg123/1.34.0/lib/mpg123",
+              "offset": 34545
             }
           ],
           "sbom": {
@@ -134,7 +134,7 @@
             "share/man/man1/mpg123.1",
             "share/man/man1/out123.1"
           ],
-          "installed_size": 1640843
+          "installed_size": 1653192
         }
       }
     }
