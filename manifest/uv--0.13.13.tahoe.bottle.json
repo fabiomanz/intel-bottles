@@ -1,36 +1,32 @@
 {
-  "libffi": {
+  "uv": {
     "formula": {
-      "name": "libffi",
-      "pkg_version": "3.8.2",
-      "path": "Library/Taps/homebrew/homebrew-core/Formula/lib/libffi.rb",
-      "tap_git_path": "Formula/lib/libffi.rb",
-      "tap_git_revision": "ebeda71918cd59b4f93629bc22d157a218b4d6d2",
+      "name": "uv",
+      "pkg_version": "0.13.13",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/u/uv.rb",
+      "tap_git_path": "Formula/u/uv.rb",
+      "tap_git_revision": "13095b0471f99694ba35021622a80d6aa369e35c",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
-      "desc": "Portable Foreign Function Interface library",
-      "license": "MIT",
-      "homepage": "https://sourceware.org/libffi/"
+      "desc": "Extremely fast Python package installer and resolver, written in Rust",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://docs.astral.sh/uv/"
     },
     "bottle": {
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
-      "cellar": "any",
+      "cellar": "any_skip_relocation",
       "rebuild": 0,
-      "date": "2026-11-26T14:25:32Z",
+      "date": "2026-12-05T14:40:01Z",
       "tags": {
         "tahoe": {
-          "filename": "libffi-3.8.2.tahoe.bottle.tar.gz",
-          "local_filename": "libffi--3.8.2.tahoe.bottle.tar.gz",
-          "sha256": "fad84a3894a853f86a114606978b8deec23380962ad4dab2ba4c004c3cac1d80",
+          "filename": "uv-0.13.13.tahoe.bottle.tar.gz",
+          "local_filename": "uv--0.13.13.tahoe.bottle.tar.gz",
+          "sha256": "dfa4a8e0a26ae5729bed40169c845c5e61e54e36536a77ee2143b9eac72653f1",
           "tab": {
-            "homebrew_version": "7.0.16",
-            "changed_files": [
-              "lib/pkgconfig/libffi.pc"
-            ],
-            "linkage_files": [
-              "lib/libffi.8.dylib"
-            ],
+            "homebrew_version": "7.0.19",
+            "changed_files": [],
+            "linkage_files": [],
             "binary_relocation_files": [],
-            "source_modified_time": 1795638282,
+            "source_modified_time": 1796394790,
             "compiler": "clang",
             "runtime_dependencies": [],
             "arch": "x86_64",
@@ -66,32 +62,34 @@
               {
                 "spdxElementId": "SPDXRef-Compiler",
                 "relationshipType": "BUILD_TOOL_OF",
-                "relatedSpdxElement": "SPDXRef-Archive-libffi-src"
+                "relatedSpdxElement": "SPDXRef-Archive-uv-src"
               }
             ]
           },
-          "path_exec_files": [],
-          "all_files": [
-            ".brew/libffi.rb",
-            "ChangeLog",
-            "INSTALL_RECEIPT.json",
-            "LICENSE",
-            "LICENSE-BUILDTOOLS",
-            "README.md",
-            "include/ffi.h",
-            "include/ffitarget.h",
-            "lib/libffi.8.dylib",
-            "lib/libffi.a",
-            "lib/libffi.dylib",
-            "lib/pkgconfig/libffi.pc",
-            "sbom.spdx.json",
-            "share/info/libffi.info",
-            "share/man/man3/ffi.3",
-            "share/man/man3/ffi_call.3",
-            "share/man/man3/ffi_prep_cif.3",
-            "share/man/man3/ffi_prep_cif_var.3"
+          "path_exec_files": [
+            "bin/uvx",
+            "bin/uv"
           ],
-          "installed_size": 999797
+          "all_files": [
+            ".brew/uv.rb",
+            ".crates.toml",
+            ".crates2.json",
+            "CHANGELOG.md",
+            "INSTALL_RECEIPT.json",
+            "LICENSE-APACHE",
+            "LICENSE-MIT",
+            "README.md",
+            "bin/uv",
+            "bin/uvx",
+            "etc/bash_completion.d/uv",
+            "etc/bash_completion.d/uvx",
+            "sbom.spdx.json",
+            "share/fish/vendor_completions.d/uv.fish",
+            "share/fish/vendor_completions.d/uvx.fish",
+            "share/zsh/site-functions/_uv",
+            "share/zsh/site-functions/_uvx"
+          ],
+          "installed_size": 40641272
         }
       }
     }

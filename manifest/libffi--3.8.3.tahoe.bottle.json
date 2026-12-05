@@ -1,36 +1,36 @@
 {
-  "bear": {
+  "libffi": {
     "formula": {
-      "name": "bear",
-      "pkg_version": "4.2.4",
-      "path": "Library/Taps/homebrew/homebrew-core/Formula/b/bear.rb",
-      "tap_git_path": "Formula/b/bear.rb",
-      "tap_git_revision": "8e7a23a3001fb8db13c9f13e3d71f6a6f0f49e78",
+      "name": "libffi",
+      "pkg_version": "3.8.3",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/lib/libffi.rb",
+      "tap_git_path": "Formula/lib/libffi.rb",
+      "tap_git_revision": "13095b0471f99694ba35021622a80d6aa369e35c",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
-      "desc": "Generate compilation database for clang tooling",
-      "license": "GPL-3.0-or-later",
-      "homepage": "https://github.com/rizsotto/Bear"
+      "desc": "Portable Foreign Function Interface library",
+      "license": "MIT",
+      "homepage": "https://sourceware.org/libffi/"
     },
     "bottle": {
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-11-02T13:06:09Z",
+      "date": "2026-12-05T13:48:52Z",
       "tags": {
         "tahoe": {
-          "filename": "bear-4.2.4.tahoe.bottle.tar.gz",
-          "local_filename": "bear--4.2.4.tahoe.bottle.tar.gz",
-          "sha256": "b63b4c7f38500b886b1f152145e2f9ff66d51df22b010ff6c517b9026c68bb73",
+          "filename": "libffi-3.8.3.tahoe.bottle.tar.gz",
+          "local_filename": "libffi--3.8.3.tahoe.bottle.tar.gz",
+          "sha256": "50a8b683f7c3e195df780802f153c561fd0de51c6878dfd1cb2907b4aa9b2c7f",
           "tab": {
-            "homebrew_version": "7.0.12",
+            "homebrew_version": "7.0.19",
             "changed_files": [
-              "bin/bear"
+              "lib/pkgconfig/libffi.pc"
             ],
             "linkage_files": [
-              "libexec/bear/lib/libexec.dylib"
+              "lib/libffi.8.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1793588867,
+            "source_modified_time": 1796390068,
             "compiler": "clang",
             "runtime_dependencies": [],
             "arch": "x86_64",
@@ -66,28 +66,32 @@
               {
                 "spdxElementId": "SPDXRef-Compiler",
                 "relationshipType": "BUILD_TOOL_OF",
-                "relatedSpdxElement": "SPDXRef-Archive-bear-src"
+                "relatedSpdxElement": "SPDXRef-Archive-libffi-src"
               }
             ]
           },
-          "path_exec_files": [
-            "bin/bear"
-          ],
+          "path_exec_files": [],
           "all_files": [
-            ".brew/bear.rb",
-            "COPYING",
+            ".brew/libffi.rb",
+            "ChangeLog",
             "INSTALL_RECEIPT.json",
+            "LICENSE",
+            "LICENSE-BUILDTOOLS",
             "README.md",
-            "bin/bear",
-            "libexec/bear/bin/bear-driver",
-            "libexec/bear/bin/bear-wrapper",
-            "libexec/bear/lib/libexec.dylib",
+            "include/ffi.h",
+            "include/ffitarget.h",
+            "lib/libffi.8.dylib",
+            "lib/libffi.a",
+            "lib/libffi.dylib",
+            "lib/pkgconfig/libffi.pc",
             "sbom.spdx.json",
-            "share/doc/bear/COPYING",
-            "share/doc/bear/README.md",
-            "share/man/man1/bear.1"
+            "share/info/libffi.info",
+            "share/man/man3/ffi.3",
+            "share/man/man3/ffi_call.3",
+            "share/man/man3/ffi_prep_cif.3",
+            "share/man/man3/ffi_prep_cif_var.3"
           ],
-          "installed_size": 4358601
+          "installed_size": 1168259
         }
       }
     }

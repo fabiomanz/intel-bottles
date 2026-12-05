@@ -2,10 +2,10 @@
   "awscli": {
     "formula": {
       "name": "awscli",
-      "pkg_version": "2.43.2",
+      "pkg_version": "2.43.3",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/a/awscli.rb",
       "tap_git_path": "Formula/a/awscli.rb",
-      "tap_git_revision": "ef3a510b78c5ccc84cb06b0b5926da9ebd75659b",
+      "tap_git_revision": "13095b0471f99694ba35021622a80d6aa369e35c",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Official Amazon AWS command-line interface",
       "license": "Apache-2.0",
@@ -15,12 +15,12 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-12-03T04:54:31Z",
+      "date": "2026-12-05T13:58:37Z",
       "tags": {
         "tahoe": {
-          "filename": "awscli-2.43.2.tahoe.bottle.tar.gz",
-          "local_filename": "awscli--2.43.2.tahoe.bottle.tar.gz",
-          "sha256": "a36cbf2d09684297d26bff0604191cb41253ab3246052b8aad06aa4d84eef453",
+          "filename": "awscli-2.43.3.tahoe.bottle.tar.gz",
+          "local_filename": "awscli--2.43.3.tahoe.bottle.tar.gz",
+          "sha256": "36b5d7398c319d698a2b6899ba2c537165cdb6dbd4596ab2a76dc568712ace49",
           "tab": {
             "homebrew_version": "7.0.19",
             "changed_files": [
@@ -47,23 +47,24 @@
               "libexec/lib/python3.15/site-packages/_awscrt.abi3-darwin.so"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1796228490,
+            "source_modified_time": 1796411117,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "aws-c-common",
                 "version": "1.0.7",
                 "revision": 0,
+                "bottle_rebuild": 0,
                 "pkg_version": "1.0.7",
                 "declared_directly": true,
                 "compatibility_version": 2
               },
               {
                 "full_name": "ca-certificates",
-                "version": "2026-11-05",
+                "version": "2026-12-03",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-11-05",
+                "pkg_version": "2026-12-03",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -96,18 +97,17 @@
               },
               {
                 "full_name": "s2n",
-                "version": "1.7.14",
+                "version": "1.7.15",
                 "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "1.7.14",
+                "pkg_version": "1.7.15",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "aws-c-io",
-                "version": "1.1.3",
+                "version": "1.1.4",
                 "revision": 0,
-                "pkg_version": "1.1.3",
+                "pkg_version": "1.1.4",
                 "declared_directly": true,
                 "compatibility_version": 3
               },
@@ -167,10 +167,9 @@
               },
               {
                 "full_name": "aws-c-s3",
-                "version": "1.5.2",
-                "revision": 3,
-                "bottle_rebuild": 0,
-                "pkg_version": "1.5.2_3",
+                "version": "1.5.3",
+                "revision": 0,
+                "pkg_version": "1.5.3",
                 "declared_directly": true,
                 "compatibility_version": 8
               },
@@ -203,10 +202,10 @@
               },
               {
                 "full_name": "xz",
-                "version": "5.8.4",
+                "version": "5.8.5",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "5.8.4",
+                "pkg_version": "5.8.5",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -251,22 +250,21 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+              "SPDXRef-Package-SPDXRef-aws-c-common-1.2e.0.2e.7",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
               "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
               "SPDXRef-Package-SPDXRef-aws-c-cal-1.2e.0.2e.0.5f.1",
               "SPDXRef-Package-SPDXRef-aws-c-compression-1.2e.0.2e.0",
-              "SPDXRef-Package-SPDXRef-s2n-1.2e.7.2e.14",
               "SPDXRef-Package-SPDXRef-aws-c-http-1.2e.3.2e.1",
               "SPDXRef-Package-SPDXRef-aws-c-sdkutils-1.2e.0.2e.1",
               "SPDXRef-Package-SPDXRef-aws-c-auth-1.2e.1.2e.0",
               "SPDXRef-Package-SPDXRef-aws-checksums-1.2e.0.2e.1",
               "SPDXRef-Package-SPDXRef-aws-c-event-stream-1.2e.0.2e.0.5f.1",
               "SPDXRef-Package-SPDXRef-aws-c-mqtt-1.2e.1.2e.5",
-              "SPDXRef-Package-SPDXRef-aws-c-s3-1.2e.5.2e.2.5f.3",
               "SPDXRef-Package-SPDXRef-mpdecimal-4.2e.0.2e.1",
               "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
               "SPDXRef-Package-SPDXRef-sqlite-3.2e.54.2e.1",
-              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
               "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
               "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
               "SPDXRef-Package-SPDXRef-python.40.3.2e.15-3.2e.15.2e.2",
@@ -274,24 +272,47 @@
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
-                "name": "ca-certificates",
-                "versionInfo": "2026-11-05",
+                "SPDXID": "SPDXRef-Package-SPDXRef-aws-c-common-1.2e.0.2e.7",
+                "name": "aws-c-common",
+                "versionInfo": "1.0.7",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
+                "licenseConcluded": "Apache-2.0",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/aws-c-common-1.0.7.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
+                    "checksumValue": "20085dd6791283b6cb14ea5110e1603f5ddce1a12a12c170a6dbf48cde19fcfe"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
+                    "referenceLocator": "pkg:brew/aws-c-common@1.0.7",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
+                "name": "ca-certificates",
+                "versionInfo": "2026-12-03",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MPL-2.0",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-12-03",
                     "referenceType": "purl"
                   }
                 ]
@@ -361,29 +382,6 @@
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceLocator": "pkg:brew/aws-c-compression@1.0.0",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-s2n-1.2e.7.2e.14",
-                "name": "s2n",
-                "versionInfo": "1.7.14",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/s2n-1.7.14.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "310d162d65d5797c2eb98e74bfd45e84622dea07b4598f4b84c506b887baf067"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/s2n@1.7.14",
                     "referenceType": "purl"
                   }
                 ]
@@ -527,29 +525,6 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-aws-c-s3-1.2e.5.2e.2.5f.3",
-                "name": "aws-c-s3",
-                "versionInfo": "1.5.2_3",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/aws-c-s3-1.5.2_3.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "fefbbdaadc0a28bfd2014e9cdf22efe237cb6c1c43d5391101754b9c2e0cdda1"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/aws-c-s3@1.5.2_3",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
                 "SPDXID": "SPDXRef-Package-SPDXRef-mpdecimal-4.2e.0.2e.1",
                 "name": "mpdecimal",
                 "versionInfo": "4.0.1",
@@ -619,24 +594,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "name": "xz",
-                "versionInfo": "5.8.4",
+                "versionInfo": "5.8.5",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "0BSD AND GPL-2.0-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.4.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.5.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "54a648c4197b0299ee2d37527ca6a23447abe65342f8f8c0ed68e154f4593b0f"
+                    "checksumValue": "e4fecd22cbe2cbf10926f2a6be3aa1046abe76de69fddf67c31e856da9d19523"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/xz@5.8.4",
+                    "referenceLocator": "pkg:brew/xz@5.8.5",
                     "referenceType": "purl"
                   }
                 ]
@@ -725,7 +700,12 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-aws-c-common-1.2e.0.2e.7",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-awscli"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-awscli"
               },
@@ -741,11 +721,6 @@
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-aws-c-compression-1.2e.0.2e.0",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-awscli"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-s2n-1.2e.7.2e.14",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-awscli"
               },
@@ -780,11 +755,6 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-awscli"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-aws-c-s3-1.2e.5.2e.2.5f.3",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-awscli"
-              },
-              {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-mpdecimal-4.2e.0.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-awscli"
@@ -800,7 +770,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-awscli"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-awscli"
               },
@@ -2299,6 +2269,10 @@
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/partnercentral-account/2025-04-04/paginators-1.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/partnercentral-account/2025-04-04/service-2.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/partnercentral-account/2025-04-04/waiters-2.json",
+            "libexec/lib/python3.15/site-packages/awscli/botocore/data/partnercentral-analytics/2018-05-10/endpoint-rule-set-1.json",
+            "libexec/lib/python3.15/site-packages/awscli/botocore/data/partnercentral-analytics/2018-05-10/paginators-1.json",
+            "libexec/lib/python3.15/site-packages/awscli/botocore/data/partnercentral-analytics/2018-05-10/service-2.json",
+            "libexec/lib/python3.15/site-packages/awscli/botocore/data/partnercentral-analytics/2018-05-10/waiters-2.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/partnercentral-benefits/2018-05-10/endpoint-rule-set-1.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/partnercentral-benefits/2018-05-10/paginators-1.json",
             "libexec/lib/python3.15/site-packages/awscli/botocore/data/partnercentral-benefits/2018-05-10/service-2.json",
@@ -9500,11 +9474,11 @@
             "libexec/lib/python3.15/site-packages/awscli/topics/topic-tags.json",
             "libexec/lib/python3.15/site-packages/awscli/topictags.py",
             "libexec/lib/python3.15/site-packages/awscli/utils.py",
-            "libexec/lib/python3.15/site-packages/awscli-2.43.2.dist-info/INSTALLER",
-            "libexec/lib/python3.15/site-packages/awscli-2.43.2.dist-info/METADATA",
-            "libexec/lib/python3.15/site-packages/awscli-2.43.2.dist-info/REQUESTED",
-            "libexec/lib/python3.15/site-packages/awscli-2.43.2.dist-info/WHEEL",
-            "libexec/lib/python3.15/site-packages/awscli-2.43.2.dist-info/licenses/LICENSE.txt",
+            "libexec/lib/python3.15/site-packages/awscli-2.43.3.dist-info/INSTALLER",
+            "libexec/lib/python3.15/site-packages/awscli-2.43.3.dist-info/METADATA",
+            "libexec/lib/python3.15/site-packages/awscli-2.43.3.dist-info/REQUESTED",
+            "libexec/lib/python3.15/site-packages/awscli-2.43.3.dist-info/WHEEL",
+            "libexec/lib/python3.15/site-packages/awscli-2.43.3.dist-info/licenses/LICENSE.txt",
             "libexec/lib/python3.15/site-packages/awscrt/__init__.py",
             "libexec/lib/python3.15/site-packages/awscrt/_test.py",
             "libexec/lib/python3.15/site-packages/awscrt/aio/__init__.py",
@@ -16029,7 +16003,7 @@
             "share/zsh/site-functions/_aws",
             "share/zsh/site-functions/aws_zsh_completer.sh"
           ],
-          "installed_size": 181892451
+          "installed_size": 182087334
         }
       }
     }
