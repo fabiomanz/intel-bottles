@@ -2,10 +2,10 @@
   "pre-commit": {
     "formula": {
       "name": "pre-commit",
-      "pkg_version": "4.7.0_2",
+      "pkg_version": "4.7.0_3",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/p/pre-commit.rb",
       "tap_git_path": "Formula/p/pre-commit.rb",
-      "tap_git_revision": "4c30c8f84ccef0aafd182799b3e0776676170676",
+      "tap_git_revision": "a94b5ab5e8c8f629a10e2165d958876197e82267",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Framework for managing multi-language pre-commit hooks",
       "license": "MIT",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-10-25T11:10:38Z",
+      "date": "2026-12-06T14:11:24Z",
       "tags": {
         "tahoe": {
-          "filename": "pre-commit-4.7.0_2.tahoe.bottle.tar.gz",
-          "local_filename": "pre-commit--4.7.0_2.tahoe.bottle.tar.gz",
-          "sha256": "4276718b37ea237dcb4be41730fadf4d56ec482e6a56a91292085fad63b2d431",
+          "filename": "pre-commit-4.7.0_3.tahoe.bottle.tar.gz",
+          "local_filename": "pre-commit--4.7.0_3.tahoe.bottle.tar.gz",
+          "sha256": "7bde16f65e70d6579fc546529b7a21dd269e9cccd7d9ef171ce894f887f3edb3",
           "tab": {
-            "homebrew_version": "7.0.10",
+            "homebrew_version": "7.0.19",
             "changed_files": [
               "libexec/bin/identify-cli",
               "libexec/bin/nodeenv",
@@ -40,19 +40,19 @@
             "runtime_dependencies": [
               {
                 "full_name": "libyaml",
-                "version": "0.2.5",
+                "version": "0.2.7",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "0.2.5",
+                "pkg_version": "0.2.7",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
               {
                 "full_name": "ca-certificates",
-                "version": "2026-10-20",
+                "version": "2026-12-03",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-10-20",
+                "pkg_version": "2026-12-03",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -67,11 +67,12 @@
               },
               {
                 "full_name": "openssl@4",
-                "version": "4.1.0",
+                "version": "4.1.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "4.1.0",
-                "declared_directly": false
+                "pkg_version": "4.1.1",
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "readline",
@@ -93,36 +94,39 @@
               },
               {
                 "full_name": "xz",
-                "version": "5.8.4",
+                "version": "5.8.5",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "5.8.4",
+                "pkg_version": "5.8.5",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "lz4",
-                "version": "1.10.0",
+                "version": "1.11.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.10.0",
-                "declared_directly": false
+                "pkg_version": "1.11.1",
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "zstd",
-                "version": "1.5.7",
-                "revision": 1,
+                "version": "1.6.0",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.5.7_1",
+                "pkg_version": "1.6.0",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "python@3.15",
-                "version": "3.15.1",
+                "version": "3.15.2",
                 "revision": 0,
-                "pkg_version": "3.15.1",
-                "declared_directly": true
+                "bottle_rebuild": 0,
+                "pkg_version": "3.15.2",
+                "declared_directly": true,
+                "compatibility_version": 1
               }
             ],
             "arch": "x86_64",
@@ -138,36 +142,61 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
+              "SPDXRef-Package-SPDXRef-libyaml-0.2e.2.2e.7",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
               "SPDXRef-Package-SPDXRef-mpdecimal-4.2e.0.2e.1",
-              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
               "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
               "SPDXRef-Package-SPDXRef-sqlite-3.2e.54.2e.1",
-              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-              "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
-              "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
+              "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
+              "SPDXRef-Package-SPDXRef-python.40.3.2e.15-3.2e.15.2e.2",
               "SPDXRef-Compiler"
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
-                "name": "ca-certificates",
-                "versionInfo": "2026-10-20",
+                "SPDXID": "SPDXRef-Package-SPDXRef-libyaml-0.2e.2.2e.7",
+                "name": "libyaml",
+                "versionInfo": "0.2.7",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8589f4e61b3afcc5ea375aab11af1c891ec4c94421c699c2a5a4765078de4443",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libyaml-0.2.7.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "8589f4e61b3afcc5ea375aab11af1c891ec4c94421c699c2a5a4765078de4443"
+                    "checksumValue": "363ccaa07524550b0bdf803122bb4774de2e833d403ad280905fc571936828b7"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-10-20",
+                    "referenceLocator": "pkg:brew/libyaml@0.2.7",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
+                "name": "ca-certificates",
+                "versionInfo": "2026-12-03",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MPL-2.0",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-12-03",
                     "referenceType": "purl"
                   }
                 ]
@@ -196,24 +225,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
                 "name": "openssl@4",
-                "versionInfo": "4.1.0",
+                "versionInfo": "4.1.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "665a16d966b1a4542d1e9dd6022bba18468402ce6a82edd578a484de82a1429f"
+                    "checksumValue": "afb3bedcbf76e83f2bf8626107570cda7374eecd7ab4e8ddf583ccf1d553e6e5"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/openssl%404@4.1.0",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -265,70 +294,93 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "name": "xz",
-                "versionInfo": "5.8.4",
+                "versionInfo": "5.8.5",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "0BSD AND GPL-2.0-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.4.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.5.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "54a648c4197b0299ee2d37527ca6a23447abe65342f8f8c0ed68e154f4593b0f"
+                    "checksumValue": "e4fecd22cbe2cbf10926f2a6be3aa1046abe76de69fddf67c31e856da9d19523"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/xz@5.8.4",
+                    "referenceLocator": "pkg:brew/xz@5.8.5",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
                 "name": "lz4",
-                "versionInfo": "1.10.0",
+                "versionInfo": "1.11.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-2-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.10.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.11.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "62eef88749aa17e5722eecc527fadab7bcc525375a5733f3da7507cabfd19b24"
+                    "checksumValue": "48d8c38df9412e0a3198698367f3afe9ada2c8055a77f5468cd59d85cb408f9a"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/lz4@1.10.0",
+                    "referenceLocator": "pkg:brew/lz4@1.11.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "name": "zstd",
-                "versionInfo": "1.5.7_1",
+                "versionInfo": "1.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/zstd-1.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6"
+                    "checksumValue": "349623cbea2d97e70864ff9f5edea34d0e0eb5c9f9be39e0a9b9749cf7195e9b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/zstd@1.5.7_1",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-python.40.3.2e.15-3.2e.15.2e.2",
+                "name": "python@3.15",
+                "versionInfo": "3.15.2",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Python-2.0",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/python%403.15-3.15.2.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "9a3837095abff07a57c3ad7781c76ff4aabb4f41aacb92c0c1239dbb92abec68"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/python%403.15@3.15.2",
                     "referenceType": "purl"
                   }
                 ]
@@ -348,7 +400,12 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libyaml-0.2e.2.2e.7",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-pre-commit"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-pre-commit"
               },
@@ -358,7 +415,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-pre-commit"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-pre-commit"
               },
@@ -373,17 +430,22 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-pre-commit"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-pre-commit"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-pre-commit"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-pre-commit"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-python.40.3.2e.15-3.2e.15.2e.2",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-pre-commit"
               },
@@ -445,34 +507,82 @@
             "libexec/lib/python3.15/site-packages/distlib-0.4.4.dist-info/licenses/LICENSE.txt",
             "libexec/lib/python3.15/site-packages/distlib-0.4.4.dist-info/top_level.txt",
             "libexec/lib/python3.15/site-packages/filelock/__init__.py",
-            "libexec/lib/python3.15/site-packages/filelock/_api.py",
-            "libexec/lib/python3.15/site-packages/filelock/_async.py",
-            "libexec/lib/python3.15/site-packages/filelock/_async_read_write.py",
-            "libexec/lib/python3.15/site-packages/filelock/_descriptor.py",
-            "libexec/lib/python3.15/site-packages/filelock/_error.py",
-            "libexec/lib/python3.15/site-packages/filelock/_identity.py",
-            "libexec/lib/python3.15/site-packages/filelock/_lease.py",
-            "libexec/lib/python3.15/site-packages/filelock/_marker.py",
-            "libexec/lib/python3.15/site-packages/filelock/_read_write.py",
-            "libexec/lib/python3.15/site-packages/filelock/_soft.py",
-            "libexec/lib/python3.15/site-packages/filelock/_soft_protocol.py",
-            "libexec/lib/python3.15/site-packages/filelock/_soft_rw/__init__.py",
-            "libexec/lib/python3.15/site-packages/filelock/_soft_rw/_async.py",
-            "libexec/lib/python3.15/site-packages/filelock/_soft_rw/_protocol.py",
-            "libexec/lib/python3.15/site-packages/filelock/_soft_rw/_storage.py",
-            "libexec/lib/python3.15/site-packages/filelock/_soft_rw/_sync.py",
-            "libexec/lib/python3.15/site-packages/filelock/_strict.py",
-            "libexec/lib/python3.15/site-packages/filelock/_unix.py",
-            "libexec/lib/python3.15/site-packages/filelock/_util.py",
-            "libexec/lib/python3.15/site-packages/filelock/_windows.py",
+            "libexec/lib/python3.15/site-packages/filelock/_async_lock/__init__.py",
+            "libexec/lib/python3.15/site-packages/filelock/_async_lock/_acquire.py",
+            "libexec/lib/python3.15/site-packages/filelock/_async_lock/_backends.py",
+            "libexec/lib/python3.15/site-packages/filelock/_async_lock/_executor.py",
+            "libexec/lib/python3.15/site-packages/filelock/_async_lock/_lock.py",
+            "libexec/lib/python3.15/site-packages/filelock/_async_lock/_owners.py",
+            "libexec/lib/python3.15/site-packages/filelock/_async_lock/_release.py",
+            "libexec/lib/python3.15/site-packages/filelock/_async_lock/_transitions.py",
+            "libexec/lib/python3.15/site-packages/filelock/_core/__init__.py",
+            "libexec/lib/python3.15/site-packages/filelock/_core/_acquire.py",
+            "libexec/lib/python3.15/site-packages/filelock/_core/_errors.py",
+            "libexec/lib/python3.15/site-packages/filelock/_core/_fork.py",
+            "libexec/lib/python3.15/site-packages/filelock/_core/_lock.py",
+            "libexec/lib/python3.15/site-packages/filelock/_core/_registry.py",
+            "libexec/lib/python3.15/site-packages/filelock/_core/_release.py",
+            "libexec/lib/python3.15/site-packages/filelock/_core/_settings.py",
+            "libexec/lib/python3.15/site-packages/filelock/_core/_shutdown.py",
+            "libexec/lib/python3.15/site-packages/filelock/_core/_singleton.py",
+            "libexec/lib/python3.15/site-packages/filelock/_core/_state.py",
+            "libexec/lib/python3.15/site-packages/filelock/_filesystem/__init__.py",
+            "libexec/lib/python3.15/site-packages/filelock/_filesystem/_exchange.py",
+            "libexec/lib/python3.15/site-packages/filelock/_filesystem/_files.py",
+            "libexec/lib/python3.15/site-packages/filelock/_filesystem/_ownership.py",
+            "libexec/lib/python3.15/site-packages/filelock/_filesystem/_windows/__init__.py",
+            "libexec/lib/python3.15/site-packages/filelock/_filesystem/_windows/_directories.py",
+            "libexec/lib/python3.15/site-packages/filelock/_filesystem/_windows/_handles.py",
+            "libexec/lib/python3.15/site-packages/filelock/_filesystem/_windows/_oplocks.py",
+            "libexec/lib/python3.15/site-packages/filelock/_identity/__init__.py",
+            "libexec/lib/python3.15/site-packages/filelock/_identity/_host.py",
+            "libexec/lib/python3.15/site-packages/filelock/_identity/_process.py",
+            "libexec/lib/python3.15/site-packages/filelock/_native/__init__.py",
+            "libexec/lib/python3.15/site-packages/filelock/_native/_descriptor.py",
+            "libexec/lib/python3.15/site-packages/filelock/_native/_unix.py",
+            "libexec/lib/python3.15/site-packages/filelock/_native/_windows.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/__init__.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_exclusive/__init__.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_exclusive/_lock.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_exclusive/_marker.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_exclusive/_publication.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_exclusive/_recovery.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_lease.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_read_write/__init__.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_read_write/_async.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_read_write/_generations.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_read_write/_heartbeat.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_read_write/_hold.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_read_write/_lock.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_read_write/_participant.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_read_write/_storage.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_read_write/_sweep.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_records.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_strict/__init__.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_strict/_claims.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_strict/_directories.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_strict/_lock.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_strict/_publication.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_strict/_release.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_strict/_scan.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_strict/_sentinel.py",
+            "libexec/lib/python3.15/site-packages/filelock/_soft/_strict/_windows.py",
+            "libexec/lib/python3.15/site-packages/filelock/_sqlite/__init__.py",
+            "libexec/lib/python3.15/site-packages/filelock/_sqlite/_async.py",
+            "libexec/lib/python3.15/site-packages/filelock/_sqlite/_connection.py",
+            "libexec/lib/python3.15/site-packages/filelock/_sqlite/_fork.py",
+            "libexec/lib/python3.15/site-packages/filelock/_sqlite/_links.py",
+            "libexec/lib/python3.15/site-packages/filelock/_sqlite/_lock.py",
+            "libexec/lib/python3.15/site-packages/filelock/_sqlite/_transactions.py",
             "libexec/lib/python3.15/site-packages/filelock/asyncio.py",
             "libexec/lib/python3.15/site-packages/filelock/py.typed",
             "libexec/lib/python3.15/site-packages/filelock/version.py",
-            "libexec/lib/python3.15/site-packages/filelock-4.2.4.dist-info/INSTALLER",
-            "libexec/lib/python3.15/site-packages/filelock-4.2.4.dist-info/METADATA",
-            "libexec/lib/python3.15/site-packages/filelock-4.2.4.dist-info/REQUESTED",
-            "libexec/lib/python3.15/site-packages/filelock-4.2.4.dist-info/WHEEL",
-            "libexec/lib/python3.15/site-packages/filelock-4.2.4.dist-info/licenses/LICENSE",
+            "libexec/lib/python3.15/site-packages/filelock-4.3.3.dist-info/INSTALLER",
+            "libexec/lib/python3.15/site-packages/filelock-4.3.3.dist-info/METADATA",
+            "libexec/lib/python3.15/site-packages/filelock-4.3.3.dist-info/REQUESTED",
+            "libexec/lib/python3.15/site-packages/filelock-4.3.3.dist-info/WHEEL",
+            "libexec/lib/python3.15/site-packages/filelock-4.3.3.dist-info/licenses/LICENSE",
+            "libexec/lib/python3.15/site-packages/filelock-4.3.3.dist-info/sboms/filelock.cdx.json",
             "libexec/lib/python3.15/site-packages/identify/__init__.py",
             "libexec/lib/python3.15/site-packages/identify/cli.py",
             "libexec/lib/python3.15/site-packages/identify/extensions.py",
@@ -488,14 +598,14 @@
             "libexec/lib/python3.15/site-packages/identify-2.6.20.dist-info/entry_points.txt",
             "libexec/lib/python3.15/site-packages/identify-2.6.20.dist-info/licenses/LICENSE",
             "libexec/lib/python3.15/site-packages/identify-2.6.20.dist-info/top_level.txt",
-            "libexec/lib/python3.15/site-packages/nodeenv-1.11.0.dist-info/INSTALLER",
-            "libexec/lib/python3.15/site-packages/nodeenv-1.11.0.dist-info/METADATA",
-            "libexec/lib/python3.15/site-packages/nodeenv-1.11.0.dist-info/REQUESTED",
-            "libexec/lib/python3.15/site-packages/nodeenv-1.11.0.dist-info/WHEEL",
-            "libexec/lib/python3.15/site-packages/nodeenv-1.11.0.dist-info/entry_points.txt",
-            "libexec/lib/python3.15/site-packages/nodeenv-1.11.0.dist-info/licenses/AUTHORS",
-            "libexec/lib/python3.15/site-packages/nodeenv-1.11.0.dist-info/licenses/LICENSE",
-            "libexec/lib/python3.15/site-packages/nodeenv-1.11.0.dist-info/top_level.txt",
+            "libexec/lib/python3.15/site-packages/nodeenv-1.12.0.dist-info/INSTALLER",
+            "libexec/lib/python3.15/site-packages/nodeenv-1.12.0.dist-info/METADATA",
+            "libexec/lib/python3.15/site-packages/nodeenv-1.12.0.dist-info/REQUESTED",
+            "libexec/lib/python3.15/site-packages/nodeenv-1.12.0.dist-info/WHEEL",
+            "libexec/lib/python3.15/site-packages/nodeenv-1.12.0.dist-info/entry_points.txt",
+            "libexec/lib/python3.15/site-packages/nodeenv-1.12.0.dist-info/licenses/AUTHORS",
+            "libexec/lib/python3.15/site-packages/nodeenv-1.12.0.dist-info/licenses/LICENSE",
+            "libexec/lib/python3.15/site-packages/nodeenv-1.12.0.dist-info/top_level.txt",
             "libexec/lib/python3.15/site-packages/nodeenv.py",
             "libexec/lib/python3.15/site-packages/packaging/__init__.py",
             "libexec/lib/python3.15/site-packages/packaging/_elffile.py",
@@ -520,15 +630,18 @@
             "libexec/lib/python3.15/site-packages/packaging/tags.py",
             "libexec/lib/python3.15/site-packages/packaging/utils.py",
             "libexec/lib/python3.15/site-packages/packaging/version.py",
-            "libexec/lib/python3.15/site-packages/packaging-26.3.dist-info/INSTALLER",
-            "libexec/lib/python3.15/site-packages/packaging-26.3.dist-info/METADATA",
-            "libexec/lib/python3.15/site-packages/packaging-26.3.dist-info/REQUESTED",
-            "libexec/lib/python3.15/site-packages/packaging-26.3.dist-info/WHEEL",
-            "libexec/lib/python3.15/site-packages/packaging-26.3.dist-info/licenses/LICENSE",
-            "libexec/lib/python3.15/site-packages/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
-            "libexec/lib/python3.15/site-packages/packaging-26.3.dist-info/licenses/LICENSE.BSD",
+            "libexec/lib/python3.15/site-packages/packaging-26.4.dist-info/INSTALLER",
+            "libexec/lib/python3.15/site-packages/packaging-26.4.dist-info/METADATA",
+            "libexec/lib/python3.15/site-packages/packaging-26.4.dist-info/REQUESTED",
+            "libexec/lib/python3.15/site-packages/packaging-26.4.dist-info/WHEEL",
+            "libexec/lib/python3.15/site-packages/packaging-26.4.dist-info/licenses/LICENSE",
+            "libexec/lib/python3.15/site-packages/packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+            "libexec/lib/python3.15/site-packages/packaging-26.4.dist-info/licenses/LICENSE.BSD",
             "libexec/lib/python3.15/site-packages/platformdirs/__init__.py",
             "libexec/lib/python3.15/site-packages/platformdirs/__main__.py",
+            "libexec/lib/python3.15/site-packages/platformdirs/_android.py",
+            "libexec/lib/python3.15/site-packages/platformdirs/_paths.py",
+            "libexec/lib/python3.15/site-packages/platformdirs/_runtime.py",
             "libexec/lib/python3.15/site-packages/platformdirs/_xdg.py",
             "libexec/lib/python3.15/site-packages/platformdirs/android.py",
             "libexec/lib/python3.15/site-packages/platformdirs/api.py",
@@ -540,12 +653,13 @@
             "libexec/lib/python3.15/site-packages/platformdirs/unix.py",
             "libexec/lib/python3.15/site-packages/platformdirs/version.py",
             "libexec/lib/python3.15/site-packages/platformdirs/windows.py",
-            "libexec/lib/python3.15/site-packages/platformdirs-4.13.5.dist-info/INSTALLER",
-            "libexec/lib/python3.15/site-packages/platformdirs-4.13.5.dist-info/METADATA",
-            "libexec/lib/python3.15/site-packages/platformdirs-4.13.5.dist-info/REQUESTED",
-            "libexec/lib/python3.15/site-packages/platformdirs-4.13.5.dist-info/WHEEL",
-            "libexec/lib/python3.15/site-packages/platformdirs-4.13.5.dist-info/entry_points.txt",
-            "libexec/lib/python3.15/site-packages/platformdirs-4.13.5.dist-info/licenses/LICENSE",
+            "libexec/lib/python3.15/site-packages/platformdirs-4.14.9.dist-info/INSTALLER",
+            "libexec/lib/python3.15/site-packages/platformdirs-4.14.9.dist-info/METADATA",
+            "libexec/lib/python3.15/site-packages/platformdirs-4.14.9.dist-info/REQUESTED",
+            "libexec/lib/python3.15/site-packages/platformdirs-4.14.9.dist-info/WHEEL",
+            "libexec/lib/python3.15/site-packages/platformdirs-4.14.9.dist-info/entry_points.txt",
+            "libexec/lib/python3.15/site-packages/platformdirs-4.14.9.dist-info/licenses/LICENSE",
+            "libexec/lib/python3.15/site-packages/platformdirs-4.14.9.dist-info/sboms/platformdirs.cdx.json",
             "libexec/lib/python3.15/site-packages/pre_commit/__init__.py",
             "libexec/lib/python3.15/site-packages/pre_commit/__main__.py",
             "libexec/lib/python3.15/site-packages/pre_commit/all_languages.py",
@@ -637,6 +751,7 @@
             "libexec/lib/python3.15/site-packages/pre_commit-4.7.0.dist-info/licenses/LICENSE",
             "libexec/lib/python3.15/site-packages/pre_commit-4.7.0.dist-info/top_level.txt",
             "libexec/lib/python3.15/site-packages/python_discovery/__init__.py",
+            "libexec/lib/python3.15/site-packages/python_discovery/_about.py",
             "libexec/lib/python3.15/site-packages/python_discovery/_cache.py",
             "libexec/lib/python3.15/site-packages/python_discovery/_cached_py_info.py",
             "libexec/lib/python3.15/site-packages/python_discovery/_compat.py",
@@ -646,20 +761,22 @@
             "libexec/lib/python3.15/site-packages/python_discovery/_py_spec.py",
             "libexec/lib/python3.15/site-packages/python_discovery/_specifier.py",
             "libexec/lib/python3.15/site-packages/python_discovery/_windows/__init__.py",
+            "libexec/lib/python3.15/site-packages/python_discovery/_windows/_cancel_io.py",
             "libexec/lib/python3.15/site-packages/python_discovery/_windows/_pep514.py",
             "libexec/lib/python3.15/site-packages/python_discovery/_windows/_propose.py",
             "libexec/lib/python3.15/site-packages/python_discovery/py.typed",
-            "libexec/lib/python3.15/site-packages/python_discovery-1.6.4.dist-info/INSTALLER",
-            "libexec/lib/python3.15/site-packages/python_discovery-1.6.4.dist-info/METADATA",
-            "libexec/lib/python3.15/site-packages/python_discovery-1.6.4.dist-info/REQUESTED",
-            "libexec/lib/python3.15/site-packages/python_discovery-1.6.4.dist-info/WHEEL",
-            "libexec/lib/python3.15/site-packages/python_discovery-1.6.4.dist-info/licenses/LICENSE",
-            "libexec/lib/python3.15/site-packages/pyyaml-6.0.3.dist-info/INSTALLER",
-            "libexec/lib/python3.15/site-packages/pyyaml-6.0.3.dist-info/METADATA",
-            "libexec/lib/python3.15/site-packages/pyyaml-6.0.3.dist-info/REQUESTED",
-            "libexec/lib/python3.15/site-packages/pyyaml-6.0.3.dist-info/WHEEL",
-            "libexec/lib/python3.15/site-packages/pyyaml-6.0.3.dist-info/licenses/LICENSE",
-            "libexec/lib/python3.15/site-packages/pyyaml-6.0.3.dist-info/top_level.txt",
+            "libexec/lib/python3.15/site-packages/python_discovery-1.9.10.dist-info/INSTALLER",
+            "libexec/lib/python3.15/site-packages/python_discovery-1.9.10.dist-info/METADATA",
+            "libexec/lib/python3.15/site-packages/python_discovery-1.9.10.dist-info/REQUESTED",
+            "libexec/lib/python3.15/site-packages/python_discovery-1.9.10.dist-info/WHEEL",
+            "libexec/lib/python3.15/site-packages/python_discovery-1.9.10.dist-info/licenses/LICENSE",
+            "libexec/lib/python3.15/site-packages/python_discovery-1.9.10.dist-info/sboms/python-discovery.cdx.json",
+            "libexec/lib/python3.15/site-packages/pyyaml-6.0.4.dist-info/INSTALLER",
+            "libexec/lib/python3.15/site-packages/pyyaml-6.0.4.dist-info/METADATA",
+            "libexec/lib/python3.15/site-packages/pyyaml-6.0.4.dist-info/REQUESTED",
+            "libexec/lib/python3.15/site-packages/pyyaml-6.0.4.dist-info/WHEEL",
+            "libexec/lib/python3.15/site-packages/pyyaml-6.0.4.dist-info/licenses/LICENSE",
+            "libexec/lib/python3.15/site-packages/pyyaml-6.0.4.dist-info/top_level.txt",
             "libexec/lib/python3.15/site-packages/virtualenv/__init__.py",
             "libexec/lib/python3.15/site-packages/virtualenv/__main__.py",
             "libexec/lib/python3.15/site-packages/virtualenv/activation/__init__.py",
@@ -667,6 +784,7 @@
             "libexec/lib/python3.15/site-packages/virtualenv/activation/bash/__init__.py",
             "libexec/lib/python3.15/site-packages/virtualenv/activation/bash/activate.sh",
             "libexec/lib/python3.15/site-packages/virtualenv/activation/batch/__init__.py",
+            "libexec/lib/python3.15/site-packages/virtualenv/activation/batch/_assign.bat",
             "libexec/lib/python3.15/site-packages/virtualenv/activation/batch/activate.bat",
             "libexec/lib/python3.15/site-packages/virtualenv/activation/batch/deactivate.bat",
             "libexec/lib/python3.15/site-packages/virtualenv/activation/batch/pydoc.bat",
@@ -686,6 +804,7 @@
             "libexec/lib/python3.15/site-packages/virtualenv/activation/xonsh/activate.xsh",
             "libexec/lib/python3.15/site-packages/virtualenv/app_data/__init__.py",
             "libexec/lib/python3.15/site-packages/virtualenv/app_data/base.py",
+            "libexec/lib/python3.15/site-packages/virtualenv/app_data/cache_migration.py",
             "libexec/lib/python3.15/site-packages/virtualenv/app_data/na.py",
             "libexec/lib/python3.15/site-packages/virtualenv/app_data/read_only.py",
             "libexec/lib/python3.15/site-packages/virtualenv/app_data/via_disk_folder.py",
@@ -702,7 +821,7 @@
             "libexec/lib/python3.15/site-packages/virtualenv/create/describe.py",
             "libexec/lib/python3.15/site-packages/virtualenv/create/pyenv_cfg.py",
             "libexec/lib/python3.15/site-packages/virtualenv/create/via_global_ref/__init__.py",
-            "libexec/lib/python3.15/site-packages/virtualenv/create/via_global_ref/_virtualenv.py",
+            "libexec/lib/python3.15/site-packages/virtualenv/create/via_global_ref/_venv_scripts.py",
             "libexec/lib/python3.15/site-packages/virtualenv/create/via_global_ref/api.py",
             "libexec/lib/python3.15/site-packages/virtualenv/create/via_global_ref/builtin/__init__.py",
             "libexec/lib/python3.15/site-packages/virtualenv/create/via_global_ref/builtin/builtin_way.py",
@@ -719,6 +838,7 @@
             "libexec/lib/python3.15/site-packages/virtualenv/create/via_global_ref/builtin/via_global_self_do.py",
             "libexec/lib/python3.15/site-packages/virtualenv/create/via_global_ref/store.py",
             "libexec/lib/python3.15/site-packages/virtualenv/create/via_global_ref/venv.py",
+            "libexec/lib/python3.15/site-packages/virtualenv/create/via_global_ref/venv_copied.py",
             "libexec/lib/python3.15/site-packages/virtualenv/discovery/__init__.py",
             "libexec/lib/python3.15/site-packages/virtualenv/discovery/builtin.py",
             "libexec/lib/python3.15/site-packages/virtualenv/discovery/cached_py_info.py",
@@ -729,6 +849,8 @@
             "libexec/lib/python3.15/site-packages/virtualenv/py.typed",
             "libexec/lib/python3.15/site-packages/virtualenv/report.py",
             "libexec/lib/python3.15/site-packages/virtualenv/run/__init__.py",
+            "libexec/lib/python3.15/site-packages/virtualenv/run/cli.py",
+            "libexec/lib/python3.15/site-packages/virtualenv/run/parser.py",
             "libexec/lib/python3.15/site-packages/virtualenv/run/plugin/__init__.py",
             "libexec/lib/python3.15/site-packages/virtualenv/run/plugin/activators.py",
             "libexec/lib/python3.15/site-packages/virtualenv/run/plugin/base.py",
@@ -742,6 +864,7 @@
             "libexec/lib/python3.15/site-packages/virtualenv/seed/embed/pip_invoke.py",
             "libexec/lib/python3.15/site-packages/virtualenv/seed/embed/via_app_data/__init__.py",
             "libexec/lib/python3.15/site-packages/virtualenv/seed/embed/via_app_data/pip_install/__init__.py",
+            "libexec/lib/python3.15/site-packages/virtualenv/seed/embed/via_app_data/pip_install/_safe_extract_zip.py",
             "libexec/lib/python3.15/site-packages/virtualenv/seed/embed/via_app_data/pip_install/base.py",
             "libexec/lib/python3.15/site-packages/virtualenv/seed/embed/via_app_data/pip_install/copy.py",
             "libexec/lib/python3.15/site-packages/virtualenv/seed/embed/via_app_data/pip_install/symlink.py",
@@ -751,31 +874,32 @@
             "libexec/lib/python3.15/site-packages/virtualenv/seed/wheels/acquire.py",
             "libexec/lib/python3.15/site-packages/virtualenv/seed/wheels/bundle.py",
             "libexec/lib/python3.15/site-packages/virtualenv/seed/wheels/embed/__init__.py",
-            "libexec/lib/python3.15/site-packages/virtualenv/seed/wheels/embed/pip-26.0.1-py3-none-any.whl",
-            "libexec/lib/python3.15/site-packages/virtualenv/seed/wheels/embed/pip-26.2.2-py3-none-any.whl",
-            "libexec/lib/python3.15/site-packages/virtualenv/seed/wheels/embed/setuptools-82.0.1-py3-none-any.whl",
+            "libexec/lib/python3.15/site-packages/virtualenv/seed/wheels/embed/pip-26.3-py3-none-any.whl",
             "libexec/lib/python3.15/site-packages/virtualenv/seed/wheels/embed/setuptools-84.2.1-py3-none-any.whl",
+            "libexec/lib/python3.15/site-packages/virtualenv/seed/wheels/index.py",
             "libexec/lib/python3.15/site-packages/virtualenv/seed/wheels/periodic_update.py",
             "libexec/lib/python3.15/site-packages/virtualenv/seed/wheels/util.py",
             "libexec/lib/python3.15/site-packages/virtualenv/util/__init__.py",
             "libexec/lib/python3.15/site-packages/virtualenv/util/error.py",
+            "libexec/lib/python3.15/site-packages/virtualenv/util/home.py",
             "libexec/lib/python3.15/site-packages/virtualenv/util/lock.py",
             "libexec/lib/python3.15/site-packages/virtualenv/util/path/__init__.py",
             "libexec/lib/python3.15/site-packages/virtualenv/util/path/_permission.py",
             "libexec/lib/python3.15/site-packages/virtualenv/util/path/_sync.py",
             "libexec/lib/python3.15/site-packages/virtualenv/util/path/_win.py",
+            "libexec/lib/python3.15/site-packages/virtualenv/util/path/windows.py",
             "libexec/lib/python3.15/site-packages/virtualenv/util/subprocess/__init__.py",
             "libexec/lib/python3.15/site-packages/virtualenv/util/text.py",
             "libexec/lib/python3.15/site-packages/virtualenv/util/zipapp.py",
             "libexec/lib/python3.15/site-packages/virtualenv/version.py",
-            "libexec/lib/python3.15/site-packages/virtualenv-21.14.13.dist-info/INSTALLER",
-            "libexec/lib/python3.15/site-packages/virtualenv-21.14.13.dist-info/METADATA",
-            "libexec/lib/python3.15/site-packages/virtualenv-21.14.13.dist-info/REQUESTED",
-            "libexec/lib/python3.15/site-packages/virtualenv-21.14.13.dist-info/WHEEL",
-            "libexec/lib/python3.15/site-packages/virtualenv-21.14.13.dist-info/entry_points.txt",
-            "libexec/lib/python3.15/site-packages/virtualenv-21.14.13.dist-info/licenses/LICENSE",
-            "libexec/lib/python3.15/site-packages/virtualenv-21.14.13.dist-info/licenses/THIRD-PARTY-NOTICES.md",
-            "libexec/lib/python3.15/site-packages/virtualenv-21.14.13.dist-info/sboms/virtualenv.cdx.json",
+            "libexec/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/INSTALLER",
+            "libexec/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/METADATA",
+            "libexec/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/REQUESTED",
+            "libexec/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/WHEEL",
+            "libexec/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/entry_points.txt",
+            "libexec/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/licenses/LICENSE",
+            "libexec/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/licenses/THIRD-PARTY-NOTICES.md",
+            "libexec/lib/python3.15/site-packages/virtualenv-21.16.0.dist-info/sboms/virtualenv.cdx.json",
             "libexec/lib/python3.15/site-packages/yaml/__init__.py",
             "libexec/lib/python3.15/site-packages/yaml/_yaml.cpython-315-darwin.so",
             "libexec/lib/python3.15/site-packages/yaml/composer.py",
@@ -797,7 +921,7 @@
             "libexec/pyvenv.cfg",
             "sbom.spdx.json"
           ],
-          "installed_size": 11152566
+          "installed_size": 9981480
         }
       }
     }
