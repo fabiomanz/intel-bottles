@@ -2,10 +2,10 @@
   "yt-dlp": {
     "formula": {
       "name": "yt-dlp",
-      "pkg_version": "2026.11.23",
+      "pkg_version": "2026.12.6",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/y/yt-dlp.rb",
       "tap_git_path": "Formula/y/yt-dlp.rb",
-      "tap_git_revision": "d80cdc78e2714f6320c2e99cd0a48ecb68c8e4b7",
+      "tap_git_revision": "76d0b33dfe1447b327b1afee6919755e5c0eae07",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Feature-rich command-line audio/video downloader",
       "license": "Unlicense",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-11-25T15:25:00Z",
+      "date": "2026-12-07T16:25:43Z",
       "tags": {
         "tahoe": {
-          "filename": "yt-dlp-2026.11.23.tahoe.bottle.tar.gz",
-          "local_filename": "yt-dlp--2026.11.23.tahoe.bottle.tar.gz",
-          "sha256": "782e56d1a3e77b1caa07ddc9466046a82bb377495f5bc6e0f4de8bd181fed809",
+          "filename": "yt-dlp-2026.12.6.tahoe.bottle.tar.gz",
+          "local_filename": "yt-dlp--2026.12.6.tahoe.bottle.tar.gz",
+          "sha256": "662bdc1270b3ff5b264510ea3916d15f4c0b4ce1cca6366cf3052c7e11542c9f",
           "tab": {
-            "homebrew_version": "7.0.16",
+            "homebrew_version": "7.0.19",
             "changed_files": [
               "libexec/bin/curl-cffi",
               "libexec/bin/idna",
@@ -42,15 +42,15 @@
               "libexec/lib/python3.15/site-packages/curl_cffi/_wrapper.abi3-darwin.so"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1795477804,
+            "source_modified_time": 1796519361,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "ca-certificates",
-                "version": "2026-11-05",
+                "version": "2026-12-03",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-11-05",
+                "pkg_version": "2026-12-03",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -83,9 +83,9 @@
               },
               {
                 "full_name": "curl-impersonate",
-                "version": "2.3.2",
+                "version": "2.4.2",
                 "revision": 0,
-                "pkg_version": "2.3.2",
+                "pkg_version": "2.4.2",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -127,10 +127,10 @@
               },
               {
                 "full_name": "xz",
-                "version": "5.8.4",
+                "version": "5.8.5",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "5.8.4",
+                "pkg_version": "5.8.5",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -208,10 +208,10 @@
               },
               {
                 "full_name": "openssl@4",
-                "version": "4.1.0",
+                "version": "4.1.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "4.1.0",
+                "pkg_version": "4.1.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -238,7 +238,7 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
               "SPDXRef-Package-SPDXRef-certifi-2026.2e.11.2e.20",
               "SPDXRef-Package-SPDXRef-pycparser-3.2e.12",
               "SPDXRef-Package-SPDXRef-cffi-2.2e.1.2e.1.5f.1",
@@ -246,7 +246,7 @@
               "SPDXRef-Package-SPDXRef-giflib-6.2e.1.2e.3",
               "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
               "SPDXRef-Package-SPDXRef-webp-1.2e.6.2e.0",
-              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
               "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
               "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
               "SPDXRef-Package-SPDXRef-libtiff-4.2e.7.2e.2",
@@ -255,30 +255,30 @@
               "SPDXRef-Package-SPDXRef-sqlite-3.2e.54.2e.1",
               "SPDXRef-Package-SPDXRef-deno-2.2e.9.2e.8",
               "SPDXRef-Package-SPDXRef-mpdecimal-4.2e.0.2e.1",
-              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
               "SPDXRef-Package-SPDXRef-python.40.3.2e.15-3.2e.15.2e.2",
               "SPDXRef-Compiler"
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "name": "ca-certificates",
-                "versionInfo": "2026-11-05",
+                "versionInfo": "2026-12-03",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
+                    "checksumValue": "e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-12-03",
                     "referenceType": "purl"
                   }
                 ]
@@ -445,24 +445,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "name": "xz",
-                "versionInfo": "5.8.4",
+                "versionInfo": "5.8.5",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "0BSD AND GPL-2.0-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.4.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.5.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "54a648c4197b0299ee2d37527ca6a23447abe65342f8f8c0ed68e154f4593b0f"
+                    "checksumValue": "e4fecd22cbe2cbf10926f2a6be3aa1046abe76de69fddf67c31e856da9d19523"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/xz@5.8.4",
+                    "referenceLocator": "pkg:brew/xz@5.8.5",
                     "referenceType": "purl"
                   }
                 ]
@@ -652,24 +652,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
                 "name": "openssl@4",
-                "versionInfo": "4.1.0",
+                "versionInfo": "4.1.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "665a16d966b1a4542d1e9dd6022bba18468402ce6a82edd578a484de82a1429f"
+                    "checksumValue": "afb3bedcbf76e83f2bf8626107570cda7374eecd7ab4e8ddf583ccf1d553e6e5"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/openssl%404@4.1.0",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -712,7 +712,7 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-yt-dlp"
               },
@@ -752,7 +752,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-yt-dlp"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-yt-dlp"
               },
@@ -797,7 +797,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-yt-dlp"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-yt-dlp"
               },
@@ -1264,12 +1264,12 @@
             "libexec/lib/python3.15/site-packages/idna/package_data.py",
             "libexec/lib/python3.15/site-packages/idna/py.typed",
             "libexec/lib/python3.15/site-packages/idna/uts46data.py",
-            "libexec/lib/python3.15/site-packages/idna-3.20.dist-info/INSTALLER",
-            "libexec/lib/python3.15/site-packages/idna-3.20.dist-info/METADATA",
-            "libexec/lib/python3.15/site-packages/idna-3.20.dist-info/REQUESTED",
-            "libexec/lib/python3.15/site-packages/idna-3.20.dist-info/WHEEL",
-            "libexec/lib/python3.15/site-packages/idna-3.20.dist-info/entry_points.txt",
-            "libexec/lib/python3.15/site-packages/idna-3.20.dist-info/licenses/LICENSE.md",
+            "libexec/lib/python3.15/site-packages/idna-3.21.dist-info/INSTALLER",
+            "libexec/lib/python3.15/site-packages/idna-3.21.dist-info/METADATA",
+            "libexec/lib/python3.15/site-packages/idna-3.21.dist-info/REQUESTED",
+            "libexec/lib/python3.15/site-packages/idna-3.21.dist-info/WHEEL",
+            "libexec/lib/python3.15/site-packages/idna-3.21.dist-info/entry_points.txt",
+            "libexec/lib/python3.15/site-packages/idna-3.21.dist-info/licenses/LICENSE.md",
             "libexec/lib/python3.15/site-packages/mutagen/__init__.py",
             "libexec/lib/python3.15/site-packages/mutagen/_constants.py",
             "libexec/lib/python3.15/site-packages/mutagen/_file.py",
@@ -2241,6 +2241,7 @@
             "libexec/lib/python3.15/site-packages/yt_dlp/extractor/streamcz.py",
             "libexec/lib/python3.15/site-packages/yt_dlp/extractor/streetvoice.py",
             "libexec/lib/python3.15/site-packages/yt_dlp/extractor/stripchat.py",
+            "libexec/lib/python3.15/site-packages/yt_dlp/extractor/studyflix.py",
             "libexec/lib/python3.15/site-packages/yt_dlp/extractor/stv.py",
             "libexec/lib/python3.15/site-packages/yt_dlp/extractor/subsplash.py",
             "libexec/lib/python3.15/site-packages/yt_dlp/extractor/substack.py",
@@ -2521,23 +2522,23 @@
             "libexec/lib/python3.15/site-packages/yt_dlp/utils/traversal.py",
             "libexec/lib/python3.15/site-packages/yt_dlp/version.py",
             "libexec/lib/python3.15/site-packages/yt_dlp/webvtt.py",
-            "libexec/lib/python3.15/site-packages/yt_dlp-2026.11.23.dist-info/INSTALLER",
-            "libexec/lib/python3.15/site-packages/yt_dlp-2026.11.23.dist-info/METADATA",
-            "libexec/lib/python3.15/site-packages/yt_dlp-2026.11.23.dist-info/REQUESTED",
-            "libexec/lib/python3.15/site-packages/yt_dlp-2026.11.23.dist-info/WHEEL",
-            "libexec/lib/python3.15/site-packages/yt_dlp-2026.11.23.dist-info/entry_points.txt",
-            "libexec/lib/python3.15/site-packages/yt_dlp-2026.11.23.dist-info/licenses/LICENSE",
+            "libexec/lib/python3.15/site-packages/yt_dlp-2026.12.6.dist-info/INSTALLER",
+            "libexec/lib/python3.15/site-packages/yt_dlp-2026.12.6.dist-info/METADATA",
+            "libexec/lib/python3.15/site-packages/yt_dlp-2026.12.6.dist-info/REQUESTED",
+            "libexec/lib/python3.15/site-packages/yt_dlp-2026.12.6.dist-info/WHEEL",
+            "libexec/lib/python3.15/site-packages/yt_dlp-2026.12.6.dist-info/entry_points.txt",
+            "libexec/lib/python3.15/site-packages/yt_dlp-2026.12.6.dist-info/licenses/LICENSE",
             "libexec/lib/python3.15/site-packages/yt_dlp_ejs/__init__.py",
             "libexec/lib/python3.15/site-packages/yt_dlp_ejs/_version.py",
             "libexec/lib/python3.15/site-packages/yt_dlp_ejs/yt/__init__.py",
             "libexec/lib/python3.15/site-packages/yt_dlp_ejs/yt/solver/__init__.py",
             "libexec/lib/python3.15/site-packages/yt_dlp_ejs/yt/solver/core.min.js",
             "libexec/lib/python3.15/site-packages/yt_dlp_ejs/yt/solver/lib.min.js",
-            "libexec/lib/python3.15/site-packages/yt_dlp_ejs-0.8.0.dist-info/INSTALLER",
-            "libexec/lib/python3.15/site-packages/yt_dlp_ejs-0.8.0.dist-info/METADATA",
-            "libexec/lib/python3.15/site-packages/yt_dlp_ejs-0.8.0.dist-info/REQUESTED",
-            "libexec/lib/python3.15/site-packages/yt_dlp_ejs-0.8.0.dist-info/WHEEL",
-            "libexec/lib/python3.15/site-packages/yt_dlp_ejs-0.8.0.dist-info/licenses/LICENSE",
+            "libexec/lib/python3.15/site-packages/yt_dlp_ejs-0.9.0.dist-info/INSTALLER",
+            "libexec/lib/python3.15/site-packages/yt_dlp_ejs-0.9.0.dist-info/METADATA",
+            "libexec/lib/python3.15/site-packages/yt_dlp_ejs-0.9.0.dist-info/REQUESTED",
+            "libexec/lib/python3.15/site-packages/yt_dlp_ejs-0.9.0.dist-info/WHEEL",
+            "libexec/lib/python3.15/site-packages/yt_dlp_ejs-0.9.0.dist-info/licenses/LICENSE",
             "libexec/pyvenv.cfg",
             "libexec/share/doc/yt_dlp/README.txt",
             "libexec/share/man/man1/mid3cp.1",
@@ -2552,7 +2553,7 @@
             "share/man/man1/yt-dlp.1",
             "share/zsh/site-functions/_yt-dlp"
           ],
-          "installed_size": 20231049
+          "installed_size": 20271276
         }
       }
     }
