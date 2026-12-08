@@ -2,10 +2,10 @@
   "pipx": {
     "formula": {
       "name": "pipx",
-      "pkg_version": "1.19.2",
+      "pkg_version": "1.19.3",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/p/pipx.rb",
       "tap_git_path": "Formula/p/pipx.rb",
-      "tap_git_revision": "b51cf508bc907a862484d91ac3f7677290907f86",
+      "tap_git_revision": "f3be994045c3d274a38f2222e2570ccd0a38b582",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Execute binaries from Python packages in isolated environments",
       "license": "MIT",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any_skip_relocation",
       "rebuild": 0,
-      "date": "2026-11-29T13:57:55Z",
+      "date": "2026-12-08T16:24:48Z",
       "tags": {
         "tahoe": {
-          "filename": "pipx-1.19.2.tahoe.bottle.tar.gz",
-          "local_filename": "pipx--1.19.2.tahoe.bottle.tar.gz",
-          "sha256": "d0985f891e6a032377cc27b68071ae3fbe42f9853b93dbe93a4234a596edf68a",
+          "filename": "pipx-1.19.3.tahoe.bottle.tar.gz",
+          "local_filename": "pipx--1.19.3.tahoe.bottle.tar.gz",
+          "sha256": "34a25824e04ddd25e5d7464d5d93fefc789ddf0cf084cae61002dad5b05b46ee",
           "tab": {
-            "homebrew_version": "7.0.17",
+            "homebrew_version": "7.0.20",
             "changed_files": [
               "libexec/bin/activate-global-python-argcomplete",
               "libexec/bin/pipx",
@@ -33,15 +33,15 @@
             ],
             "linkage_files": [],
             "binary_relocation_files": [],
-            "source_modified_time": 1795830876,
+            "source_modified_time": 1796582623,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "ca-certificates",
-                "version": "2026-11-05",
+                "version": "2026-12-03",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-11-05",
+                "pkg_version": "2026-12-03",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -56,10 +56,10 @@
               },
               {
                 "full_name": "openssl@4",
-                "version": "4.1.0",
+                "version": "4.1.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "4.1.0",
+                "pkg_version": "4.1.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -74,19 +74,18 @@
               },
               {
                 "full_name": "sqlite",
-                "version": "3.54.1",
+                "version": "3.55.0",
                 "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "3.54.1",
+                "pkg_version": "3.55.0",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "xz",
-                "version": "5.8.4",
+                "version": "5.8.5",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "5.8.4",
+                "pkg_version": "5.8.5",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -131,12 +130,11 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
               "SPDXRef-Package-SPDXRef-mpdecimal-4.2e.0.2e.1",
-              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
               "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
-              "SPDXRef-Package-SPDXRef-sqlite-3.2e.54.2e.1",
-              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
               "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
               "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
               "SPDXRef-Package-SPDXRef-python.40.3.2e.15-3.2e.15.2e.2",
@@ -144,24 +142,24 @@
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "name": "ca-certificates",
-                "versionInfo": "2026-11-05",
+                "versionInfo": "2026-12-03",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
+                    "checksumValue": "e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-12-03",
                     "referenceType": "purl"
                   }
                 ]
@@ -190,24 +188,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
                 "name": "openssl@4",
-                "versionInfo": "4.1.0",
+                "versionInfo": "4.1.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "665a16d966b1a4542d1e9dd6022bba18468402ce6a82edd578a484de82a1429f"
+                    "checksumValue": "afb3bedcbf76e83f2bf8626107570cda7374eecd7ab4e8ddf583ccf1d553e6e5"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/openssl%404@4.1.0",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -236,47 +234,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-sqlite-3.2e.54.2e.1",
-                "name": "sqlite",
-                "versionInfo": "3.54.1",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "blessing",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/sqlite-3.54.1.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "2795e99d07b8dc3f7b2bc3b35e5d2b39f11b3e5953ffaef9211706f714ffd5cc"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/sqlite@3.54.1",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "name": "xz",
-                "versionInfo": "5.8.4",
+                "versionInfo": "5.8.5",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "0BSD AND GPL-2.0-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.4.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.5.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "54a648c4197b0299ee2d37527ca6a23447abe65342f8f8c0ed68e154f4593b0f"
+                    "checksumValue": "e4fecd22cbe2cbf10926f2a6be3aa1046abe76de69fddf67c31e856da9d19523"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/xz@5.8.4",
+                    "referenceLocator": "pkg:brew/xz@5.8.5",
                     "referenceType": "purl"
                   }
                 ]
@@ -365,7 +340,7 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-pipx"
               },
@@ -375,7 +350,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-pipx"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-pipx"
               },
@@ -385,12 +360,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-pipx"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-sqlite-3.2e.54.2e.1",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-pipx"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-pipx"
               },
@@ -551,12 +521,12 @@
             "libexec/lib/python3.15/site-packages/filelock/asyncio.py",
             "libexec/lib/python3.15/site-packages/filelock/py.typed",
             "libexec/lib/python3.15/site-packages/filelock/version.py",
-            "libexec/lib/python3.15/site-packages/filelock-4.3.2.dist-info/INSTALLER",
-            "libexec/lib/python3.15/site-packages/filelock-4.3.2.dist-info/METADATA",
-            "libexec/lib/python3.15/site-packages/filelock-4.3.2.dist-info/REQUESTED",
-            "libexec/lib/python3.15/site-packages/filelock-4.3.2.dist-info/WHEEL",
-            "libexec/lib/python3.15/site-packages/filelock-4.3.2.dist-info/licenses/LICENSE",
-            "libexec/lib/python3.15/site-packages/filelock-4.3.2.dist-info/sboms/filelock.cdx.json",
+            "libexec/lib/python3.15/site-packages/filelock-4.3.3.dist-info/INSTALLER",
+            "libexec/lib/python3.15/site-packages/filelock-4.3.3.dist-info/METADATA",
+            "libexec/lib/python3.15/site-packages/filelock-4.3.3.dist-info/REQUESTED",
+            "libexec/lib/python3.15/site-packages/filelock-4.3.3.dist-info/WHEEL",
+            "libexec/lib/python3.15/site-packages/filelock-4.3.3.dist-info/licenses/LICENSE",
+            "libexec/lib/python3.15/site-packages/filelock-4.3.3.dist-info/sboms/filelock.cdx.json",
             "libexec/lib/python3.15/site-packages/packaging/__init__.py",
             "libexec/lib/python3.15/site-packages/packaging/_elffile.py",
             "libexec/lib/python3.15/site-packages/packaging/_manylinux.py",
@@ -590,12 +560,14 @@
             "libexec/lib/python3.15/site-packages/pipx/__init__.py",
             "libexec/lib/python3.15/site-packages/pipx/__main__.py",
             "libexec/lib/python3.15/site-packages/pipx/_env_parsing.py",
+            "libexec/lib/python3.15/site-packages/pipx/_private_pip.py",
             "libexec/lib/python3.15/site-packages/pipx/animate.py",
             "libexec/lib/python3.15/site-packages/pipx/backends/__init__.py",
             "libexec/lib/python3.15/site-packages/pipx/backends/_base.py",
             "libexec/lib/python3.15/site-packages/pipx/backends/pip.py",
             "libexec/lib/python3.15/site-packages/pipx/backends/registry.py",
             "libexec/lib/python3.15/site-packages/pipx/backends/uv.py",
+            "libexec/lib/python3.15/site-packages/pipx/cache_key.py",
             "libexec/lib/python3.15/site-packages/pipx/colors.py",
             "libexec/lib/python3.15/site-packages/pipx/commands/__init__.py",
             "libexec/lib/python3.15/site-packages/pipx/commands/cache.py",
@@ -631,7 +603,11 @@
             "libexec/lib/python3.15/site-packages/pipx/paths.py",
             "libexec/lib/python3.15/site-packages/pipx/pipx_metadata_file.py",
             "libexec/lib/python3.15/site-packages/pipx/redact.py",
+            "libexec/lib/python3.15/site-packages/pipx/replay_constraints.py",
+            "libexec/lib/python3.15/site-packages/pipx/replay_provenance.py",
+            "libexec/lib/python3.15/site-packages/pipx/replay_wheels.py",
             "libexec/lib/python3.15/site-packages/pipx/requires_python.py",
+            "libexec/lib/python3.15/site-packages/pipx/resource_copies.py",
             "libexec/lib/python3.15/site-packages/pipx/result.py",
             "libexec/lib/python3.15/site-packages/pipx/script.py",
             "libexec/lib/python3.15/site-packages/pipx/self_install.py",
@@ -645,13 +621,13 @@
             "libexec/lib/python3.15/site-packages/pipx/version.py",
             "libexec/lib/python3.15/site-packages/pipx/version.pyi",
             "libexec/lib/python3.15/site-packages/pipx/wrap.py",
-            "libexec/lib/python3.15/site-packages/pipx-1.19.2.dist-info/INSTALLER",
-            "libexec/lib/python3.15/site-packages/pipx-1.19.2.dist-info/METADATA",
-            "libexec/lib/python3.15/site-packages/pipx-1.19.2.dist-info/REQUESTED",
-            "libexec/lib/python3.15/site-packages/pipx-1.19.2.dist-info/WHEEL",
-            "libexec/lib/python3.15/site-packages/pipx-1.19.2.dist-info/entry_points.txt",
-            "libexec/lib/python3.15/site-packages/pipx-1.19.2.dist-info/licenses/LICENSE",
-            "libexec/lib/python3.15/site-packages/pipx-1.19.2.dist-info/sboms/pipx.cdx.json",
+            "libexec/lib/python3.15/site-packages/pipx-1.19.3.dist-info/INSTALLER",
+            "libexec/lib/python3.15/site-packages/pipx-1.19.3.dist-info/METADATA",
+            "libexec/lib/python3.15/site-packages/pipx-1.19.3.dist-info/REQUESTED",
+            "libexec/lib/python3.15/site-packages/pipx-1.19.3.dist-info/WHEEL",
+            "libexec/lib/python3.15/site-packages/pipx-1.19.3.dist-info/entry_points.txt",
+            "libexec/lib/python3.15/site-packages/pipx-1.19.3.dist-info/licenses/LICENSE",
+            "libexec/lib/python3.15/site-packages/pipx-1.19.3.dist-info/sboms/pipx.cdx.json",
             "libexec/lib/python3.15/site-packages/platformdirs/__init__.py",
             "libexec/lib/python3.15/site-packages/platformdirs/__main__.py",
             "libexec/lib/python3.15/site-packages/platformdirs/_android.py",
@@ -695,7 +671,7 @@
             "share/man/man1/pipx.1",
             "share/zsh/site-functions/_pipx"
           ],
-          "installed_size": 4439329
+          "installed_size": 4736535
         }
       }
     }
