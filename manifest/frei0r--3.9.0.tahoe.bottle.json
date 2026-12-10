@@ -2,10 +2,10 @@
   "frei0r": {
     "formula": {
       "name": "frei0r",
-      "pkg_version": "3.8.0",
+      "pkg_version": "3.9.0",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/f/frei0r.rb",
       "tap_git_path": "Formula/f/frei0r.rb",
-      "tap_git_revision": "f3be994045c3d274a38f2222e2570ccd0a38b582",
+      "tap_git_revision": "4d91a344af4371bf46ffb089ff677e5e6056416d",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Minimalistic plugin API for video effects",
       "license": "GPL-2.0-or-later",
@@ -15,12 +15,12 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any_skip_relocation",
       "rebuild": 0,
-      "date": "2026-12-08T16:00:46Z",
+      "date": "2026-12-10T22:27:41Z",
       "tags": {
         "tahoe": {
-          "filename": "frei0r-3.8.0.tahoe.bottle.tar.gz",
-          "local_filename": "frei0r--3.8.0.tahoe.bottle.tar.gz",
-          "sha256": "c6ef4eb43dfe52bab73f730972d239fa453bb29da8a042dc3d352cebb977ebb5",
+          "filename": "frei0r-3.9.0.tahoe.bottle.tar.gz",
+          "local_filename": "frei0r--3.9.0.tahoe.bottle.tar.gz",
+          "sha256": "8b97d29df35e8b8160cfefe56e416bcc61368944c949e232fcb84efc28d5bcc4",
           "tab": {
             "homebrew_version": "7.0.20",
             "changed_files": [
@@ -29,7 +29,7 @@
             ],
             "linkage_files": [],
             "binary_relocation_files": [],
-            "source_modified_time": 1796723813,
+            "source_modified_time": 1796906239,
             "compiler": "clang",
             "runtime_dependencies": [],
             "arch": "x86_64",
@@ -83,6 +83,7 @@
             "include/frei0r/cfc.h",
             "include/frei0r/colorspace.h",
             "include/frei0r/math.h",
+            "include/frei0r/rgba.h",
             "include/frei0r.h",
             "include/frei0r.hpp",
             "lib/frei0r-1/3dflippo.so",
@@ -249,7 +250,7 @@
             "lib/pkgconfig/frei0r.pc",
             "sbom.spdx.json"
           ],
-          "installed_size": 2642114
+          "installed_size": 2703864
         }
       }
     }

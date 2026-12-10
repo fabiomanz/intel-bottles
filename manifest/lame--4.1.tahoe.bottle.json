@@ -1,0 +1,158 @@
+{
+  "lame": {
+    "formula": {
+      "name": "lame",
+      "pkg_version": "4.1",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/l/lame.rb",
+      "tap_git_path": "Formula/l/lame.rb",
+      "tap_git_revision": "4d91a344af4371bf46ffb089ff677e5e6056416d",
+      "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
+      "desc": "High quality MPEG Audio Layer III (MP3) encoder",
+      "license": "LGPL-2.0-or-later",
+      "homepage": "https://lame.sourceforge.io/"
+    },
+    "bottle": {
+      "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
+      "cellar": "any",
+      "rebuild": 0,
+      "date": "2026-12-10T22:25:43Z",
+      "tags": {
+        "tahoe": {
+          "filename": "lame-4.1.tahoe.bottle.tar.gz",
+          "local_filename": "lame--4.1.tahoe.bottle.tar.gz",
+          "sha256": "c52f4151430396d376b748a0df8e740d0cce1a7954eab7c9c96f4cf5e2efb51f",
+          "tab": {
+            "homebrew_version": "7.0.20",
+            "changed_files": [
+              "lib/pkgconfig/lame.pc"
+            ],
+            "linkage_files": [
+              "bin/lame",
+              "lib/libmp3lame.0.dylib"
+            ],
+            "binary_relocation_files": [],
+            "source_modified_time": 1796817966,
+            "compiler": "clang",
+            "runtime_dependencies": [
+              {
+                "full_name": "mpg123",
+                "version": "1.34.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.34.1",
+                "declared_directly": true,
+                "compatibility_version": 1
+              }
+            ],
+            "arch": "x86_64",
+            "built_on": {
+              "os": "Macintosh",
+              "os_version": "macOS 26.6",
+              "cpu_family": "ivybridge",
+              "xcode": "26.6",
+              "clt": "26.6.0.0.1781586589",
+              "preferred_perl": "5.34"
+            }
+          },
+          "binary_relocation_diagnostics": [],
+          "sbom": {
+            "documentDescribes": [
+              "SPDXRef-Package-SPDXRef-mpg123-1.2e.34.2e.1",
+              "SPDXRef-Compiler"
+            ],
+            "packages": [
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-mpg123-1.2e.34.2e.1",
+                "name": "mpg123",
+                "versionInfo": "1.34.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.1-only",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/mpg123-1.34.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "5fa42a3f52d27a560fe60f02b8d35a4649e78f93b3d559669caa68327dbb69ad"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/mpg123@1.34.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Compiler",
+                "name": "clang",
+                "versionInfo": "26.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "NOASSERTION",
+                "copyrightText": "NOASSERTION",
+                "downloadLocation": "NOASSERTION",
+                "checksums": [],
+                "externalRefs": []
+              }
+            ],
+            "relationships": [
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-mpg123-1.2e.34.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-lame"
+              },
+              {
+                "spdxElementId": "SPDXRef-Compiler",
+                "relationshipType": "BUILD_TOOL_OF",
+                "relatedSpdxElement": "SPDXRef-Archive-lame-src"
+              }
+            ]
+          },
+          "path_exec_files": [
+            "bin/lame"
+          ],
+          "all_files": [
+            ".brew/lame.rb",
+            "COPYING",
+            "ChangeLog",
+            "INSTALL_RECEIPT.json",
+            "LICENSE",
+            "README",
+            "TODO",
+            "bin/lame",
+            "include/lame/lame.h",
+            "lib/libmp3lame.0.dylib",
+            "lib/libmp3lame.a",
+            "lib/libmp3lame.dylib",
+            "lib/pkgconfig/lame.pc",
+            "sbom.spdx.json",
+            "share/doc/lame/html/about.html",
+            "share/doc/lame/html/abr.html",
+            "share/doc/lame/html/cbr.html",
+            "share/doc/lame/html/contact.html",
+            "share/doc/lame/html/contributors.html",
+            "share/doc/lame/html/detailed.html",
+            "share/doc/lame/html/history.html",
+            "share/doc/lame/html/images/logo.gif",
+            "share/doc/lame/html/images/sflogo.gif",
+            "share/doc/lame/html/images/valid-css.png",
+            "share/doc/lame/html/images/valid-html401.png",
+            "share/doc/lame/html/images/valid-xhtml10.png",
+            "share/doc/lame/html/index.html",
+            "share/doc/lame/html/introduction.html",
+            "share/doc/lame/html/links.html",
+            "share/doc/lame/html/list.html",
+            "share/doc/lame/html/ms_stereo.html",
+            "share/doc/lame/html/styles/lame.css",
+            "share/doc/lame/html/usage.html",
+            "share/doc/lame/html/vbr.html",
+            "share/man/man1/lame.1"
+          ],
+          "installed_size": 2206722
+        }
+      }
+    }
+  }
+}
