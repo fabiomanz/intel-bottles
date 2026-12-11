@@ -1,0 +1,128 @@
+{
+  "shellcheck": {
+    "formula": {
+      "name": "shellcheck",
+      "pkg_version": "0.12.0",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/s/shellcheck.rb",
+      "tap_git_path": "Formula/s/shellcheck.rb",
+      "tap_git_revision": "db9066e4386ec6447a7c2155c34f288d5d6e9337",
+      "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
+      "desc": "Static analysis and lint tool, for (ba)sh scripts",
+      "license": "GPL-3.0-or-later",
+      "homepage": "https://www.shellcheck.net/"
+    },
+    "bottle": {
+      "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
+      "cellar": "any",
+      "rebuild": 0,
+      "date": "2026-12-11T19:33:00Z",
+      "tags": {
+        "tahoe": {
+          "filename": "shellcheck-0.12.0.tahoe.bottle.tar.gz",
+          "local_filename": "shellcheck--0.12.0.tahoe.bottle.tar.gz",
+          "sha256": "3657e93d15c45dfa05ee693714d3831ccd011a56df87c0ec45a45e4cc8f5b1d9",
+          "tab": {
+            "homebrew_version": "7.0.21",
+            "changed_files": [],
+            "linkage_files": [
+              "bin/shellcheck"
+            ],
+            "binary_relocation_files": [],
+            "source_modified_time": 1796272371,
+            "compiler": "clang",
+            "runtime_dependencies": [
+              {
+                "full_name": "gmp",
+                "version": "6.3.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "6.3.0",
+                "declared_directly": true,
+                "compatibility_version": 1
+              }
+            ],
+            "arch": "x86_64",
+            "built_on": {
+              "os": "Macintosh",
+              "os_version": "macOS 26.7",
+              "cpu_family": "ivybridge",
+              "xcode": "26.6",
+              "clt": "26.6.0.0.1781586589",
+              "preferred_perl": "5.34"
+            }
+          },
+          "binary_relocation_diagnostics": [],
+          "sbom": {
+            "documentDescribes": [
+              "SPDXRef-Package-SPDXRef-gmp-6.2e.3.2e.0",
+              "SPDXRef-Compiler"
+            ],
+            "packages": [
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-gmp-6.2e.3.2e.0",
+                "name": "gmp",
+                "versionInfo": "6.3.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-3.0-or-later OR GPL-2.0-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/gmp-6.3.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "b4e672215c05a94e9244d447c8dab3435d4e8a96f6135fdbf8c37ba730c98d65"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/gmp@6.3.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Compiler",
+                "name": "clang",
+                "versionInfo": "26.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "NOASSERTION",
+                "copyrightText": "NOASSERTION",
+                "downloadLocation": "NOASSERTION",
+                "checksums": [],
+                "externalRefs": []
+              }
+            ],
+            "relationships": [
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-gmp-6.2e.3.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-shellcheck"
+              },
+              {
+                "spdxElementId": "SPDXRef-Compiler",
+                "relationshipType": "BUILD_TOOL_OF",
+                "relatedSpdxElement": "SPDXRef-Archive-shellcheck-src"
+              }
+            ]
+          },
+          "path_exec_files": [
+            "bin/shellcheck"
+          ],
+          "all_files": [
+            ".brew/shellcheck.rb",
+            "CHANGELOG.md",
+            "INSTALL_RECEIPT.json",
+            "LICENSE",
+            "README.md",
+            "bin/shellcheck",
+            "sbom.spdx.json",
+            "share/man/man1/shellcheck.1"
+          ],
+          "installed_size": 12174019
+        }
+      }
+    }
+  }
+}
