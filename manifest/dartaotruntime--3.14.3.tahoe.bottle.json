@@ -1,42 +1,41 @@
 {
-  "bear": {
+  "dartaotruntime": {
     "formula": {
-      "name": "bear",
-      "pkg_version": "4.3.0",
-      "path": "Library/Taps/homebrew/homebrew-core/Formula/b/bear.rb",
-      "tap_git_path": "Formula/b/bear.rb",
-      "tap_git_revision": "13095b0471f99694ba35021622a80d6aa369e35c",
+      "name": "dartaotruntime",
+      "pkg_version": "3.14.3",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/d/dartaotruntime.rb",
+      "tap_git_path": "Formula/d/dartaotruntime.rb",
+      "tap_git_revision": "5e66197f34b393fab97ce5734f32e5eacdbff86d",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
-      "desc": "Generate compilation database for clang tooling",
-      "license": "GPL-3.0-or-later",
-      "homepage": "https://github.com/rizsotto/Bear"
+      "desc": "Command-line tool for running AOT-compiled snapshots of Dart code",
+      "license": "BSD-3-Clause",
+      "homepage": "https://dart.dev/tools/dartaotruntime"
     },
     "bottle": {
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
-      "cellar": "any",
+      "cellar": "any_skip_relocation",
       "rebuild": 0,
-      "date": "2026-12-05T13:57:12Z",
+      "date": "2026-12-11T23:36:33Z",
       "tags": {
         "tahoe": {
-          "filename": "bear-4.3.0.tahoe.bottle.tar.gz",
-          "local_filename": "bear--4.3.0.tahoe.bottle.tar.gz",
-          "sha256": "86a1c730704d2bbd0172e00b93d8e7a43281385f51d8690754a3f2e5a4d68b88",
+          "filename": "dartaotruntime-3.14.3.tahoe.bottle.tar.gz",
+          "local_filename": "dartaotruntime--3.14.3.tahoe.bottle.tar.gz",
+          "sha256": "ea0241d03eb1f37a0323562a347fc730cdc7e5bc80d779932c0614c1956cc766",
           "tab": {
-            "homebrew_version": "7.0.19",
-            "changed_files": [
-              "bin/bear"
-            ],
-            "linkage_files": [
-              "libexec/bear/lib/libexec.dylib"
-            ],
+            "homebrew_version": "7.0.21",
+            "changed_files": [],
+            "linkage_files": [],
             "binary_relocation_files": [],
-            "source_modified_time": 1796365235,
+            "source_modified_time": 1796716868,
             "compiler": "clang",
             "runtime_dependencies": [],
+            "source": {
+              "scm_revision": "a1c36d80a694895d4174b7229251261d7d524d2d"
+            },
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -66,28 +65,24 @@
               {
                 "spdxElementId": "SPDXRef-Compiler",
                 "relationshipType": "BUILD_TOOL_OF",
-                "relatedSpdxElement": "SPDXRef-Archive-bear-src"
+                "relatedSpdxElement": "SPDXRef-Archive-dartaotruntime-src"
               }
             ]
           },
           "path_exec_files": [
-            "bin/bear"
+            "bin/dartaotruntime"
           ],
           "all_files": [
-            ".brew/bear.rb",
-            "COPYING",
+            ".brew/dartaotruntime.rb",
+            "AUTHORS",
+            "CHANGELOG.md",
             "INSTALL_RECEIPT.json",
+            "LICENSE",
             "README.md",
-            "bin/bear",
-            "libexec/bear/bin/bear-driver",
-            "libexec/bear/bin/bear-wrapper",
-            "libexec/bear/lib/libexec.dylib",
-            "sbom.spdx.json",
-            "share/doc/bear/COPYING",
-            "share/doc/bear/README.md",
-            "share/man/man1/bear.1"
+            "bin/dartaotruntime",
+            "sbom.spdx.json"
           ],
-          "installed_size": 4487836
+          "installed_size": 5639798
         }
       }
     }

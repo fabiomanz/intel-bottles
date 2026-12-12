@@ -1,41 +1,38 @@
 {
-  "dartaotruntime": {
+  "uv": {
     "formula": {
-      "name": "dartaotruntime",
-      "pkg_version": "3.14.1",
-      "path": "Library/Taps/homebrew/homebrew-core/Formula/d/dartaotruntime.rb",
-      "tap_git_path": "Formula/d/dartaotruntime.rb",
-      "tap_git_revision": "26b899a85e06e6cf6930f4204ea00e18612a0a2d",
+      "name": "uv",
+      "pkg_version": "0.13.14",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/u/uv.rb",
+      "tap_git_path": "Formula/u/uv.rb",
+      "tap_git_revision": "5e66197f34b393fab97ce5734f32e5eacdbff86d",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
-      "desc": "Command-line tool for running AOT-compiled snapshots of Dart code",
-      "license": "BSD-3-Clause",
-      "homepage": "https://dart.dev/tools/dartaotruntime"
+      "desc": "Extremely fast Python package installer and resolver, written in Rust",
+      "license": "Apache-2.0 OR MIT",
+      "homepage": "https://docs.astral.sh/uv/"
     },
     "bottle": {
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any_skip_relocation",
       "rebuild": 0,
-      "date": "2026-11-24T17:29:19Z",
+      "date": "2026-12-11T22:29:13Z",
       "tags": {
         "tahoe": {
-          "filename": "dartaotruntime-3.14.1.tahoe.bottle.tar.gz",
-          "local_filename": "dartaotruntime--3.14.1.tahoe.bottle.tar.gz",
-          "sha256": "8b0a8f3cbf1171d3f65c0cc7c7e9755c2fb1a9e821b302b114ebd362b3a0d9b7",
+          "filename": "uv-0.13.14.tahoe.bottle.tar.gz",
+          "local_filename": "uv--0.13.14.tahoe.bottle.tar.gz",
+          "sha256": "de0440ed4c7c7d429bdc4116090acdc2f7f28da16729d584b58f1f6b0034c784",
           "tab": {
-            "homebrew_version": "7.0.16",
+            "homebrew_version": "7.0.21",
             "changed_files": [],
             "linkage_files": [],
             "binary_relocation_files": [],
-            "source_modified_time": 1794902484,
+            "source_modified_time": 1796911925,
             "compiler": "clang",
             "runtime_dependencies": [],
-            "source": {
-              "scm_revision": "c8a0db5978a68d4037f7e5294ffc79867935c8c2"
-            },
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -65,24 +62,34 @@
               {
                 "spdxElementId": "SPDXRef-Compiler",
                 "relationshipType": "BUILD_TOOL_OF",
-                "relatedSpdxElement": "SPDXRef-Archive-dartaotruntime-src"
+                "relatedSpdxElement": "SPDXRef-Archive-uv-src"
               }
             ]
           },
           "path_exec_files": [
-            "bin/dartaotruntime"
+            "bin/uvx",
+            "bin/uv"
           ],
           "all_files": [
-            ".brew/dartaotruntime.rb",
-            "AUTHORS",
+            ".brew/uv.rb",
+            ".crates.toml",
+            ".crates2.json",
             "CHANGELOG.md",
             "INSTALL_RECEIPT.json",
-            "LICENSE",
+            "LICENSE-APACHE",
+            "LICENSE-MIT",
             "README.md",
-            "bin/dartaotruntime",
-            "sbom.spdx.json"
+            "bin/uv",
+            "bin/uvx",
+            "etc/bash_completion.d/uv",
+            "etc/bash_completion.d/uvx",
+            "sbom.spdx.json",
+            "share/fish/vendor_completions.d/uv.fish",
+            "share/fish/vendor_completions.d/uvx.fish",
+            "share/zsh/site-functions/_uv",
+            "share/zsh/site-functions/_uvx"
           ],
-          "installed_size": 5639104
+          "installed_size": 41641758
         }
       }
     }
