@@ -1,0 +1,138 @@
+{
+  "faad2": {
+    "formula": {
+      "name": "faad2",
+      "pkg_version": "2.12.0",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/f/faad2.rb",
+      "tap_git_path": "Formula/f/faad2.rb",
+      "tap_git_revision": "4039ea18ef61e8a87772a7bef2572c5b55ae3b5f",
+      "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
+      "desc": "ISO AAC audio decoder compatibility shim",
+      "license": "GPL-2.0-or-later",
+      "homepage": "https://freewareadvancedaudio.github.io"
+    },
+    "bottle": {
+      "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
+      "cellar": "any",
+      "rebuild": 0,
+      "date": "2026-12-13T21:59:29Z",
+      "tags": {
+        "tahoe": {
+          "filename": "faad2-2.12.0.tahoe.bottle.tar.gz",
+          "local_filename": "faad2--2.12.0.tahoe.bottle.tar.gz",
+          "sha256": "b076427b66c8d65705ca69d172e8dc401ea9d85d9b35a17fa531aeaa21e28e0a",
+          "tab": {
+            "homebrew_version": "7.0.21",
+            "changed_files": [
+              "lib/pkgconfig/faad2.pc"
+            ],
+            "linkage_files": [
+              "lib/libfaad.2.12.0.dylib",
+              "lib/libfaad_drm.2.12.0.dylib"
+            ],
+            "binary_relocation_files": [],
+            "source_modified_time": 1795056775,
+            "compiler": "clang",
+            "runtime_dependencies": [
+              {
+                "full_name": "faac",
+                "version": "3.0.1",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "3.0.1",
+                "declared_directly": true,
+                "compatibility_version": 4
+              }
+            ],
+            "arch": "x86_64",
+            "built_on": {
+              "os": "Macintosh",
+              "os_version": "macOS 26.7",
+              "cpu_family": "ivybridge",
+              "xcode": "26.6",
+              "clt": "26.6.0.0.1781586589",
+              "preferred_perl": "5.34"
+            }
+          },
+          "binary_relocation_diagnostics": [],
+          "sbom": {
+            "documentDescribes": [
+              "SPDXRef-Package-SPDXRef-faac-3.2e.0.2e.1",
+              "SPDXRef-Compiler"
+            ],
+            "packages": [
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-faac-3.2e.0.2e.1",
+                "name": "faac",
+                "versionInfo": "3.0.1",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.1-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/faac-3.0.1.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "2e70162f708275432424c158c878b94cf787bedc9399245cd2c1220355cb03cb"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/faac@3.0.1",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Compiler",
+                "name": "clang",
+                "versionInfo": "26.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "NOASSERTION",
+                "copyrightText": "NOASSERTION",
+                "downloadLocation": "NOASSERTION",
+                "checksums": [],
+                "externalRefs": []
+              }
+            ],
+            "relationships": [
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-faac-3.2e.0.2e.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-faad2"
+              },
+              {
+                "spdxElementId": "SPDXRef-Compiler",
+                "relationshipType": "BUILD_TOOL_OF",
+                "relatedSpdxElement": "SPDXRef-Archive-faad2-src"
+              }
+            ]
+          },
+          "path_exec_files": [],
+          "all_files": [
+            ".brew/faad2.rb",
+            "AUTHORS",
+            "COPYING",
+            "ChangeLog",
+            "INSTALL_RECEIPT.json",
+            "README.md",
+            "include/faad.h",
+            "include/neaacdec.h",
+            "lib/libfaad.2.12.0.dylib",
+            "lib/libfaad.2.dylib",
+            "lib/libfaad.dylib",
+            "lib/libfaad_drm.2.12.0.dylib",
+            "lib/libfaad_drm.2.dylib",
+            "lib/libfaad_drm.dylib",
+            "lib/pkgconfig/faad2.pc",
+            "sbom.spdx.json",
+            "share/man/man3/libfaad.3"
+          ],
+          "installed_size": 126071
+        }
+      }
+    }
+  }
+}

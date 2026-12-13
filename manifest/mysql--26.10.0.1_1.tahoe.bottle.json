@@ -2,10 +2,10 @@
   "mysql": {
     "formula": {
       "name": "mysql",
-      "pkg_version": "26.10.0.1",
+      "pkg_version": "26.10.0.1_1",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/m/mysql.rb",
       "tap_git_path": "Formula/m/mysql.rb",
-      "tap_git_revision": "26b899a85e06e6cf6930f4204ea00e18612a0a2d",
+      "tap_git_revision": "4039ea18ef61e8a87772a7bef2572c5b55ae3b5f",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Open source relational database management system",
       "license": "GPL-2.0-only WITH Universal-FOSS-exception-1.0",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "/usr/local/Cellar",
       "rebuild": 0,
-      "date": "2026-11-24T16:52:06Z",
+      "date": "2026-12-13T23:04:22Z",
       "tags": {
         "tahoe": {
-          "filename": "mysql-26.10.0.1.tahoe.bottle.tar.gz",
-          "local_filename": "mysql--26.10.0.1.tahoe.bottle.tar.gz",
-          "sha256": "32675349d272f75769ab3dc22f25dc2158fa1283cd47a80dadc48eebedb47ad0",
+          "filename": "mysql-26.10.0.1_1.tahoe.bottle.tar.gz",
+          "local_filename": "mysql--26.10.0.1_1.tahoe.bottle.tar.gz",
+          "sha256": "0311ca48044928cb3ea231223736fe691b68d43f5724b59e55b2f788385e9228",
           "tab": {
-            "homebrew_version": "7.0.16",
+            "homebrew_version": "7.0.21",
             "changed_files": [
               "bin/mysql_config",
               "bin/mysqld_multi",
@@ -213,7 +213,7 @@
                 "full_name": "abseil",
                 "version": "20260817.0",
                 "revision": 0,
-                "bottle_rebuild": 1,
+                "bottle_rebuild": 0,
                 "pkg_version": "20260817.0",
                 "declared_directly": true,
                 "compatibility_version": 3
@@ -238,30 +238,30 @@
               },
               {
                 "full_name": "ca-certificates",
-                "version": "2026-11-05",
+                "version": "2026-12-03",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-11-05",
+                "pkg_version": "2026-12-03",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "openssl@4",
-                "version": "4.1.0",
+                "version": "4.1.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "4.1.0",
+                "pkg_version": "4.1.1",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
               {
                 "full_name": "protobuf",
-                "version": "36.2",
+                "version": "37.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "36.2",
+                "pkg_version": "37.0",
                 "declared_directly": true,
-                "compatibility_version": 7
+                "compatibility_version": 8
               },
               {
                 "full_name": "zlib-ng-compat",
@@ -274,19 +274,19 @@
               },
               {
                 "full_name": "xz",
-                "version": "5.8.4",
+                "version": "5.8.5",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "5.8.4",
+                "pkg_version": "5.8.5",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "zstd",
-                "version": "1.5.7",
-                "revision": 1,
+                "version": "1.6.0",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.5.7_1",
+                "pkg_version": "1.6.0",
                 "declared_directly": true,
                 "compatibility_version": 1
               }
@@ -294,7 +294,7 @@
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -304,433 +304,457 @@
           "binary_relocation_diagnostics": [
             {
               "path": "bin/mysqlbinlog",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 3825204
             },
             {
               "path": "bin/mysqlbinlog",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 3836861
             },
             {
               "path": "bin/mysqlbinlog",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 3836907
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 3836909
             },
             {
               "path": "bin/mysql_config_editor",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 3263619
             },
             {
               "path": "bin/mysql_config_editor",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 3263665
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 3263667
             },
             {
               "path": "bin/mysql_migrate_keyring",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 1141864
             },
             {
               "path": "bin/mysql_migrate_keyring",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 1141910
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 1141912
             },
             {
               "path": "bin/mysql_migrate_keyring",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 1157550
             },
             {
               "path": "bin/mysql_tzinfo_to_sql",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 3209385
             },
             {
               "path": "bin/mysql_tzinfo_to_sql",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 3209431
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 3209433
             },
             {
               "path": "bin/my_print_defaults",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 320277
             },
             {
               "path": "bin/my_print_defaults",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 320323
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 320325
             },
             {
               "path": "bin/mysqld",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
-              "offset": 27444499
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
+              "offset": 27443811
             },
             {
               "path": "bin/mysqld",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
-              "offset": 27476677
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
+              "offset": 27475991
             },
             {
               "path": "bin/mysqld",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 27476813
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 27476129
             },
             {
               "path": "bin/mysqlcheck",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 494486
             },
             {
               "path": "bin/mysqlcheck",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
-              "offset": 506093
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
+              "offset": 506109
             },
             {
               "path": "bin/mysqlcheck",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 506139
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 506157
             },
             {
               "path": "bin/mysql_keyring_encryption_test",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 977061
             },
             {
               "path": "bin/mysql_keyring_encryption_test",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 977107
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 977109
             },
             {
               "path": "bin/mysqlimport",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 487302
             },
             {
               "path": "bin/mysqlimport",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 499005
             },
             {
               "path": "bin/mysqlimport",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 499051
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 499053
             },
             {
               "path": "bin/comp_err",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 337977
             },
             {
               "path": "bin/comp_err",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 338023
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 338025
             },
             {
               "path": "bin/perror",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 931247
             },
             {
               "path": "bin/perror",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 931293
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 931295
             },
             {
               "path": "bin/mysql_client_test",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 3926947
             },
             {
               "path": "bin/mysql_client_test",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 3938621
             },
             {
               "path": "bin/mysql_client_test",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 3938667
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 3938669
             },
             {
               "path": "bin/mysqlshow",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 487828
             },
             {
               "path": "bin/mysqlshow",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 499437
             },
             {
               "path": "bin/mysqlshow",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 499483
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 499485
             },
             {
               "path": "bin/myisamchk",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 3534124
             },
             {
               "path": "bin/myisamchk",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 3534170
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 3534172
             },
             {
               "path": "bin/mysql_secure_installation",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 484017
             },
             {
               "path": "bin/mysql_secure_installation",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 495629
             },
             {
               "path": "bin/mysql_secure_installation",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 495675
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 495677
             },
             {
               "path": "bin/mysql_test_event_tracking",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 354142
             },
             {
               "path": "bin/mysql_test_event_tracking",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 354188
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 354190
             },
             {
               "path": "bin/mysql",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 3491712
             },
             {
               "path": "bin/mysql",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 3503309
             },
             {
               "path": "bin/mysql",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 3503355
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 3503357
             },
             {
               "path": "bin/myisampack",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 3465026
             },
             {
               "path": "bin/myisampack",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 3465072
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 3465074
             },
             {
               "path": "bin/mysqlrouter_mrs_client",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 4491651
             },
             {
               "path": "bin/mysqlrouter_mrs_client",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 4503181
             },
             {
               "path": "bin/mysqlrouter_mrs_client",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 4503227
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 4503229
             },
             {
               "path": "bin/myisamlog",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 497652
             },
             {
               "path": "bin/myisamlog",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 497698
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 497700
             },
             {
               "path": "bin/ibd2sdi",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 3334476
             },
             {
               "path": "bin/ibd2sdi",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 3334522
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 3334524
             },
             {
               "path": "bin/myisam_ftdump",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 3442300
             },
             {
               "path": "bin/myisam_ftdump",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 3442346
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 3442348
             },
             {
               "path": "bin/innochecksum",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 3274498
             },
             {
               "path": "bin/innochecksum",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 3274544
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 3274546
             },
             {
               "path": "bin/mysqladmin",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 494970
             },
             {
               "path": "bin/mysqladmin",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 506573
             },
             {
               "path": "bin/mysqladmin",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 506619
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 506621
             },
             {
               "path": "bin/mysqldump",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 3503825
             },
             {
               "path": "bin/mysqldump",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 3515517
             },
             {
               "path": "bin/mysqldump",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 3515563
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 3515565
             },
             {
               "path": "bin/mysqlxtest",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
-              "offset": 1492934
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
+              "offset": 1491190
             },
             {
               "path": "bin/mysqlxtest",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 1492980
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 1491238
             },
             {
               "path": "bin/mysqltest",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 4196698
             },
             {
               "path": "bin/mysqltest",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 4208317
             },
             {
               "path": "bin/mysqltest",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 4208363
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 4208365
             },
             {
               "path": "bin/mysqlslap",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 500977
             },
             {
               "path": "bin/mysqlslap",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 512669
             },
             {
               "path": "bin/mysqlslap",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 512715
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 512717
             },
             {
               "path": "lib/libmysqlclient.24.dylib",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 3404140
             },
             {
               "path": "lib/libmysqlclient.24.dylib",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 3415757
             },
             {
               "path": "lib/libmysqlclient.24.dylib",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 3415803
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 3415805
             },
             {
               "path": "lib/libmysqlrouter_mysqlclient.1.dylib",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 3398796
             },
             {
               "path": "lib/libmysqlrouter_mysqlclient.1.dylib",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 3399805
             },
             {
               "path": "lib/libmysqlrouter_mysqlclient.1.dylib",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 3399851
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 3399853
             },
             {
               "path": "lib/plugin/component_mysql_rest_service.so",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
-              "offset": 4275346
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
+              "offset": 4274946
             },
             {
               "path": "lib/plugin/component_mysql_rest_service.so",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
-              "offset": 4286845
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
+              "offset": 4286445
             },
             {
               "path": "lib/plugin/component_mysql_rest_service.so",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 4286891
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 4286493
             },
             {
               "path": "lib/libmysqlclient.a",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/lib/plugin",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/lib/plugin",
               "offset": 346243
             },
             {
               "path": "lib/libmysqlclient.a",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1/share/mysql",
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1/share/mysql",
               "offset": 7061680
             },
             {
               "path": "lib/libmysqlclient.a",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 7061726
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 7061728
             },
             {
               "path": "lib/libmysqlclient.a",
-              "string": "/usr/local/Cellar/mysql/26.10.0.1",
-              "offset": 7208199
+              "string": "/usr/local/Cellar/mysql/26.10.0.1_1",
+              "offset": 7208207
             }
           ],
           "sbom": {
             "documentDescribes": [
+              "SPDXRef-Package-SPDXRef-abseil-20260817.2e.0",
               "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
               "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
-              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
-              "SPDXRef-Package-SPDXRef-protobuf-36.2e.2",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
+              "SPDXRef-Package-SPDXRef-protobuf-37.2e.0",
               "SPDXRef-Package-SPDXRef-zlib-ng-compat-2.2e.3.2e.3.5f.1",
-              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-              "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
               "SPDXRef-Compiler"
             ],
             "packages": [
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-abseil-20260817.2e.0",
+                "name": "abseil",
+                "versionInfo": "20260817.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Apache-2.0",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/abseil-20260817.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "1f5f4980b3a4869f7283fa4ddd62e0403216ef6160402cf741845ec6e59ce287"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/abseil@20260817.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
               {
                 "SPDXID": "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
                 "name": "icu4c@79",
@@ -778,70 +802,70 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "name": "ca-certificates",
-                "versionInfo": "2026-11-05",
+                "versionInfo": "2026-12-03",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
+                    "checksumValue": "e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-12-03",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
                 "name": "openssl@4",
-                "versionInfo": "4.1.0",
+                "versionInfo": "4.1.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "665a16d966b1a4542d1e9dd6022bba18468402ce6a82edd578a484de82a1429f"
+                    "checksumValue": "afb3bedcbf76e83f2bf8626107570cda7374eecd7ab4e8ddf583ccf1d553e6e5"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/openssl%404@4.1.0",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-protobuf-36.2e.2",
+                "SPDXID": "SPDXRef-Package-SPDXRef-protobuf-37.2e.0",
                 "name": "protobuf",
-                "versionInfo": "36.2",
+                "versionInfo": "37.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/protobuf-36.2.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/protobuf-37.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "49180fdcd3abf974de57015b28dd86e880a9be8627e5f2bf0bbefa7116ac0a8b"
+                    "checksumValue": "336dcb3faf33a19c65712f03ad68aa63b37d27bf7f6b0e465f75c4845c797dfc"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/protobuf@36.2",
+                    "referenceLocator": "pkg:brew/protobuf@37.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -870,47 +894,47 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "name": "xz",
-                "versionInfo": "5.8.4",
+                "versionInfo": "5.8.5",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "0BSD AND GPL-2.0-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.4.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.5.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "54a648c4197b0299ee2d37527ca6a23447abe65342f8f8c0ed68e154f4593b0f"
+                    "checksumValue": "e4fecd22cbe2cbf10926f2a6be3aa1046abe76de69fddf67c31e856da9d19523"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/xz@5.8.4",
+                    "referenceLocator": "pkg:brew/xz@5.8.5",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "name": "zstd",
-                "versionInfo": "1.5.7_1",
+                "versionInfo": "1.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/zstd-1.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6"
+                    "checksumValue": "349623cbea2d97e70864ff9f5edea34d0e0eb5c9f9be39e0a9b9749cf7195e9b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/zstd@1.5.7_1",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -930,6 +954,11 @@
             ],
             "relationships": [
               {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-abseil-20260817.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-mysql"
+              },
+              {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-mysql"
@@ -940,17 +969,17 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-mysql"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-mysql"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-mysql"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-protobuf-36.2e.2",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-protobuf-37.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-mysql"
               },
@@ -960,12 +989,12 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-mysql"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-mysql"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-mysql"
               },
@@ -1366,7 +1395,7 @@
             "support-files/mysql.server",
             "support-files/mysqld_multi.server"
           ],
-          "installed_size": 329339766
+          "installed_size": 329298367
         }
       }
     }
