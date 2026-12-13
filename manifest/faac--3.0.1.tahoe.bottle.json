@@ -2,42 +2,51 @@
   "faac": {
     "formula": {
       "name": "faac",
-      "pkg_version": "2.2",
+      "pkg_version": "3.0.1",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/f/faac.rb",
       "tap_git_path": "Formula/f/faac.rb",
-      "tap_git_revision": "63fa1810e68212f67bd965ae06d098906b90ff0c",
+      "tap_git_revision": "7f70ec151b49fd78042608fcb40ea7f80b4e0ff1",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
-      "desc": "ISO AAC audio encoder",
+      "desc": "ISO AAC audio encoder and decoder suite with MP4 muxer and resampler",
       "license": "LGPL-2.1-or-later",
-      "homepage": "https://sourceforge.net/projects/faac/"
+      "homepage": "https://freewareadvancedaudio.github.io"
     },
     "bottle": {
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-10-01T12:58:26Z",
+      "date": "2026-12-13T19:48:42Z",
       "tags": {
         "tahoe": {
-          "filename": "faac-2.2.tahoe.bottle.tar.gz",
-          "local_filename": "faac--2.2.tahoe.bottle.tar.gz",
-          "sha256": "cbafd260a4bd3fe68533f7b7621e3c2529c09270c02ba9e8e502638e3130c4fa",
+          "filename": "faac-3.0.1.tahoe.bottle.tar.gz",
+          "local_filename": "faac--3.0.1.tahoe.bottle.tar.gz",
+          "sha256": "2e70162f708275432424c158c878b94cf787bedc9399245cd2c1220355cb03cb",
           "tab": {
-            "homebrew_version": "7.0.7",
+            "homebrew_version": "7.0.21",
             "changed_files": [
-              "lib/pkgconfig/faac.pc"
+              "lib/pkgconfig/faac.pc",
+              "lib/pkgconfig/faad3.pc",
+              "lib/pkgconfig/faam.pc",
+              "lib/pkgconfig/faar.pc"
             ],
             "linkage_files": [
               "bin/faac",
-              "lib/libfaac.2.dylib"
+              "bin/faad",
+              "bin/faam",
+              "bin/faar",
+              "lib/libfaac.3.dylib",
+              "lib/libfaad3.0.dylib",
+              "lib/libfaam.0.dylib",
+              "lib/libfaar.0.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1790672497,
+            "source_modified_time": 1795702591,
             "compiler": "clang",
             "runtime_dependencies": [],
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -72,7 +81,10 @@
             ]
           },
           "path_exec_files": [
-            "bin/faac"
+            "bin/faar",
+            "bin/faam",
+            "bin/faac",
+            "bin/faad"
           ],
           "all_files": [
             ".brew/faac.rb",
@@ -80,19 +92,40 @@
             "COPYING",
             "ChangeLog",
             "INSTALL_RECEIPT.json",
-            "NEWS",
             "README.md",
-            "TODO",
             "bin/faac",
+            "bin/faad",
+            "bin/faam",
+            "bin/faar",
             "include/faac.h",
-            "lib/libfaac.2.dylib",
+            "include/faad3.h",
+            "include/faam.h",
+            "include/faar.h",
+            "lib/cmake/faac/faacConfig.cmake",
+            "lib/cmake/faac/faacConfigVersion.cmake",
+            "lib/libfaac.3.dylib",
             "lib/libfaac.a",
             "lib/libfaac.dylib",
+            "lib/libfaad3.0.dylib",
+            "lib/libfaad3.a",
+            "lib/libfaad3.dylib",
+            "lib/libfaam.0.dylib",
+            "lib/libfaam.a",
+            "lib/libfaam.dylib",
+            "lib/libfaar.0.dylib",
+            "lib/libfaar.a",
+            "lib/libfaar.dylib",
             "lib/pkgconfig/faac.pc",
+            "lib/pkgconfig/faad3.pc",
+            "lib/pkgconfig/faam.pc",
+            "lib/pkgconfig/faar.pc",
             "sbom.spdx.json",
-            "share/man/man1/faac.1"
+            "share/man/man1/faac.1",
+            "share/man/man1/faad.1",
+            "share/man/man1/faam.1",
+            "share/man/man1/faar.1"
           ],
-          "installed_size": 325650
+          "installed_size": 1204732
         }
       }
     }

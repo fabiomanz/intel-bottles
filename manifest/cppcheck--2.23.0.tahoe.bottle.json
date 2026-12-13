@@ -2,10 +2,10 @@
   "cppcheck": {
     "formula": {
       "name": "cppcheck",
-      "pkg_version": "2.22.0",
+      "pkg_version": "2.23.0",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/c/cppcheck.rb",
       "tap_git_path": "Formula/c/cppcheck.rb",
-      "tap_git_revision": "63fa1810e68212f67bd965ae06d098906b90ff0c",
+      "tap_git_revision": "7f70ec151b49fd78042608fcb40ea7f80b4e0ff1",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Static analysis of C and C++ code",
       "license": "GPL-3.0-or-later",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "/usr/local/Cellar",
       "rebuild": 0,
-      "date": "2026-10-01T13:02:28Z",
+      "date": "2026-12-13T19:46:10Z",
       "tags": {
         "tahoe": {
-          "filename": "cppcheck-2.22.0.tahoe.bottle.tar.gz",
-          "local_filename": "cppcheck--2.22.0.tahoe.bottle.tar.gz",
-          "sha256": "df25e5b5b73f5605a08816a66258b4e38e15af00b6f143c883fe1928c159f602",
+          "filename": "cppcheck-2.23.0.tahoe.bottle.tar.gz",
+          "local_filename": "cppcheck--2.23.0.tahoe.bottle.tar.gz",
+          "sha256": "6d9276ef5e2450e93722b39be083fd645dbe55028e569cd818d2cdc32fa4c8cb",
           "tab": {
-            "homebrew_version": "7.0.7",
+            "homebrew_version": "7.0.21",
             "changed_files": [],
             "linkage_files": [
               "bin/cppcheck"
@@ -30,7 +30,7 @@
             "binary_relocation_files": [
               "bin/cppcheck"
             ],
-            "source_modified_time": 1789817551,
+            "source_modified_time": 1796984422,
             "compiler": "clang",
             "runtime_dependencies": [
               {
@@ -46,7 +46,7 @@
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -56,13 +56,13 @@
           "binary_relocation_diagnostics": [
             {
               "path": "bin/cppcheck",
-              "string": "/usr/local/Cellar/cppcheck/2.22.0/share/cppcheck",
-              "offset": 3434268
+              "string": "/usr/local/Cellar/cppcheck/2.23.0/share/cppcheck",
+              "offset": 3633193
             },
             {
               "path": "bin/cppcheck",
-              "string": "/usr/local/Cellar/cppcheck/2.22.0/share/cppcheck/cfg",
-              "offset": 3538507
+              "string": "/usr/local/Cellar/cppcheck/2.23.0/share/cppcheck/cfg",
+              "offset": 3744190
             }
           ],
           "sbom": {
@@ -173,8 +173,11 @@
             "share/cppcheck/platforms/aix_ppc64.xml",
             "share/cppcheck/platforms/arm32-wchar_t2.xml",
             "share/cppcheck/platforms/arm32-wchar_t4.xml",
+            "share/cppcheck/platforms/arm64-linux.xml",
+            "share/cppcheck/platforms/arm64-macos.xml",
             "share/cppcheck/platforms/arm64-wchar_t2.xml",
             "share/cppcheck/platforms/arm64-wchar_t4.xml",
+            "share/cppcheck/platforms/arm64-windows.xml",
             "share/cppcheck/platforms/avr8.xml",
             "share/cppcheck/platforms/cray_sv1.xml",
             "share/cppcheck/platforms/elbrus-e1cp.xml",
@@ -186,7 +189,7 @@
             "share/cppcheck/platforms/riscv32.xml",
             "share/cppcheck/platforms/riscv64.xml"
           ],
-          "installed_size": 10886644
+          "installed_size": 11230607
         }
       }
     }

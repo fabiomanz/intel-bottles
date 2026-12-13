@@ -2,10 +2,10 @@
   "protobuf": {
     "formula": {
       "name": "protobuf",
-      "pkg_version": "36.2",
+      "pkg_version": "37.0",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/p/protobuf.rb",
       "tap_git_path": "Formula/p/protobuf.rb",
-      "tap_git_revision": "4512b0f6f75400b709fd3e7ef6041f5148922401",
+      "tap_git_revision": "7f70ec151b49fd78042608fcb40ea7f80b4e0ff1",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Protocol buffers (Google's data interchange format)",
       "license": "BSD-3-Clause",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-10-02T11:33:53Z",
+      "date": "2026-12-13T20:18:27Z",
       "tags": {
         "tahoe": {
-          "filename": "protobuf-36.2.tahoe.bottle.tar.gz",
-          "local_filename": "protobuf--36.2.tahoe.bottle.tar.gz",
-          "sha256": "49180fdcd3abf974de57015b28dd86e880a9be8627e5f2bf0bbefa7116ac0a8b",
+          "filename": "protobuf-37.0.tahoe.bottle.tar.gz",
+          "local_filename": "protobuf--37.0.tahoe.bottle.tar.gz",
+          "sha256": "336dcb3faf33a19c65712f03ad68aa63b37d27bf7f6b0e465f75c4845c797dfc",
           "tab": {
-            "homebrew_version": "7.0.7",
+            "homebrew_version": "7.0.21",
             "changed_files": [
               "lib/pkgconfig/protobuf-lite.pc",
               "lib/pkgconfig/protobuf.pc",
@@ -30,25 +30,25 @@
               "lib/pkgconfig/utf8_range.pc"
             ],
             "linkage_files": [
-              "bin/protoc-36.2.0",
-              "bin/protoc-gen-upb-36.2.0",
-              "bin/protoc-gen-upb_minitable-36.2.0",
-              "bin/protoc-gen-upbdefs-36.2.0",
-              "lib/libprotobuf-lite.36.2.0.dylib",
-              "lib/libprotobuf.36.2.0.dylib",
-              "lib/libprotoc.36.2.0.dylib",
-              "lib/libutf8_range.36.2.0.dylib",
-              "lib/libutf8_validity.36.2.0.dylib"
+              "bin/protoc-37.0.0",
+              "bin/protoc-gen-upb-37.0.0",
+              "bin/protoc-gen-upb_minitable-37.0.0",
+              "bin/protoc-gen-upbdefs-37.0.0",
+              "lib/libprotobuf-lite.37.0.0.dylib",
+              "lib/libprotobuf.37.0.0.dylib",
+              "lib/libprotoc.37.0.0.dylib",
+              "lib/libutf8_range.37.0.0.dylib",
+              "lib/libutf8_validity.37.0.0.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1789632217,
+            "source_modified_time": 1796812673,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "abseil",
                 "version": "20260817.0",
                 "revision": 0,
-                "bottle_rebuild": 1,
+                "bottle_rebuild": 0,
                 "pkg_version": "20260817.0",
                 "declared_directly": true,
                 "compatibility_version": 3
@@ -57,7 +57,7 @@
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -67,9 +67,33 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
+              "SPDXRef-Package-SPDXRef-abseil-20260817.2e.0",
               "SPDXRef-Compiler"
             ],
             "packages": [
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-abseil-20260817.2e.0",
+                "name": "abseil",
+                "versionInfo": "20260817.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Apache-2.0",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/abseil-20260817.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "1f5f4980b3a4869f7283fa4ddd62e0403216ef6160402cf741845ec6e59ce287"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/abseil@20260817.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
               {
                 "SPDXID": "SPDXRef-Compiler",
                 "name": "clang",
@@ -85,6 +109,11 @@
             ],
             "relationships": [
               {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-abseil-20260817.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-protobuf"
+              },
+              {
                 "spdxElementId": "SPDXRef-Compiler",
                 "relationshipType": "BUILD_TOOL_OF",
                 "relatedSpdxElement": "SPDXRef-Archive-protobuf-src"
@@ -92,13 +121,13 @@
             ]
           },
           "path_exec_files": [
-            "bin/protoc-gen-upbdefs-36.2.0",
-            "bin/protoc-36.2.0",
-            "bin/protoc-gen-upb-36.2.0",
-            "bin/protoc-gen-upb_minitable-36.2.0",
             "bin/protoc-gen-upb_minitable",
+            "bin/protoc-gen-upbdefs-37.0.0",
             "bin/protoc",
+            "bin/protoc-37.0.0",
             "bin/protoc-gen-upb",
+            "bin/protoc-gen-upb-37.0.0",
+            "bin/protoc-gen-upb_minitable-37.0.0",
             "bin/protoc-gen-upbdefs"
           ],
           "all_files": [
@@ -107,13 +136,13 @@
             "LICENSE",
             "README.md",
             "bin/protoc",
-            "bin/protoc-36.2.0",
+            "bin/protoc-37.0.0",
             "bin/protoc-gen-upb",
-            "bin/protoc-gen-upb-36.2.0",
+            "bin/protoc-gen-upb-37.0.0",
             "bin/protoc-gen-upb_minitable",
-            "bin/protoc-gen-upb_minitable-36.2.0",
+            "bin/protoc-gen-upb_minitable-37.0.0",
             "bin/protoc-gen-upbdefs",
-            "bin/protoc-gen-upbdefs-36.2.0",
+            "bin/protoc-gen-upbdefs-37.0.0",
             "include/google/protobuf/any.h",
             "include/google/protobuf/any.pb.h",
             "include/google/protobuf/any.proto",
@@ -152,6 +181,7 @@
             "include/google/protobuf/compiler/plugin.h",
             "include/google/protobuf/compiler/plugin.pb.h",
             "include/google/protobuf/compiler/plugin.proto",
+            "include/google/protobuf/compiler/python/names.h",
             "include/google/protobuf/compiler/retention.h",
             "include/google/protobuf/compiler/scc.h",
             "include/google/protobuf/compiler/subprocess.h",
@@ -241,12 +271,15 @@
             "include/google/protobuf/metadata_lite.h",
             "include/google/protobuf/micro_string.h",
             "include/google/protobuf/naming_style.h",
+            "include/google/protobuf/offset_ptr.h",
+            "include/google/protobuf/option_interpreter.h",
             "include/google/protobuf/os_macros_restore.inc",
             "include/google/protobuf/os_macros_undef.inc",
             "include/google/protobuf/parse_context.h",
             "include/google/protobuf/port.h",
             "include/google/protobuf/port_def.inc",
             "include/google/protobuf/port_undef.inc",
+            "include/google/protobuf/private_access.h",
             "include/google/protobuf/raw_ptr.h",
             "include/google/protobuf/reflection.h",
             "include/google/protobuf/reflection_internal.h",
@@ -264,6 +297,7 @@
             "include/google/protobuf/service.h",
             "include/google/protobuf/source_context.pb.h",
             "include/google/protobuf/source_context.proto",
+            "include/google/protobuf/static_message_factory.h",
             "include/google/protobuf/string_block.h",
             "include/google/protobuf/struct.pb.h",
             "include/google/protobuf/struct.proto",
@@ -317,6 +351,7 @@
             "include/upb/mem/alloc.h",
             "include/upb/mem/arena.h",
             "include/upb/mem/arena.hpp",
+            "include/upb/mem/internal/alloc.h",
             "include/upb/mem/internal/arena.h",
             "include/upb/message/accessors.h",
             "include/upb/message/array.h",
@@ -328,6 +363,7 @@
             "include/upb/message/internal/array.h",
             "include/upb/message/internal/compare_unknown.h",
             "include/upb/message/internal/extension.h",
+            "include/upb/message/internal/field_data.h",
             "include/upb/message/internal/iterator.h",
             "include/upb/message/internal/map.h",
             "include/upb/message/internal/map_entry.h",
@@ -369,12 +405,12 @@
             "include/upb/mini_table/sub.h",
             "include/upb/port/atomic.h",
             "include/upb/port/def.inc",
+            "include/upb/port/overflow.h",
             "include/upb/port/sanitizers.h",
             "include/upb/port/undef.inc",
             "include/upb/port/vsnprintf_compat.h",
             "include/upb/reflection/common.h",
             "include/upb/reflection/def.h",
-            "include/upb/reflection/def.hpp",
             "include/upb/reflection/def_pool.h",
             "include/upb/reflection/def_type.h",
             "include/upb/reflection/descriptor_bootstrap.h",
@@ -400,7 +436,6 @@
             "include/upb/reflection/internal/upb_edition_defaults.h",
             "include/upb/reflection/json_enumvalue_options_bootstrap.h",
             "include/upb/reflection/message.h",
-            "include/upb/reflection/message.hpp",
             "include/upb/reflection/message_def.h",
             "include/upb/reflection/message_reserved_range.h",
             "include/upb/reflection/method_def.h",
@@ -418,6 +453,7 @@
             "include/upb/wire/decode_fast/data.h",
             "include/upb/wire/decode_fast/select.h",
             "include/upb/wire/encode.h",
+            "include/upb/wire/encode_extension.h",
             "include/upb/wire/eps_copy_input_stream.h",
             "include/upb/wire/internal/back_alloc.h",
             "include/upb/wire/internal/constants.h",
@@ -440,16 +476,16 @@
             "lib/cmake/utf8_range/utf8_range-config.cmake",
             "lib/cmake/utf8_range/utf8_range-targets-release.cmake",
             "lib/cmake/utf8_range/utf8_range-targets.cmake",
-            "lib/libprotobuf-lite.36.2.0.dylib",
+            "lib/libprotobuf-lite.37.0.0.dylib",
             "lib/libprotobuf-lite.dylib",
-            "lib/libprotobuf.36.2.0.dylib",
+            "lib/libprotobuf.37.0.0.dylib",
             "lib/libprotobuf.dylib",
-            "lib/libprotoc.36.2.0.dylib",
+            "lib/libprotoc.37.0.0.dylib",
             "lib/libprotoc.dylib",
             "lib/libupb.a",
-            "lib/libutf8_range.36.2.0.dylib",
+            "lib/libutf8_range.37.0.0.dylib",
             "lib/libutf8_range.dylib",
-            "lib/libutf8_validity.36.2.0.dylib",
+            "lib/libutf8_validity.37.0.0.dylib",
             "lib/libutf8_validity.dylib",
             "lib/pkgconfig/protobuf-lite.pc",
             "lib/pkgconfig/protobuf.pc",
@@ -458,7 +494,6 @@
             "sbom.spdx.json",
             "share/emacs/site-lisp/protobuf/protobuf-mode.el",
             "share/protobuf/examples/.bazelrc",
-            "share/protobuf/examples/.bazelversion",
             "share/protobuf/examples/.gitignore",
             "share/protobuf/examples/AddPerson.java",
             "share/protobuf/examples/BUILD.bazel",
@@ -490,7 +525,7 @@
             "share/protobuf/examples/pubspec.yaml",
             "share/vim/vimfiles/syntax/proto.vim"
           ],
-          "installed_size": 17606665
+          "installed_size": 17844217
         }
       }
     }

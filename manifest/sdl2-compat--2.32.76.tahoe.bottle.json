@@ -2,10 +2,10 @@
   "sdl2-compat": {
     "formula": {
       "name": "sdl2-compat",
-      "pkg_version": "2.32.74",
+      "pkg_version": "2.32.76",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/s/sdl2-compat.rb",
       "tap_git_path": "Formula/s/sdl2-compat.rb",
-      "tap_git_revision": "01cc7a89ff52524b999e2e7751af8680f8aab517",
+      "tap_git_revision": "7f70ec151b49fd78042608fcb40ea7f80b4e0ff1",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "SDL2 compatibility layer that uses SDL3 behind the scenes",
       "license": "Zlib",
@@ -15,28 +15,28 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-10-03T11:20:12Z",
+      "date": "2026-12-13T20:09:43Z",
       "tags": {
         "tahoe": {
-          "filename": "sdl2-compat-2.32.74.tahoe.bottle.tar.gz",
-          "local_filename": "sdl2-compat--2.32.74.tahoe.bottle.tar.gz",
-          "sha256": "42fee0f4e61686c0e4f1c06d16ab0c01ccf6e3d55f1b29af88cd90472786f959",
+          "filename": "sdl2-compat-2.32.76.tahoe.bottle.tar.gz",
+          "local_filename": "sdl2-compat--2.32.76.tahoe.bottle.tar.gz",
+          "sha256": "a2896c5ec385d42c185d2733cffe6741f605ea481697c8726271583b25983354",
           "tab": {
-            "homebrew_version": "7.0.7",
+            "homebrew_version": "7.0.21",
             "changed_files": [],
             "linkage_files": [
               "lib/libSDL2-2.0.0.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1790981284,
+            "source_modified_time": 1796659763,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "sdl3",
-                "version": "3.4.18",
+                "version": "3.4.22",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "3.4.18",
+                "pkg_version": "3.4.22",
                 "declared_directly": true,
                 "compatibility_version": 1
               }
@@ -44,7 +44,7 @@
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -54,29 +54,29 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-sdl3-3.4.18",
+              "SPDXRef-Package-SPDXRef-sdl3-3.2e.4.2e.22",
               "SPDXRef-Compiler"
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-sdl3-3.4.18",
+                "SPDXID": "SPDXRef-Package-SPDXRef-sdl3-3.2e.4.2e.22",
                 "name": "sdl3",
-                "versionInfo": "3.4.18",
+                "versionInfo": "3.4.22",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Zlib",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/sdl3-3.4.18.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/sdl3-3.4.22.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "09f268a724188351f6bda2ddb67a5f01007abfd64c221a1aff949913d5d0f27b"
+                    "checksumValue": "38992522e87ae59d0c00c11b5a152c28ca9eee18baa0601f0a5db8333d223ff7"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/sdl3@3.4.18",
+                    "referenceLocator": "pkg:brew/sdl3@3.4.22",
                     "referenceType": "purl"
                   }
                 ]
@@ -96,7 +96,7 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-sdl3-3.4.18",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-sdl3-3.2e.4.2e.22",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-sdl2-compat"
               },
@@ -229,7 +229,7 @@
             "share/aclocal/sdl2.m4",
             "share/licenses/sdl2-compat/LICENSE.txt"
           ],
-          "installed_size": 3229451
+          "installed_size": 3229893
         }
       }
     }
