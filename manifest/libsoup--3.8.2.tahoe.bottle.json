@@ -2,10 +2,10 @@
   "libsoup": {
     "formula": {
       "name": "libsoup",
-      "pkg_version": "3.8.1",
+      "pkg_version": "3.8.2",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/lib/libsoup.rb",
       "tap_git_path": "Formula/lib/libsoup.rb",
-      "tap_git_revision": "d01288fecd765e192dd86636aaba9249eed95c87",
+      "tap_git_revision": "43236214c31fc5db734b150c2dd90d120b495fbf",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "HTTP client/server library for GNOME",
       "license": "LGPL-2.0-or-later",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "/usr/local/Cellar",
       "rebuild": 0,
-      "date": "2026-10-26T12:15:47Z",
+      "date": "2026-12-14T22:13:45Z",
       "tags": {
         "tahoe": {
-          "filename": "libsoup-3.8.1.tahoe.bottle.tar.gz",
-          "local_filename": "libsoup--3.8.1.tahoe.bottle.tar.gz",
-          "sha256": "0b6ff34716a3c5f50ef7265f89aeac4bc804d7764bf27a6e28ad1c168d0a077d",
+          "filename": "libsoup-3.8.2.tahoe.bottle.tar.gz",
+          "local_filename": "libsoup--3.8.2.tahoe.bottle.tar.gz",
+          "sha256": "614a07c0280cae93e7d98e3abb437a4463fc4bd4653836db5347f541ee6eeecc",
           "tab": {
-            "homebrew_version": "7.0.11",
+            "homebrew_version": "7.0.21",
             "changed_files": [
               "lib/pkgconfig/libsoup-3.0.pc"
             ],
@@ -32,7 +32,7 @@
             "binary_relocation_files": [
               "lib/libsoup-3.0.0.dylib"
             ],
-            "source_modified_time": 1792948287,
+            "source_modified_time": 1797185822,
             "compiler": "clang",
             "runtime_dependencies": [
               {
@@ -50,7 +50,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "0.19",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "libunistring",
@@ -72,19 +73,19 @@
               },
               {
                 "full_name": "glib",
-                "version": "2.90.1",
+                "version": "2.90.2",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2.90.1",
+                "pkg_version": "2.90.2",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
               {
                 "full_name": "ca-certificates",
-                "version": "2026-10-20",
+                "version": "2026-12-03",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-10-20",
+                "pkg_version": "2026-12-03",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -126,19 +127,19 @@
               },
               {
                 "full_name": "p11-kit",
-                "version": "0.26.5",
+                "version": "0.26.6",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "0.26.5",
+                "pkg_version": "0.26.6",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "gnutls",
-                "version": "3.8.13",
-                "revision": 2,
-                "bottle_rebuild": 1,
-                "pkg_version": "3.8.13_2",
+                "version": "3.8.14",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "3.8.14",
                 "declared_directly": false,
                 "compatibility_version": 2
               },
@@ -157,14 +158,15 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "2.90.1",
-                "declared_directly": true
+                "declared_directly": true,
+                "compatibility_version": 1
               },
               {
                 "full_name": "libnghttp2",
-                "version": "1.70.0",
+                "version": "1.71.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.70.0",
+                "pkg_version": "1.71.0",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -188,36 +190,37 @@
               },
               {
                 "full_name": "sqlite",
-                "version": "3.54.1",
+                "version": "3.55.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "3.54.1",
+                "pkg_version": "3.55.0",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
               {
                 "full_name": "lz4",
-                "version": "1.10.0",
+                "version": "1.11.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.10.0",
-                "declared_directly": false
+                "pkg_version": "1.11.1",
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "xz",
-                "version": "5.8.4",
+                "version": "5.8.5",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "5.8.4",
+                "pkg_version": "5.8.5",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "zstd",
-                "version": "1.5.7",
-                "revision": 1,
+                "version": "1.6.0",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.5.7_1",
+                "pkg_version": "1.6.0",
                 "declared_directly": true,
                 "compatibility_version": 1
               }
@@ -225,7 +228,7 @@
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -235,8 +238,8 @@
           "binary_relocation_diagnostics": [
             {
               "path": "lib/libsoup-3.0.0.dylib",
-              "string": "/usr/local/Cellar/libsoup/3.8.1/share/locale",
-              "offset": 362303
+              "string": "/usr/local/Cellar/libsoup/3.8.2/share/locale",
+              "offset": 363113
             }
           ],
           "sbom": {
@@ -245,18 +248,19 @@
               "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
               "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
               "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
-              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
+              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
               "SPDXRef-Package-SPDXRef-gmp-6.2e.3.2e.0",
-              "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.5",
+              "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.6",
+              "SPDXRef-Package-SPDXRef-gnutls-3.2e.8.2e.14",
               "SPDXRef-Package-SPDXRef-gsettings-desktop-schemas-51.2e.0",
               "SPDXRef-Package-SPDXRef-glib-networking-2.2e.90.2e.1",
-              "SPDXRef-Package-SPDXRef-libnghttp2-1.2e.70.2e.0",
+              "SPDXRef-Package-SPDXRef-libnghttp2-1.2e.71.2e.0",
               "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
-              "SPDXRef-Package-SPDXRef-sqlite-3.2e.54.2e.1",
-              "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
-              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-              "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+              "SPDXRef-Package-SPDXRef-sqlite-3.2e.55.2e.0",
+              "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
+              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
               "SPDXRef-Compiler"
             ],
             "packages": [
@@ -353,47 +357,47 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
                 "name": "glib",
-                "versionInfo": "2.90.1",
+                "versionInfo": "2.90.2",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "LGPL-2.1-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.2.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "3b0aaa12be31d6f764cdca91e2a75efe6f317eabba79a48bdf1467217a0ccbab"
+                    "checksumValue": "47cd058b8abc01f0833895f19872816790313c2a48891e21ef458c3566ab55b8"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/glib@2.90.1",
+                    "referenceLocator": "pkg:brew/glib@2.90.2",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "name": "ca-certificates",
-                "versionInfo": "2026-10-20",
+                "versionInfo": "2026-12-03",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8589f4e61b3afcc5ea375aab11af1c891ec4c94421c699c2a5a4765078de4443",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "8589f4e61b3afcc5ea375aab11af1c891ec4c94421c699c2a5a4765078de4443"
+                    "checksumValue": "e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-10-20",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-12-03",
                     "referenceType": "purl"
                   }
                 ]
@@ -422,24 +426,47 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.5",
+                "SPDXID": "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.6",
                 "name": "p11-kit",
-                "versionInfo": "0.26.5",
+                "versionInfo": "0.26.6",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/p11-kit-0.26.5.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/p11-kit-0.26.6.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "28df4ce7bd92b899411a8adc39fe2c6ba25e8042fcc96718d2cb677c23720ca6"
+                    "checksumValue": "8d1cd54c106dc57f3b83542bd7085d27cbedc4a74e06e20d10551c7adb136682"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/p11-kit@0.26.5",
+                    "referenceLocator": "pkg:brew/p11-kit@0.26.6",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-gnutls-3.2e.8.2e.14",
+                "name": "gnutls",
+                "versionInfo": "3.8.14",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.1-or-later AND GPL-3.0-only",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/gnutls-3.8.14.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "d0709a7a9622755aae019742b6d8d2c56e32d0ffa608aaf3e24d0617aaa812f2"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/gnutls@3.8.14",
                     "referenceType": "purl"
                   }
                 ]
@@ -491,24 +518,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-libnghttp2-1.2e.70.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-libnghttp2-1.2e.71.2e.0",
                 "name": "libnghttp2",
-                "versionInfo": "1.70.0",
+                "versionInfo": "1.71.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libnghttp2-1.70.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libnghttp2-1.71.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "04d57bab80ac6b535f89b1a2ede4c4c85285f8ab5617944d4aaaddd722b6e04c"
+                    "checksumValue": "9744b900b3b2fa7a12f7a86289273c15d99192b1aab0d141b0a36d778f35060f"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/libnghttp2@1.70.0",
+                    "referenceLocator": "pkg:brew/libnghttp2@1.71.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -537,93 +564,93 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-sqlite-3.2e.54.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-sqlite-3.2e.55.2e.0",
                 "name": "sqlite",
-                "versionInfo": "3.54.1",
+                "versionInfo": "3.55.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "blessing",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/sqlite-3.54.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/sqlite-3.55.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "2795e99d07b8dc3f7b2bc3b35e5d2b39f11b3e5953ffaef9211706f714ffd5cc"
+                    "checksumValue": "657898fadb9b33392ee2893420e86d3a79aaf24878e9ccb45208b3b66125598b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/sqlite@3.54.1",
+                    "referenceLocator": "pkg:brew/sqlite@3.55.0",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
                 "name": "lz4",
-                "versionInfo": "1.10.0",
+                "versionInfo": "1.11.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-2-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.10.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.11.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "62eef88749aa17e5722eecc527fadab7bcc525375a5733f3da7507cabfd19b24"
+                    "checksumValue": "48d8c38df9412e0a3198698367f3afe9ada2c8055a77f5468cd59d85cb408f9a"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/lz4@1.10.0",
+                    "referenceLocator": "pkg:brew/lz4@1.11.1",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "name": "xz",
-                "versionInfo": "5.8.4",
+                "versionInfo": "5.8.5",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "0BSD AND GPL-2.0-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.4.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.5.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "54a648c4197b0299ee2d37527ca6a23447abe65342f8f8c0ed68e154f4593b0f"
+                    "checksumValue": "e4fecd22cbe2cbf10926f2a6be3aa1046abe76de69fddf67c31e856da9d19523"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/xz@5.8.4",
+                    "referenceLocator": "pkg:brew/xz@5.8.5",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "name": "zstd",
-                "versionInfo": "1.5.7_1",
+                "versionInfo": "1.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/zstd-1.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6"
+                    "checksumValue": "349623cbea2d97e70864ff9f5edea34d0e0eb5c9f9be39e0a9b9749cf7195e9b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/zstd@1.5.7_1",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -663,12 +690,12 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-libsoup"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-libsoup"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-libsoup"
               },
@@ -678,7 +705,12 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-libsoup"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.5",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.6",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-libsoup"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-gnutls-3.2e.8.2e.14",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-libsoup"
               },
@@ -693,7 +725,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-libsoup"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-libnghttp2-1.2e.70.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libnghttp2-1.2e.71.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-libsoup"
               },
@@ -703,22 +735,22 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-libsoup"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-sqlite-3.2e.54.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-sqlite-3.2e.55.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-libsoup"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-libsoup"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-libsoup"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-libsoup"
               },
@@ -861,7 +893,7 @@
             "share/vala/vapi/libsoup-3.0.deps",
             "share/vala/vapi/libsoup-3.0.vapi"
           ],
-          "installed_size": 2329120
+          "installed_size": 2330973
         }
       }
     }
