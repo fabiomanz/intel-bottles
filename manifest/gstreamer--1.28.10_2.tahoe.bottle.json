@@ -2,10 +2,10 @@
   "gstreamer": {
     "formula": {
       "name": "gstreamer",
-      "pkg_version": "1.28.10_1",
+      "pkg_version": "1.28.10_2",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/g/gstreamer.rb",
       "tap_git_path": "Formula/g/gstreamer.rb",
-      "tap_git_revision": "f967ed284b667c891690150377227eec1dcddb24",
+      "tap_git_revision": "d913c50096c3e392e9448f27a3beb9a2d66b2e34",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Development framework for multimedia applications",
       "license": "LGPL-2.0-or-later AND LGPL-2.1-or-later AND MIT",
@@ -15,12 +15,12 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "/usr/local/Cellar",
       "rebuild": 0,
-      "date": "2026-12-14T00:43:47Z",
+      "date": "2026-12-15T01:18:58Z",
       "tags": {
         "tahoe": {
-          "filename": "gstreamer-1.28.10_1.tahoe.bottle.tar.gz",
-          "local_filename": "gstreamer--1.28.10_1.tahoe.bottle.tar.gz",
-          "sha256": "c702e5c9abf8ae8987cfd02f716572c2caf86c2a4ecc4a195a05a4141d2fba23",
+          "filename": "gstreamer-1.28.10_2.tahoe.bottle.tar.gz",
+          "local_filename": "gstreamer--1.28.10_2.tahoe.bottle.tar.gz",
+          "sha256": "f17dfb05848223679ed5a439058a688da5d61688aec5b62c3b3ebff1505fb8df",
           "tab": {
             "homebrew_version": "7.0.21",
             "changed_files": [
@@ -63,7 +63,7 @@
               "lib/pkgconfig/gstreamer-video-1.0.pc",
               "lib/pkgconfig/gstreamer-webrtc-1.0.pc",
               "lib/pkgconfig/gstreamer-webrtc-nice-1.0.pc",
-              "share/gdb/auto-load/usr/local/Cellar/gstreamer/1.28.10_1/lib/libgstreamer-1.0.so.0.2810.0-gdb.py"
+              "share/gdb/auto-load/usr/local/Cellar/gstreamer/1.28.10_2/lib/libgstreamer-1.0.so.0.2810.0-gdb.py"
             ],
             "linkage_files": [
               "bin/ges-launch-1.0",
@@ -749,12 +749,12 @@
               },
               {
                 "full_name": "x265",
-                "version": "4.3",
+                "version": "4.4",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "4.3",
+                "pkg_version": "4.4",
                 "declared_directly": true,
-                "compatibility_version": 2
+                "compatibility_version": 3
               },
               {
                 "full_name": "xz",
@@ -768,9 +768,9 @@
               {
                 "full_name": "ffmpeg",
                 "version": "9.1",
-                "revision": 0,
+                "revision": 1,
                 "bottle_rebuild": 0,
-                "pkg_version": "9.1",
+                "pkg_version": "9.1_1",
                 "declared_directly": true,
                 "compatibility_version": 3
               },
@@ -1226,10 +1226,10 @@
               },
               {
                 "full_name": "libsoup",
-                "version": "3.8.1",
+                "version": "3.8.2",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "3.8.1",
+                "pkg_version": "3.8.2",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -1352,10 +1352,10 @@
               },
               {
                 "full_name": "pygobject3",
-                "version": "3.58.1",
-                "revision": 1,
+                "version": "3.58.2",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "3.58.1_1",
+                "pkg_version": "3.58.2",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -1445,207 +1445,207 @@
           "binary_relocation_diagnostics": [
             {
               "path": "bin/gst-inspect-1.0",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 35331
             },
             {
               "path": "bin/gst-typefind-1.0",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 8830
             },
             {
               "path": "bin/gst-play-1.0",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 29343
             },
             {
               "path": "bin/gst-device-monitor-1.0",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 11844
             },
             {
               "path": "bin/gst-stats-1.0",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 18711
             },
             {
               "path": "bin/gst-launch-1.0",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 18049
             },
             {
               "path": "libexec/gstreamer-1.0/gst-hotdoc-plugins-scanner",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 20731
             },
             {
               "path": "lib/libgstaudio-1.0.0.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 346973
             },
             {
               "path": "lib/libgstnet-1.0.0.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/libexec/gstreamer-1.0/gst-ptp-helper",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/libexec/gstreamer-1.0/gst-ptp-helper",
               "offset": 73332
             },
             {
               "path": "lib/libgstreamer-1.0.0.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 840524
             },
             {
               "path": "lib/libgstreamer-1.0.0.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/lib",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/lib",
               "offset": 840581
             },
             {
               "path": "lib/libgstreamer-1.0.0.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share",
               "offset": 929721
             },
             {
               "path": "lib/libgstreamer-1.0.0.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/lib/gstreamer-1.0",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/lib/gstreamer-1.0",
               "offset": 938838
             },
             {
               "path": "lib/libgstreamer-1.0.0.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/libexec/gstreamer-1.0/gst-plugin-scanner",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/libexec/gstreamer-1.0/gst-plugin-scanner",
               "offset": 987616
             },
             {
               "path": "lib/libgstvalidate-1.0.0.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share",
               "offset": 273914
             },
             {
               "path": "lib/libgstvalidate-1.0.0.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/lib/gstreamer-1.0/validate",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/lib/gstreamer-1.0/validate",
               "offset": 319823
             },
             {
               "path": "lib/libgsttag-1.0.0.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/gst-plugins-base/1.0/license-translations.dict",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/gst-plugins-base/1.0/license-translations.dict",
               "offset": 157808
             },
             {
               "path": "lib/libgsttag-1.0.0.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 159045
             },
             {
               "path": "lib/gstreamer-1.0/libgstencoding.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 65454
             },
             {
               "path": "lib/gstreamer-1.0/libgstplayback.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 480615
             },
             {
               "path": "lib/gstreamer-1.0/libgstisomp4.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 445042
             },
             {
               "path": "lib/gstreamer-1.0/libgstsoup.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 62348
             },
             {
               "path": "lib/gstreamer-1.0/libgstvalidatetracer.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share",
               "offset": 274074
             },
             {
               "path": "lib/gstreamer-1.0/libgstvalidatetracer.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/lib/gstreamer-1.0/validate",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/lib/gstreamer-1.0/validate",
               "offset": 319983
             },
             {
               "path": "lib/gstreamer-1.0/libgstmidi.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 25149
             },
             {
               "path": "lib/gstreamer-1.0/libgstlame.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 20915
             },
             {
               "path": "lib/gstreamer-1.0/libgstogg.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 171150
             },
             {
               "path": "lib/gstreamer-1.0/libgstflac.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 40715
             },
             {
               "path": "lib/gstreamer-1.0/libgstpython.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/lib/gstreamer-1.0/python:HOME/.gstreamer-1.0/plugins/python:GST_PLUGIN_SYSTEM_PATH/python:GST_PLUGIN_PATH/python",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/lib/gstreamer-1.0/python:HOME/.gstreamer-1.0/plugins/python:GST_PLUGIN_SYSTEM_PATH/python:GST_PLUGIN_PATH/python",
               "offset": 13328
             },
             {
               "path": "lib/gstreamer-1.0/libgstpython.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/lib/gstreamer-1.0/python",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/lib/gstreamer-1.0/python",
               "offset": 14684
             },
             {
               "path": "lib/gstreamer-1.0/libgstsndfile.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 21171
             },
             {
               "path": "lib/gstreamer-1.0/libgstfrei0r.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/lib",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/lib",
               "offset": 30195
             },
             {
               "path": "lib/gstreamer-1.0/libgstasf.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 107817
             },
             {
               "path": "lib/gstreamer-1.0/libgstaiff.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 44450
             },
             {
               "path": "lib/gstreamer-1.0/libgstcurl.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 78555
             },
             {
               "path": "lib/gstreamer-1.0/libgstrtsp.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 136977
             },
             {
               "path": "lib/gstreamer-1.0/libgstshout2.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 22509
             },
             {
               "path": "lib/gstreamer-1.0/libgstavi.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 139497
             },
             {
               "path": "lib/gstreamer-1.0/libgstoss4.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 36145
             },
             {
               "path": "lib/libgstpbutils-1.0.0.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share/locale",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share/locale",
               "offset": 137113
             },
             {
               "path": "lib/libgstpbutils-1.0.0.dylib",
-              "string": "/usr/local/Cellar/gstreamer/1.28.10_1/share",
+              "string": "/usr/local/Cellar/gstreamer/1.28.10_2/share",
               "offset": 158700
             }
           ],
@@ -1677,9 +1677,9 @@
               "SPDXRef-Package-SPDXRef-sdl3-3.2e.4.2e.22",
               "SPDXRef-Package-SPDXRef-sdl2-compat-2.2e.32.2e.76",
               "SPDXRef-Package-SPDXRef-svt-av1-4.2e.3.2e.0",
-              "SPDXRef-Package-SPDXRef-x265-4.2e.3",
+              "SPDXRef-Package-SPDXRef-x265-4.2e.4",
               "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
-              "SPDXRef-Package-SPDXRef-ffmpeg-9.2e.1",
+              "SPDXRef-Package-SPDXRef-ffmpeg-9.2e.1.5f.1",
               "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
               "SPDXRef-Package-SPDXRef-giflib-6.2e.1.2e.3",
               "SPDXRef-Package-SPDXRef-webp-1.2e.6.2e.0",
@@ -1710,7 +1710,7 @@
               "SPDXRef-Package-SPDXRef-libnghttp2-1.2e.71.2e.0",
               "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
               "SPDXRef-Package-SPDXRef-sqlite-3.2e.55.2e.0",
-              "SPDXRef-Package-SPDXRef-libsoup-3.2e.8.2e.1",
+              "SPDXRef-Package-SPDXRef-libsoup-3.2e.8.2e.2",
               "SPDXRef-Package-SPDXRef-little-cms2-2.2e.20",
               "SPDXRef-Package-SPDXRef-libdeflate-1.2e.27",
               "SPDXRef-Package-SPDXRef-openjph-0.2e.33.2e.0",
@@ -1722,7 +1722,7 @@
               "SPDXRef-Package-SPDXRef-python.40.3.2e.15-3.2e.15.2e.3",
               "SPDXRef-Package-SPDXRef-gobject-introspection-1.2e.86.2e.0.5f.6",
               "SPDXRef-Package-SPDXRef-py3cairo-1.2e.29.2e.2.5f.1",
-              "SPDXRef-Package-SPDXRef-pygobject3-3.2e.58.2e.1.5f.1",
+              "SPDXRef-Package-SPDXRef-pygobject3-3.2e.58.2e.2",
               "SPDXRef-Package-SPDXRef-rtmpdump-2.2e.6.5f.2",
               "SPDXRef-Package-SPDXRef-srt-1.2e.5.2e.7.5f.1",
               "SPDXRef-Package-SPDXRef-srtp-2.2e.8.2e.3",
@@ -2330,24 +2330,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-x265-4.2e.3",
+                "SPDXID": "SPDXRef-Package-SPDXRef-x265-4.2e.4",
                 "name": "x265",
-                "versionInfo": "4.3",
+                "versionInfo": "4.4",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "GPL-2.0-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/x265-4.3.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/x265-4.4.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "e8c85fcc0d5bc5e17efab8324ba9cfae9d96639d29e27ee05bd96404e30efba0"
+                    "checksumValue": "008bdbe96eec4fe104ac2e61798e94271966fa755ba30997336e967852192170"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/x265@4.3",
+                    "referenceLocator": "pkg:brew/x265@4.4",
                     "referenceType": "purl"
                   }
                 ]
@@ -2376,24 +2376,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ffmpeg-9.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ffmpeg-9.2e.1.5f.1",
                 "name": "ffmpeg",
-                "versionInfo": "9.1",
+                "versionInfo": "9.1_1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "GPL-3.0-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/ffmpeg-9.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/ffmpeg-9.1_1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "b289903411f283aee9d1f68b42dd244678099c09325b49edb3c9e200bb7c0304"
+                    "checksumValue": "b9d7efa5124c9ea1bd049e95b5cc71747092fcaecad1d6c3aee8d363144563c4"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ffmpeg@9.1",
+                    "referenceLocator": "pkg:brew/ffmpeg@9.1_1",
                     "referenceType": "purl"
                   }
                 ]
@@ -3089,24 +3089,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-libsoup-3.2e.8.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-libsoup-3.2e.8.2e.2",
                 "name": "libsoup",
-                "versionInfo": "3.8.1",
+                "versionInfo": "3.8.2",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "LGPL-2.0-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libsoup-3.8.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libsoup-3.8.2.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "0b6ff34716a3c5f50ef7265f89aeac4bc804d7764bf27a6e28ad1c168d0a077d"
+                    "checksumValue": "614a07c0280cae93e7d98e3abb437a4463fc4bd4653836db5347f541ee6eeecc"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/libsoup@3.8.1",
+                    "referenceLocator": "pkg:brew/libsoup@3.8.2",
                     "referenceType": "purl"
                   }
                 ]
@@ -3365,24 +3365,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-pygobject3-3.2e.58.2e.1.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-pygobject3-3.2e.58.2e.2",
                 "name": "pygobject3",
-                "versionInfo": "3.58.1_1",
+                "versionInfo": "3.58.2",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "LGPL-2.1-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/pygobject3-3.58.1_1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/pygobject3-3.58.2.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "4e2498f2ac589ef5573dc898d713db08fc61a4da292a82df2d466ec5b9d69be9"
+                    "checksumValue": "e1f701af003dbd1caace6050db6c9b2a11da69be8eff05f3e228b8d62d4b4034"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/pygobject3@3.58.1_1",
+                    "referenceLocator": "pkg:brew/pygobject3@3.58.2",
                     "referenceType": "purl"
                   }
                 ]
@@ -3647,7 +3647,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-gstreamer"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-x265-4.2e.3",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-x265-4.2e.4",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-gstreamer"
               },
@@ -3657,7 +3657,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-gstreamer"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ffmpeg-9.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ffmpeg-9.2e.1.5f.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-gstreamer"
               },
@@ -3812,7 +3812,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-gstreamer"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-libsoup-3.2e.8.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libsoup-3.2e.8.2e.2",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-gstreamer"
               },
@@ -3872,7 +3872,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-gstreamer"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-pygobject3-3.2e.58.2e.1.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-pygobject3-3.2e.58.2e.2",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-gstreamer"
               },
@@ -4955,7 +4955,7 @@
             "sbom.spdx.json",
             "share/aclocal/gst-element-check-1.0.m4",
             "share/cmake/FindGStreamer.cmake",
-            "share/gdb/auto-load/usr/local/Cellar/gstreamer/1.28.10_1/lib/libgstreamer-1.0.so.0.2810.0-gdb.py",
+            "share/gdb/auto-load/usr/local/Cellar/gstreamer/1.28.10_2/lib/libgstreamer-1.0.so.0.2810.0-gdb.py",
             "share/gir-1.0/GES-1.0.gir",
             "share/gir-1.0/Gst-1.0.gir",
             "share/gir-1.0/GstAllocators-1.0.gir",
@@ -5273,7 +5273,7 @@
             "share/man/man1/gst-stats-1.0.1",
             "share/man/man1/gst-typefind-1.0.1"
           ],
-          "installed_size": 234165947
+          "installed_size": 234165987
         }
       }
     }
