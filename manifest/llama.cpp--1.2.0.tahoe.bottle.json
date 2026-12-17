@@ -2,10 +2,10 @@
   "llama.cpp": {
     "formula": {
       "name": "llama.cpp",
-      "pkg_version": "1.1.1",
+      "pkg_version": "1.2.0",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/l/llama.cpp.rb",
       "tap_git_path": "Formula/l/llama.cpp.rb",
-      "tap_git_revision": "aee1d403298c04833e6b17cd3ced6ddde93347bd",
+      "tap_git_revision": "702d507f8eab54626f3fb31ab5d31a7a36cd0c7f",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "LLM inference in C/C++",
       "license": "MIT",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-12-05T18:19:21Z",
+      "date": "2026-12-17T11:39:31Z",
       "tags": {
         "tahoe": {
-          "filename": "llama.cpp-1.1.1.tahoe.bottle.tar.gz",
-          "local_filename": "llama.cpp--1.1.1.tahoe.bottle.tar.gz",
-          "sha256": "5224fa9cff30cfc6bd69e1aaf90239859a8137044807a0f6d989f4deea66c036",
+          "filename": "llama.cpp-1.2.0.tahoe.bottle.tar.gz",
+          "local_filename": "llama.cpp--1.2.0.tahoe.bottle.tar.gz",
+          "sha256": "cac6e3d6cbe6a00e322c9f890951781172944acbbd5b4cd7a87d9896588fc729",
           "tab": {
-            "homebrew_version": "7.0.19",
+            "homebrew_version": "7.0.21",
             "changed_files": [
               "lib/pkgconfig/llama.pc"
             ],
@@ -67,33 +67,33 @@
               "lib/libllama-batched-bench-impl.dylib",
               "lib/libllama-bench-impl.dylib",
               "lib/libllama-cli-impl.dylib",
-              "lib/libllama-common.1.1.1.dylib",
+              "lib/libllama-common.1.2.0.dylib",
               "lib/libllama-completion-impl.dylib",
               "lib/libllama-fit-params-impl.dylib",
               "lib/libllama-perplexity-impl.dylib",
               "lib/libllama-quantize-impl.dylib",
               "lib/libllama-server-impl.dylib",
-              "lib/libllama.1.1.1.dylib",
-              "lib/libmtmd.1.1.1.dylib"
+              "lib/libllama.1.2.0.dylib",
+              "lib/libmtmd.1.2.0.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1796368641,
+            "source_modified_time": 1797416586,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "libomp",
-                "version": "23.1.7",
+                "version": "23.1.8",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "23.1.7",
+                "pkg_version": "23.1.8",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "ggml",
-                "version": "1.2.0",
+                "version": "1.3.0",
                 "revision": 0,
-                "pkg_version": "1.2.0",
+                "pkg_version": "1.3.0",
                 "declared_directly": true,
                 "compatibility_version": 2
               },
@@ -117,12 +117,12 @@
               }
             ],
             "source": {
-              "scm_revision": "1579b02545274244eb159d204218d8dfab37baf0"
+              "scm_revision": "7b923e60af99239b876f33c192b736623ab573cf"
             },
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -132,31 +132,31 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-libomp-23.2e.1.2e.7",
+              "SPDXRef-Package-SPDXRef-libomp-23.2e.1.2e.8",
               "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
               "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
               "SPDXRef-Compiler"
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-libomp-23.2e.1.2e.7",
+                "SPDXID": "SPDXRef-Package-SPDXRef-libomp-23.2e.1.2e.8",
                 "name": "libomp",
-                "versionInfo": "23.1.7",
+                "versionInfo": "23.1.8",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libomp-23.1.7.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libomp-23.1.8.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "a39bce32ff4fb542b028fca008897965b9efb3dfde77d2580f3dfbe227ddc7f7"
+                    "checksumValue": "bc3566a821c2e9e281d294db14a830fb050716f11ec5c418d951ccc48df5a95e"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/libomp@23.1.7",
+                    "referenceLocator": "pkg:brew/libomp@23.1.8",
                     "referenceType": "purl"
                   }
                 ]
@@ -222,7 +222,7 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-libomp-23.2e.1.2e.7",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libomp-23.2e.1.2e.8",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-llama.2e.cpp"
               },
@@ -335,7 +335,7 @@
             "lib/libllama-batched-bench-impl.dylib",
             "lib/libllama-bench-impl.dylib",
             "lib/libllama-cli-impl.dylib",
-            "lib/libllama-common.1.1.1.dylib",
+            "lib/libllama-common.1.2.0.dylib",
             "lib/libllama-common.1.dylib",
             "lib/libllama-common.dylib",
             "lib/libllama-completion-impl.dylib",
@@ -343,17 +343,17 @@
             "lib/libllama-perplexity-impl.dylib",
             "lib/libllama-quantize-impl.dylib",
             "lib/libllama-server-impl.dylib",
-            "lib/libllama.1.1.1.dylib",
+            "lib/libllama.1.2.0.dylib",
             "lib/libllama.1.dylib",
             "lib/libllama.dylib",
-            "lib/libmtmd.1.1.1.dylib",
+            "lib/libmtmd.1.2.0.dylib",
             "lib/libmtmd.1.dylib",
             "lib/libmtmd.dylib",
             "lib/pkgconfig/llama.pc",
             "sbom.spdx.json",
             "share/llama.cpp/test-sampling.cpp"
           ],
-          "installed_size": 21847141
+          "installed_size": 22598882
         }
       }
     }
