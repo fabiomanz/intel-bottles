@@ -2,10 +2,10 @@
   "gnupg": {
     "formula": {
       "name": "gnupg",
-      "pkg_version": "2.5.24_1",
+      "pkg_version": "2.5.24_2",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/g/gnupg.rb",
       "tap_git_path": "Formula/g/gnupg.rb",
-      "tap_git_revision": "d11f73f01ecb919029d5f418f2b37554891f79ad",
+      "tap_git_revision": "2ddf78159ffee2c7c01cae3c2d80131915bb2438",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "GNU Privacy Guard (OpenPGP)",
       "license": "GPL-3.0-or-later",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "/usr/local/Cellar",
       "rebuild": 0,
-      "date": "2026-10-15T10:37:45Z",
+      "date": "2026-12-18T11:23:34Z",
       "tags": {
         "tahoe": {
-          "filename": "gnupg-2.5.24_1.tahoe.bottle.tar.gz",
-          "local_filename": "gnupg--2.5.24_1.tahoe.bottle.tar.gz",
-          "sha256": "eb551e91edcfb60ae1ef7fe672f1bdbd3644fbbff1e38794677fbdaee745f1cd",
+          "filename": "gnupg-2.5.24_2.tahoe.bottle.tar.gz",
+          "local_filename": "gnupg--2.5.24_2.tahoe.bottle.tar.gz",
+          "sha256": "0d300f7a4deb6179dd4176cad55fbf945ba7664315676914d5de4047c0950941",
           "tab": {
-            "homebrew_version": "7.0.9",
+            "homebrew_version": "7.0.21",
             "changed_files": [
               "libexec/gpg-wks-client",
               "share/man/man1/gpg-wks-client.1"
@@ -84,10 +84,10 @@
             "runtime_dependencies": [
               {
                 "full_name": "ca-certificates",
-                "version": "2026-09-25",
+                "version": "2026-12-03",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2026-09-25",
+                "pkg_version": "2026-12-03",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -102,10 +102,10 @@
               },
               {
                 "full_name": "libunistring",
-                "version": "1.4.2",
+                "version": "1.5",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.4.2",
+                "pkg_version": "1.5",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -115,7 +115,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "0.19",
-                "declared_directly": false
+                "declared_directly": false,
+                "compatibility_version": 1
               },
               {
                 "full_name": "gettext",
@@ -155,28 +156,28 @@
               },
               {
                 "full_name": "p11-kit",
-                "version": "0.26.5",
+                "version": "0.26.6",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "0.26.5",
+                "pkg_version": "0.26.6",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "gnutls",
-                "version": "3.8.13",
-                "revision": 2,
-                "bottle_rebuild": 1,
-                "pkg_version": "3.8.13_2",
+                "version": "3.8.14",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "3.8.14",
                 "declared_directly": true,
                 "compatibility_version": 2
               },
               {
                 "full_name": "libgpg-error",
-                "version": "1.61",
+                "version": "1.62",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.61",
+                "pkg_version": "1.62",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -191,19 +192,19 @@
               },
               {
                 "full_name": "libgcrypt",
-                "version": "1.12.4",
+                "version": "1.12.5",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.12.4",
+                "pkg_version": "1.12.5",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
               {
                 "full_name": "libksba",
-                "version": "1.8.1",
+                "version": "1.9.2",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.8.1",
+                "pkg_version": "1.9.2",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -222,7 +223,8 @@
                 "revision": 0,
                 "bottle_rebuild": 0,
                 "pkg_version": "1.8",
-                "declared_directly": true
+                "declared_directly": true,
+                "compatibility_version": 1
               },
               {
                 "full_name": "pinentry",
@@ -246,7 +248,7 @@
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -367,7 +369,7 @@
             {
               "path": "libexec/scdaemon",
               "string": "/usr/local/opt/pinentry/bin/pinentry",
-              "offset": 374977
+              "offset": 375009
             },
             {
               "path": "libexec/gpg-check-pattern",
@@ -376,417 +378,420 @@
             },
             {
               "path": "bin/gpgtar",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 73685
             },
             {
               "path": "bin/gpgtar",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 73731
             },
             {
               "path": "bin/gpgtar",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 73839
             },
             {
               "path": "bin/gpgtar",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 73898
             },
             {
               "path": "bin/gpgv",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 403358
             },
             {
               "path": "bin/gpgv",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 403404
             },
             {
               "path": "bin/gpgv",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 403512
             },
             {
               "path": "bin/gpgv",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 403571
             },
             {
               "path": "bin/gpg-card",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 159607
             },
             {
               "path": "bin/gpg-card",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 159653
             },
             {
               "path": "bin/gpg-card",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 159761
             },
             {
               "path": "bin/gpg-card",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 159820
             },
             {
               "path": "bin/gpg-mail-tube",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 68711
             },
             {
               "path": "bin/gpg-mail-tube",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 68757
             },
             {
               "path": "bin/gpg-mail-tube",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 68865
             },
             {
               "path": "bin/gpg-mail-tube",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 68924
             },
             {
               "path": "bin/gpg",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 914972
             },
             {
               "path": "bin/gpg",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 915018
             },
             {
               "path": "bin/gpg",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 915120
             },
             {
               "path": "bin/gpg",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 915179
             },
             {
               "path": "bin/gpgscm",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 132823
             },
             {
               "path": "bin/gpgscm",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 132869
             },
             {
               "path": "bin/gpgscm",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 132977
             },
             {
               "path": "bin/gpgscm",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 133036
             },
             {
               "path": "bin/kbxutil",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 114535
             },
             {
               "path": "bin/kbxutil",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 114581
             },
             {
               "path": "bin/kbxutil",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 114689
             },
             {
               "path": "bin/kbxutil",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 114748
             },
             {
               "path": "bin/gpgsplit",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 44967
             },
             {
               "path": "bin/gpgsplit",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 45013
             },
             {
               "path": "bin/gpgsplit",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 45121
             },
             {
               "path": "bin/gpgsplit",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 45180
             },
             {
               "path": "bin/dirmngr",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 393733
             },
             {
               "path": "bin/dirmngr",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 393779
             },
             {
               "path": "bin/dirmngr",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 393887
             },
             {
               "path": "bin/dirmngr",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 393946
             },
             {
               "path": "bin/gpg-wks-client",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 129215
             },
             {
               "path": "bin/gpg-wks-client",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 129261
             },
             {
               "path": "bin/gpg-wks-client",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 129369
             },
             {
               "path": "bin/gpg-wks-client",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 129428
             },
             {
               "path": "bin/gpgsm",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 408949
             },
             {
               "path": "bin/gpgsm",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 408995
             },
             {
               "path": "bin/gpgsm",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 409097
             },
             {
               "path": "bin/gpgsm",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 409156
             },
             {
               "path": "bin/gpg-agent",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 284366
             },
             {
               "path": "bin/gpg-agent",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 284412
             },
             {
               "path": "bin/gpg-agent",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 284520
             },
             {
               "path": "bin/gpg-agent",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 284579
             },
             {
               "path": "bin/gpg-connect-agent",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 80599
             },
             {
               "path": "bin/gpg-connect-agent",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 80645
             },
             {
               "path": "bin/gpg-connect-agent",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 80753
             },
             {
               "path": "bin/gpg-connect-agent",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 80812
             },
             {
               "path": "bin/gpgconf",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 95877
             },
             {
               "path": "bin/gpgconf",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 95923
             },
             {
               "path": "bin/gpgconf",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 96025
             },
             {
               "path": "bin/gpgconf",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 96084
             },
             {
               "path": "bin/dirmngr-client",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 57495
             },
             {
               "path": "bin/dirmngr-client",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 57541
             },
             {
               "path": "bin/dirmngr-client",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 57649
             },
             {
               "path": "bin/dirmngr-client",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 57708
             },
             {
               "path": "bin/gpg-wks-server",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 114365
             },
             {
               "path": "bin/gpg-wks-server",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 114411
             },
             {
               "path": "bin/gpg-wks-server",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 114519
             },
             {
               "path": "bin/gpg-wks-server",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 114578
             },
             {
               "path": "libexec/gpg-protect-tool",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 110727
             },
             {
               "path": "libexec/gpg-protect-tool",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 110773
             },
             {
               "path": "libexec/gpg-protect-tool",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 110881
             },
             {
               "path": "libexec/gpg-protect-tool",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 110940
             },
             {
               "path": "libexec/gpg-auth",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 60983
             },
             {
               "path": "libexec/gpg-auth",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 61029
             },
             {
               "path": "libexec/gpg-auth",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 61137
             },
             {
               "path": "libexec/gpg-auth",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 61196
             },
             {
               "path": "libexec/keyboxd",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/bin",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/bin",
               "offset": 178654
             },
             {
               "path": "libexec/keyboxd",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/libexec",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/libexec",
               "offset": 178700
             },
             {
               "path": "libexec/keyboxd",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/gnupg",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/gnupg",
               "offset": 178808
             },
             {
               "path": "libexec/keyboxd",
-              "string": "/usr/local/Cellar/gnupg/2.5.24_1/share/locale",
+              "string": "/usr/local/Cellar/gnupg/2.5.24_2/share/locale",
               "offset": 178867
             }
           ],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
               "SPDXRef-Package-SPDXRef-gmp-6.2e.3.2e.0",
-              "SPDXRef-Package-SPDXRef-libunistring-1.2e.4.2e.2",
+              "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
               "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
               "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
-              "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.5",
-              "SPDXRef-Package-SPDXRef-libgcrypt-1.2e.12.2e.4",
+              "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.6",
+              "SPDXRef-Package-SPDXRef-gnutls-3.2e.8.2e.14",
+              "SPDXRef-Package-SPDXRef-libgpg-error-1.2e.62",
+              "SPDXRef-Package-SPDXRef-libgcrypt-1.2e.12.2e.5",
+              "SPDXRef-Package-SPDXRef-libksba-1.2e.9.2e.2",
               "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
               "SPDXRef-Compiler"
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "name": "ca-certificates",
-                "versionInfo": "2026-09-25",
+                "versionInfo": "2026-12-03",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:81804ad8a70a7a8d2a0a964d106765ff88716b310decaeffb4b4895a3252186a",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "81804ad8a70a7a8d2a0a964d106765ff88716b310decaeffb4b4895a3252186a"
+                    "checksumValue": "e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-09-25",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-12-03",
                     "referenceType": "purl"
                   }
                 ]
@@ -815,24 +820,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-libunistring-1.2e.4.2e.2",
+                "SPDXID": "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
                 "name": "libunistring",
-                "versionInfo": "1.4.2",
+                "versionInfo": "1.5",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "GPL-2.0-or-later OR LGPL-3.0-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libunistring-1.4.2.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libunistring-1.5.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "da6170b1ee63543eaabd1b417aa047c3af1a6b6ea4982178119e499fd9d1a112"
+                    "checksumValue": "9914a8c6c3e193c9f0b20df1d04a32f25d247f0cb62fd1501abf321e1d1d7757"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/libunistring@1.4.2",
+                    "referenceLocator": "pkg:brew/libunistring@1.5",
                     "referenceType": "purl"
                   }
                 ]
@@ -884,47 +889,116 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.5",
+                "SPDXID": "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.6",
                 "name": "p11-kit",
-                "versionInfo": "0.26.5",
+                "versionInfo": "0.26.6",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/p11-kit-0.26.5.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/p11-kit-0.26.6.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "28df4ce7bd92b899411a8adc39fe2c6ba25e8042fcc96718d2cb677c23720ca6"
+                    "checksumValue": "8d1cd54c106dc57f3b83542bd7085d27cbedc4a74e06e20d10551c7adb136682"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/p11-kit@0.26.5",
+                    "referenceLocator": "pkg:brew/p11-kit@0.26.6",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-libgcrypt-1.2e.12.2e.4",
-                "name": "libgcrypt",
-                "versionInfo": "1.12.4",
+                "SPDXID": "SPDXRef-Package-SPDXRef-gnutls-3.2e.8.2e.14",
+                "name": "gnutls",
+                "versionInfo": "3.8.14",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "LGPL-2.1-or-later AND GPL-2.0-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libgcrypt-1.12.4.tahoe.bottle.tar.gz",
+                "licenseConcluded": "LGPL-2.1-or-later AND GPL-3.0-only",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/gnutls-3.8.14.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "efbbe3d885e7e904bba98d2d0ad0e4d93a81e9289a0af3b77c44ae8f3293218b"
+                    "checksumValue": "d0709a7a9622755aae019742b6d8d2c56e32d0ffa608aaf3e24d0617aaa812f2"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/libgcrypt@1.12.4",
+                    "referenceLocator": "pkg:brew/gnutls@3.8.14",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libgpg-error-1.2e.62",
+                "name": "libgpg-error",
+                "versionInfo": "1.62",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.1-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libgpg-error-1.62.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "f921132483455638e1c038dc0855e30fe7ff415870ea30ad2df3096d936275e5"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libgpg-error@1.62",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libgcrypt-1.2e.12.2e.5",
+                "name": "libgcrypt",
+                "versionInfo": "1.12.5",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-2.1-or-later AND GPL-2.0-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libgcrypt-1.12.5.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "5dccdf4ef08fbffa8075a68bb4788c35bc288f6392d3b4f6ebeb9f84452a6992"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libgcrypt@1.12.5",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libksba-1.2e.9.2e.2",
+                "name": "libksba",
+                "versionInfo": "1.9.2",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-3.0-or-later OR GPL-2.0-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libksba-1.9.2.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "015732adb55feb73f9c41ce86b23a06b89db2eea40353bc0e1599e8a813a4184"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libksba@1.9.2",
                     "referenceType": "purl"
                   }
                 ]
@@ -967,7 +1041,7 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-09-25",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-gnupg"
               },
@@ -977,7 +1051,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-gnupg"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-libunistring-1.2e.4.2e.2",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-gnupg"
               },
@@ -992,12 +1066,27 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-gnupg"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.5",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.6",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-gnupg"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-libgcrypt-1.2e.12.2e.4",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-gnutls-3.2e.8.2e.14",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-gnupg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libgpg-error-1.2e.62",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-gnupg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libgcrypt-1.2e.12.2e.5",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-gnupg"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libksba-1.2e.9.2e.2",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-gnupg"
               },
@@ -1186,7 +1275,7 @@
             "share/man/man8/applygnupgdefaults.8",
             "share/man/man8/dirmngr.8"
           ],
-          "installed_size": 15242102
+          "installed_size": 15242386
         }
       }
     }
