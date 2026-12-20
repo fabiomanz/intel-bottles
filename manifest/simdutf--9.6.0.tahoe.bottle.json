@@ -2,10 +2,10 @@
   "simdutf": {
     "formula": {
       "name": "simdutf",
-      "pkg_version": "9.5.1",
+      "pkg_version": "9.6.0",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/s/simdutf.rb",
       "tap_git_path": "Formula/s/simdutf.rb",
-      "tap_git_revision": "be0714ffea47945b43ccc96d2e5d4790f22f616e",
+      "tap_git_revision": "4c70f7b74413b20af9f2e4fe94e8758a2d3f69ff",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Unicode conversion routines, fast",
       "license": "Apache-2.0 OR MIT",
@@ -15,23 +15,23 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-12-01T23:29:04Z",
+      "date": "2026-12-20T11:06:45Z",
       "tags": {
         "tahoe": {
-          "filename": "simdutf-9.5.1.tahoe.bottle.tar.gz",
-          "local_filename": "simdutf--9.5.1.tahoe.bottle.tar.gz",
-          "sha256": "47b84bee176993db48cee5635902b4c6019b2519fec3d79f6e262a67bfc4e352",
+          "filename": "simdutf-9.6.0.tahoe.bottle.tar.gz",
+          "local_filename": "simdutf--9.6.0.tahoe.bottle.tar.gz",
+          "sha256": "0f0ec249cb0a435d6a4f7e77ee06e514ed11d7d557b26ddc83b109809405ad37",
           "tab": {
-            "homebrew_version": "7.0.18",
+            "homebrew_version": "7.0.21",
             "changed_files": [
               "lib/pkgconfig/simdutf.pc"
             ],
             "linkage_files": [
               "bin/sutf-benchmark",
-              "lib/libsimdutf.39.0.0.dylib"
+              "lib/libsimdutf.40.0.0.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1796043807,
+            "source_modified_time": 1797674655,
             "compiler": "clang",
             "runtime_dependencies": [
               {
@@ -47,7 +47,7 @@
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -175,8 +175,8 @@
             "lib/cmake/simdutf/simdutf-config.cmake",
             "lib/cmake/simdutf/simdutfTargets-release.cmake",
             "lib/cmake/simdutf/simdutfTargets.cmake",
-            "lib/libsimdutf.39.0.0.dylib",
-            "lib/libsimdutf.39.dylib",
+            "lib/libsimdutf.40.0.0.dylib",
+            "lib/libsimdutf.40.dylib",
             "lib/libsimdutf.dylib",
             "lib/pkgconfig/simdutf.pc",
             "sbom.spdx.json",
@@ -184,7 +184,7 @@
             "share/man/man1/fastbase64.coreutils.1",
             "share/man/man1/sutf.1"
           ],
-          "installed_size": 2948511
+          "installed_size": 3034010
         }
       }
     }
