@@ -2,10 +2,10 @@
   "merve": {
     "formula": {
       "name": "merve",
-      "pkg_version": "1.2.3",
+      "pkg_version": "1.2.3_1",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/m/merve.rb",
       "tap_git_path": "Formula/m/merve.rb",
-      "tap_git_revision": "7f2da08a63891a9583846483995844db503252ff",
+      "tap_git_revision": "ffb26254b83a7b0c99a5efa3aa29a2fc2bcc04ac",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "C++ lexer for extracting named exports from CommonJS modules",
       "license": "Apache-2.0",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-12-09T19:00:17Z",
+      "date": "2026-12-20T12:17:56Z",
       "tags": {
         "tahoe": {
-          "filename": "merve-1.2.3.tahoe.bottle.tar.gz",
-          "local_filename": "merve--1.2.3.tahoe.bottle.tar.gz",
-          "sha256": "84cdefbda5b59f5171998507df22a8b29e322c0404b2495c0c0f5eaa12996558",
+          "filename": "merve-1.2.3_1.tahoe.bottle.tar.gz",
+          "local_filename": "merve--1.2.3_1.tahoe.bottle.tar.gz",
+          "sha256": "31ea4ae3d58af01a4c839b6041bc82893a47f4b2ac8dcde7e42517553bc148c9",
           "tab": {
-            "homebrew_version": "7.0.20",
+            "homebrew_version": "7.0.21",
             "changed_files": [
               "lib/pkgconfig/merve.pc"
             ],
@@ -44,12 +44,12 @@
               },
               {
                 "full_name": "simdutf",
-                "version": "9.5.1",
+                "version": "9.6.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "9.5.1",
+                "pkg_version": "9.6.0",
                 "declared_directly": true,
-                "compatibility_version": 9
+                "compatibility_version": 10
               }
             ],
             "arch": "x86_64",
@@ -66,7 +66,7 @@
           "sbom": {
             "documentDescribes": [
               "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
-              "SPDXRef-Package-SPDXRef-simdutf-9.2e.5.2e.1",
+              "SPDXRef-Package-SPDXRef-simdutf-9.2e.6.2e.0",
               "SPDXRef-Compiler"
             ],
             "packages": [
@@ -94,24 +94,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-simdutf-9.2e.5.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-simdutf-9.2e.6.2e.0",
                 "name": "simdutf",
-                "versionInfo": "9.5.1",
+                "versionInfo": "9.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0 OR MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/simdutf-9.5.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/simdutf-9.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "47b84bee176993db48cee5635902b4c6019b2519fec3d79f6e262a67bfc4e352"
+                    "checksumValue": "0f0ec249cb0a435d6a4f7e77ee06e514ed11d7d557b26ddc83b109809405ad37"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/simdutf@9.5.1",
+                    "referenceLocator": "pkg:brew/simdutf@9.6.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -136,7 +136,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-merve"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-simdutf-9.2e.5.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-simdutf-9.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-merve"
               },
@@ -169,7 +169,7 @@
             "lib/pkgconfig/merve.pc",
             "sbom.spdx.json"
           ],
-          "installed_size": 100765
+          "installed_size": 100785
         }
       }
     }

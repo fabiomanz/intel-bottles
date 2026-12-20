@@ -2,10 +2,10 @@
   "ada-url": {
     "formula": {
       "name": "ada-url",
-      "pkg_version": "4.1.1_1",
+      "pkg_version": "4.1.1_2",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/a/ada-url.rb",
       "tap_git_path": "Formula/a/ada-url.rb",
-      "tap_git_revision": "455342dc5680600f91d0eba1df32818eb1fa9028",
+      "tap_git_revision": "ffb26254b83a7b0c99a5efa3aa29a2fc2bcc04ac",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "WHATWG-compliant and fast URL parser written in modern C++",
       "license": "Apache-2.0 OR MIT",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-11-24T17:56:22Z",
+      "date": "2026-12-20T12:14:53Z",
       "tags": {
         "tahoe": {
-          "filename": "ada-url-4.1.1_1.tahoe.bottle.tar.gz",
-          "local_filename": "ada-url--4.1.1_1.tahoe.bottle.tar.gz",
-          "sha256": "6c202c7b6bc3f9fd0d613541cfc7f80042e92c00f21020f3a6a0bf1c41b150fb",
+          "filename": "ada-url-4.1.1_2.tahoe.bottle.tar.gz",
+          "local_filename": "ada-url--4.1.1_2.tahoe.bottle.tar.gz",
+          "sha256": "38fc741b4042e5e1155625364aa0aeb01ceeaff2058c8cab2b97b762d22755b1",
           "tab": {
-            "homebrew_version": "7.0.16",
+            "homebrew_version": "7.0.21",
             "changed_files": [
               "lib/pkgconfig/ada.pc"
             ],
@@ -54,18 +54,18 @@
               },
               {
                 "full_name": "simdutf",
-                "version": "9.5.0",
+                "version": "9.6.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "9.5.0",
+                "pkg_version": "9.6.0",
                 "declared_directly": true,
-                "compatibility_version": 9
+                "compatibility_version": 10
               }
             ],
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -77,7 +77,7 @@
             "documentDescribes": [
               "SPDXRef-Package-SPDXRef-fmt-12.2e.2.2e.1",
               "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
-              "SPDXRef-Package-SPDXRef-simdutf-9.2e.5.2e.0",
+              "SPDXRef-Package-SPDXRef-simdutf-9.2e.6.2e.0",
               "SPDXRef-Compiler"
             ],
             "packages": [
@@ -128,24 +128,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-simdutf-9.2e.5.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-simdutf-9.2e.6.2e.0",
                 "name": "simdutf",
-                "versionInfo": "9.5.0",
+                "versionInfo": "9.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0 OR MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/simdutf-9.5.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/simdutf-9.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "7b17a25e542dbc4b48c37e5ddff1864fffce851fa6f7a07067fb2d1b18d64ec3"
+                    "checksumValue": "0f0ec249cb0a435d6a4f7e77ee06e514ed11d7d557b26ddc83b109809405ad37"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/simdutf@9.5.0",
+                    "referenceLocator": "pkg:brew/simdutf@9.6.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -175,7 +175,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-ada-url"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-simdutf-9.2e.5.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-simdutf-9.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-ada-url"
               },
@@ -249,7 +249,7 @@
             "lib/pkgconfig/ada.pc",
             "sbom.spdx.json"
           ],
-          "installed_size": 1266494
+          "installed_size": 1266495
         }
       }
     }
