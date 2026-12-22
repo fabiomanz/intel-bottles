@@ -2,10 +2,10 @@
   "git": {
     "formula": {
       "name": "git",
-      "pkg_version": "2.56.1",
+      "pkg_version": "2.98.0",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/g/git.rb",
       "tap_git_path": "Formula/g/git.rb",
-      "tap_git_revision": "03347aefbcedc5b1242906175b70c2c569ccc49e",
+      "tap_git_revision": "5c529a2e979238d0d849a2dce79904fd3612c161",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Distributed revision control system",
       "license": "GPL-2.0-only AND GPL-2.0-or-later AND LGPL-2.1-or-later AND BSD-3-Clause AND MIT",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "/usr/local/Cellar",
       "rebuild": 0,
-      "date": "2026-11-11T12:21:56Z",
+      "date": "2026-12-22T12:23:22Z",
       "tags": {
         "tahoe": {
-          "filename": "git-2.56.1.tahoe.bottle.tar.gz",
-          "local_filename": "git--2.56.1.tahoe.bottle.tar.gz",
-          "sha256": "31be83b7d44e2b975c8db25a239d8a5c42a8146b60ae6f31042fa3a3a310fab3",
+          "filename": "git-2.98.0.tahoe.bottle.tar.gz",
+          "local_filename": "git--2.98.0.tahoe.bottle.tar.gz",
+          "sha256": "ab835d28d9d2815deff29823dd23e83ca4d97c06bce48bcb9fdf940b881b780d",
           "tab": {
-            "homebrew_version": "7.0.13",
+            "homebrew_version": "7.0.22",
             "changed_files": [
               "bin/git-cvsserver",
               "libexec/git-core/git-archimport",
@@ -60,123 +60,15 @@
               "libexec/git-core/git-remote-http",
               "libexec/git-core/git-sh-i18n--envsubst"
             ],
-            "source_modified_time": 1794284256,
+            "source_modified_time": 1797864544,
             "compiler": "clang",
             "runtime_dependencies": [
               {
-                "full_name": "brotli",
-                "version": "1.2.1",
-                "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "1.2.1",
-                "declared_directly": false,
-                "compatibility_version": 1
-              },
-              {
-                "full_name": "libnghttp2",
-                "version": "1.71.0",
-                "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "1.71.0",
-                "declared_directly": false,
-                "compatibility_version": 1
-              },
-              {
-                "full_name": "libnghttp3",
-                "version": "1.19.0",
-                "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "1.19.0",
-                "declared_directly": false,
-                "compatibility_version": 1
-              },
-              {
-                "full_name": "ca-certificates",
-                "version": "2026-11-05",
-                "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "2026-11-05",
-                "declared_directly": false,
-                "compatibility_version": 1
-              },
-              {
-                "full_name": "openssl@4",
-                "version": "4.1.0",
-                "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "4.1.0",
-                "declared_directly": false,
-                "compatibility_version": 1
-              },
-              {
-                "full_name": "libngtcp2",
-                "version": "1.26.0",
-                "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "1.26.0",
-                "declared_directly": false,
-                "compatibility_version": 1
-              },
-              {
-                "full_name": "libpsl",
-                "version": "0.23.3",
-                "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "0.23.3",
-                "declared_directly": false,
-                "compatibility_version": 1
-              },
-              {
-                "full_name": "libssh2",
-                "version": "1.11.1",
-                "revision": 7,
-                "bottle_rebuild": 0,
-                "pkg_version": "1.11.1_7",
-                "declared_directly": false,
-                "compatibility_version": 1
-              },
-              {
-                "full_name": "lz4",
-                "version": "1.11.1",
-                "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "1.11.1",
-                "declared_directly": false,
-                "compatibility_version": 1
-              },
-              {
-                "full_name": "xz",
-                "version": "5.8.4",
-                "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "5.8.4",
-                "declared_directly": false,
-                "compatibility_version": 1
-              },
-              {
-                "full_name": "zstd",
-                "version": "1.5.7",
-                "revision": 1,
-                "bottle_rebuild": 0,
-                "pkg_version": "1.5.7_1",
-                "declared_directly": false,
-                "compatibility_version": 1
-              },
-              {
-                "full_name": "curl",
-                "version": "8.23.0",
-                "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "8.23.0",
-                "declared_directly": true,
-                "compatibility_version": 1
-              },
-              {
                 "full_name": "pcre2",
-                "version": "10.49",
+                "version": "10.50",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "10.49",
+                "pkg_version": "10.50",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -211,7 +103,7 @@
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -222,128 +114,117 @@
             {
               "path": "bin/git-shell",
               "string": "/usr/local/opt/git",
-              "offset": 1603479
+              "offset": 1614488
             },
             {
               "path": "bin/scalar",
               "string": "/usr/local/opt/git",
-              "offset": 1628639
+              "offset": 1639744
             },
             {
               "path": "bin/git",
               "string": "/usr/local/opt/git",
-              "offset": 3084328
+              "offset": 3121759
             },
             {
               "path": "libexec/git-core/git-http-push",
               "string": "/usr/local/opt/git",
-              "offset": 1662938
+              "offset": 1674971
             },
             {
               "path": "libexec/git-core/git-imap-send",
               "string": "/usr/local/opt/git",
-              "offset": 1657009
+              "offset": 1669058
             },
             {
               "path": "libexec/git-core/git-sh-i18n--envsubst",
               "string": "/usr/local/opt/git",
-              "offset": 1602914
+              "offset": 1613939
             },
             {
               "path": "libexec/git-core/git-daemon",
               "string": "/usr/local/opt/git",
-              "offset": 1614894
+              "offset": 1625919
             },
             {
               "path": "libexec/git-core/git-credential-osxkeychain",
               "string": "/usr/local/opt/git",
-              "offset": 1608061
+              "offset": 1619054
             },
             {
               "path": "libexec/git-core/git-remote-http",
               "string": "/usr/local/opt/git",
-              "offset": 1669111
+              "offset": 1681432
             },
             {
               "path": "libexec/git-core/git-http-fetch",
               "string": "/usr/local/opt/git",
-              "offset": 1652702
+              "offset": 1664639
             },
             {
               "path": "libexec/git-core/git-http-backend",
               "string": "/usr/local/opt/git",
-              "offset": 1610902
+              "offset": 1621751
             },
             {
               "path": "bin/git-shell",
               "string": "/usr/local/etc/gitconfig",
-              "offset": 1577331
+              "offset": 1588065
             },
             {
               "path": "bin/scalar",
               "string": "/usr/local/etc/gitconfig",
-              "offset": 1602528
+              "offset": 1613358
             },
             {
               "path": "bin/git",
               "string": "/usr/local/etc/gitconfig",
-              "offset": 3058446
+              "offset": 3095664
             },
             {
               "path": "libexec/git-core/git-http-push",
               "string": "/usr/local/etc/gitconfig",
-              "offset": 1635891
+              "offset": 1647649
             },
             {
               "path": "libexec/git-core/git-imap-send",
               "string": "/usr/local/etc/gitconfig",
-              "offset": 1629952
+              "offset": 1641726
             },
             {
               "path": "libexec/git-core/git-sh-i18n--envsubst",
               "string": "/usr/local/etc/gitconfig",
-              "offset": 1576761
+              "offset": 1587511
             },
             {
               "path": "libexec/git-core/git-daemon",
               "string": "/usr/local/etc/gitconfig",
-              "offset": 1588760
+              "offset": 1599510
             },
             {
               "path": "libexec/git-core/git-credential-osxkeychain",
               "string": "/usr/local/etc/gitconfig",
-              "offset": 1581864
+              "offset": 1592582
             },
             {
               "path": "libexec/git-core/git-remote-http",
               "string": "/usr/local/etc/gitconfig",
-              "offset": 1642083
+              "offset": 1654129
             },
             {
               "path": "libexec/git-core/git-http-fetch",
               "string": "/usr/local/etc/gitconfig",
-              "offset": 1625628
+              "offset": 1637290
             },
             {
               "path": "libexec/git-core/git-http-backend",
               "string": "/usr/local/etc/gitconfig",
-              "offset": 1584752
+              "offset": 1595326
             }
           ],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
-              "SPDXRef-Package-SPDXRef-libnghttp2-1.2e.71.2e.0",
-              "SPDXRef-Package-SPDXRef-libnghttp3-1.2e.19.2e.0",
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
-              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
-              "SPDXRef-Package-SPDXRef-libngtcp2-1.2e.26.2e.0",
-              "SPDXRef-Package-SPDXRef-libssh2-1.2e.11.2e.1.5f.7",
-              "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
-              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-              "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
-              "SPDXRef-Package-SPDXRef-curl-8.2e.23.2e.0",
-              "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+              "SPDXRef-Package-SPDXRef-pcre2-10.2e.50",
               "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
               "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
               "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
@@ -351,277 +232,24 @@
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
-                "name": "brotli",
-                "versionInfo": "1.2.1",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/brotli-1.2.1.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "7591babe56002fd1d796a33d695c3e8fb53605a244608fa37b03ec206f7b804e"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/brotli@1.2.1",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-libnghttp2-1.2e.71.2e.0",
-                "name": "libnghttp2",
-                "versionInfo": "1.71.0",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libnghttp2-1.71.0.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "9744b900b3b2fa7a12f7a86289273c15d99192b1aab0d141b0a36d778f35060f"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/libnghttp2@1.71.0",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-libnghttp3-1.2e.19.2e.0",
-                "name": "libnghttp3",
-                "versionInfo": "1.19.0",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libnghttp3-1.19.0.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "03325a2bc5098064305e4790f9570ac4ae61904ec8edd6bc3e6319599084d269"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/libnghttp3@1.19.0",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
-                "name": "ca-certificates",
-                "versionInfo": "2026-11-05",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "8a5a35e1a3223e6bc6ca7c853e0ac3d2568de2cc329b61688682bdf57165dab9"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-11-05",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
-                "name": "openssl@4",
-                "versionInfo": "4.1.0",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.0.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "665a16d966b1a4542d1e9dd6022bba18468402ce6a82edd578a484de82a1429f"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/openssl%404@4.1.0",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-libngtcp2-1.2e.26.2e.0",
-                "name": "libngtcp2",
-                "versionInfo": "1.26.0",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libngtcp2-1.26.0.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "baa146c667c77f0d392b280432da34130f9a84244ac6729e21023e4ce48e939d"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/libngtcp2@1.26.0",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-libssh2-1.2e.11.2e.1.5f.7",
-                "name": "libssh2",
-                "versionInfo": "1.11.1_7",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libssh2-1.11.1_7.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "5b100f4578cc8d595ae19553e26b12106d56df1112dcb8e1cd222b20acdfe295"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/libssh2@1.11.1_7",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
-                "name": "lz4",
-                "versionInfo": "1.11.1",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "BSD-2-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.11.1.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "48d8c38df9412e0a3198698367f3afe9ada2c8055a77f5468cd59d85cb408f9a"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/lz4@1.11.1",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-                "name": "xz",
-                "versionInfo": "5.8.4",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "0BSD AND GPL-2.0-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.4.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "54a648c4197b0299ee2d37527ca6a23447abe65342f8f8c0ed68e154f4593b0f"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/xz@5.8.4",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
-                "name": "zstd",
-                "versionInfo": "1.5.7_1",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/zstd@1.5.7_1",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-curl-8.2e.23.2e.0",
-                "name": "curl",
-                "versionInfo": "8.23.0",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "curl",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/curl-8.23.0.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "e3056efc1d7efd109c8fd788ccd519d4fbae9ee21cf1f37d1369161e5c080c6d"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/curl@8.23.0",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+                "SPDXID": "SPDXRef-Package-SPDXRef-pcre2-10.2e.50",
                 "name": "pcre2",
-                "versionInfo": "10.49",
+                "versionInfo": "10.50",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/pcre2-10.49.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/pcre2-10.50.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "7fe75e3ba297623163ee0e3a262e417d0eb36342f6cda4135ede90412ff03040"
+                    "checksumValue": "8a777f4f418541c21f5951d2427516fe70ef21fa5967614236d55e740b8a9921"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/pcre2@10.49",
+                    "referenceLocator": "pkg:brew/pcre2@10.50",
                     "referenceType": "purl"
                   }
                 ]
@@ -710,62 +338,7 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-git"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-libnghttp2-1.2e.71.2e.0",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-git"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-libnghttp3-1.2e.19.2e.0",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-git"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-11-05",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-git"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-git"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-libngtcp2-1.2e.26.2e.0",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-git"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-libssh2-1.2e.11.2e.1.5f.7",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-git"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-git"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-git"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-git"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-curl-8.2e.23.2e.0",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-git"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-pcre2-10.2e.50",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-git"
               },
@@ -1579,6 +1152,7 @@
             "share/doc/git-doc/RelNotes/2.9.3.adoc",
             "share/doc/git-doc/RelNotes/2.9.4.adoc",
             "share/doc/git-doc/RelNotes/2.9.5.adoc",
+            "share/doc/git-doc/RelNotes/2.98.0.adoc",
             "share/doc/git-doc/ReviewingGuidelines.adoc",
             "share/doc/git-doc/ReviewingGuidelines.html",
             "share/doc/git-doc/SubmittingPatches.adoc",
@@ -1996,6 +1570,8 @@
             "share/doc/git-doc/gitk.html",
             "share/doc/git-doc/gitmailmap.adoc",
             "share/doc/git-doc/gitmailmap.html",
+            "share/doc/git-doc/gitmergeconflicts.adoc",
+            "share/doc/git-doc/gitmergeconflicts.html",
             "share/doc/git-doc/gitmodules.adoc",
             "share/doc/git-doc/gitmodules.html",
             "share/doc/git-doc/gitnamespaces.adoc",
@@ -2018,6 +1594,8 @@
             "share/doc/git-doc/gitrepository-layout.html",
             "share/doc/git-doc/gitrevisions.adoc",
             "share/doc/git-doc/gitrevisions.html",
+            "share/doc/git-doc/gitsecurityboundary.adoc",
+            "share/doc/git-doc/gitsecurityboundary.html",
             "share/doc/git-doc/gitsubmodules.adoc",
             "share/doc/git-doc/gitsubmodules.html",
             "share/doc/git-doc/gittutorial-2.adoc",
@@ -2074,6 +1652,7 @@
             "share/doc/git-doc/mergetools-diff.adoc",
             "share/doc/git-doc/mergetools-merge.adoc",
             "share/doc/git-doc/object-format-disclaimer.adoc",
+            "share/doc/git-doc/object-storage-format.adoc",
             "share/doc/git-doc/pack-refs-options.adoc",
             "share/doc/git-doc/pretty-formats.adoc",
             "share/doc/git-doc/pretty-options.adoc",
@@ -2111,6 +1690,8 @@
             "share/doc/git-doc/technical/bundle-uri.html",
             "share/doc/git-doc/technical/commit-graph.adoc",
             "share/doc/git-doc/technical/commit-graph.html",
+            "share/doc/git-doc/technical/connectivity-check.adoc",
+            "share/doc/git-doc/technical/connectivity-check.html",
             "share/doc/git-doc/technical/directory-rename-detection.adoc",
             "share/doc/git-doc/technical/directory-rename-detection.html",
             "share/doc/git-doc/technical/hash-function-transition.adoc",
@@ -2286,6 +1867,7 @@
             "share/locale/id/LC_MESSAGES/git.mo",
             "share/locale/is/LC_MESSAGES/git.mo",
             "share/locale/it/LC_MESSAGES/git.mo",
+            "share/locale/ja/LC_MESSAGES/git.mo",
             "share/locale/ko/LC_MESSAGES/git.mo",
             "share/locale/pl/LC_MESSAGES/git.mo",
             "share/locale/pt_BR/LC_MESSAGES/git.mo",
@@ -2496,10 +2078,12 @@
             "share/man/man7/giteveryday.7",
             "share/man/man7/gitfaq.7",
             "share/man/man7/gitglossary.7",
+            "share/man/man7/gitmergeconflicts.7",
             "share/man/man7/gitnamespaces.7",
             "share/man/man7/gitpacking.7",
             "share/man/man7/gitremote-helpers.7",
             "share/man/man7/gitrevisions.7",
+            "share/man/man7/gitsecurityboundary.7",
             "share/man/man7/gitsubmodules.7",
             "share/man/man7/gittutorial-2.7",
             "share/man/man7/gittutorial.7",
@@ -2543,7 +2127,7 @@
             "share/zsh/site-functions/git-completion.bash",
             "share/zsh/site-functions/git-prompt.sh"
           ],
-          "installed_size": 66728584
+          "installed_size": 68322874
         }
       }
     }
