@@ -2,10 +2,10 @@
   "aws-c-io": {
     "formula": {
       "name": "aws-c-io",
-      "pkg_version": "1.1.4",
+      "pkg_version": "1.1.5",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/a/aws-c-io.rb",
       "tap_git_path": "Formula/a/aws-c-io.rb",
-      "tap_git_revision": "13095b0471f99694ba35021622a80d6aa369e35c",
+      "tap_git_revision": "f948a2683e305e9bb8fc68db5d6ab6cb3a6bf3b6",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Event driven framework for implementing application protocols",
       "license": "Apache-2.0",
@@ -15,28 +15,28 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-12-05T13:50:07Z",
+      "date": "2026-12-23T12:18:57Z",
       "tags": {
         "tahoe": {
-          "filename": "aws-c-io-1.1.4.tahoe.bottle.tar.gz",
-          "local_filename": "aws-c-io--1.1.4.tahoe.bottle.tar.gz",
-          "sha256": "c3f024060e1546ecd3ff2d40133a1792406bb074e7ad96b84dafa098061575c0",
+          "filename": "aws-c-io-1.1.5.tahoe.bottle.tar.gz",
+          "local_filename": "aws-c-io--1.1.5.tahoe.bottle.tar.gz",
+          "sha256": "82061d7b4ec03928a76de7f41ffbc0c5a0f5c10c765ed23f24eac0c945f354ed",
           "tab": {
-            "homebrew_version": "7.0.19",
+            "homebrew_version": "7.0.22",
             "changed_files": [],
             "linkage_files": [
-              "lib/libaws-c-io.1.1.4.dylib"
+              "lib/libaws-c-io.1.1.5.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1796323706,
+            "source_modified_time": 1797984352,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "aws-c-common",
-                "version": "1.0.7",
+                "version": "1.0.8",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.0.7",
+                "pkg_version": "1.0.8",
                 "declared_directly": true,
                 "compatibility_version": 2
               },
@@ -69,9 +69,10 @@
               },
               {
                 "full_name": "s2n",
-                "version": "1.7.15",
+                "version": "1.7.16",
                 "revision": 0,
-                "pkg_version": "1.7.15",
+                "bottle_rebuild": 0,
+                "pkg_version": "1.7.16",
                 "declared_directly": true,
                 "compatibility_version": 1
               }
@@ -79,7 +80,7 @@
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -89,32 +90,33 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-aws-c-common-1.2e.0.2e.7",
+              "SPDXRef-Package-SPDXRef-aws-c-common-1.2e.0.2e.8",
               "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
               "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
               "SPDXRef-Package-SPDXRef-aws-c-cal-1.2e.0.2e.0.5f.1",
+              "SPDXRef-Package-SPDXRef-s2n-1.2e.7.2e.16",
               "SPDXRef-Compiler"
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-aws-c-common-1.2e.0.2e.7",
+                "SPDXID": "SPDXRef-Package-SPDXRef-aws-c-common-1.2e.0.2e.8",
                 "name": "aws-c-common",
-                "versionInfo": "1.0.7",
+                "versionInfo": "1.0.8",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/aws-c-common-1.0.7.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/aws-c-common-1.0.8.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "20085dd6791283b6cb14ea5110e1603f5ddce1a12a12c170a6dbf48cde19fcfe"
+                    "checksumValue": "4f976948316621626d03d0ca0df380d8f49d1c497a02d3e0e6a276bd105ed20d"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/aws-c-common@1.0.7",
+                    "referenceLocator": "pkg:brew/aws-c-common@1.0.8",
                     "referenceType": "purl"
                   }
                 ]
@@ -189,6 +191,29 @@
                 ]
               },
               {
+                "SPDXID": "SPDXRef-Package-SPDXRef-s2n-1.2e.7.2e.16",
+                "name": "s2n",
+                "versionInfo": "1.7.16",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Apache-2.0",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/s2n-1.7.16.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "f971ec3c225fb11cba6ec155924c32d527ca868bf744ec7e18ce6a3dc4c28270"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/s2n@1.7.16",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
                 "SPDXID": "SPDXRef-Compiler",
                 "name": "clang",
                 "versionInfo": "26.6",
@@ -203,7 +228,7 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-aws-c-common-1.2e.0.2e.7",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-aws-c-common-1.2e.0.2e.8",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-aws-c-io"
               },
@@ -219,6 +244,11 @@
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-aws-c-cal-1.2e.0.2e.0.5f.1",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-aws-c-io"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-s2n-1.2e.7.2e.16",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-aws-c-io"
               },
@@ -270,12 +300,12 @@
             "lib/cmake/aws-c-io/aws-c-io-config.cmake",
             "lib/cmake/aws-c-io/shared/aws-c-io-targets-release.cmake",
             "lib/cmake/aws-c-io/shared/aws-c-io-targets.cmake",
-            "lib/libaws-c-io.1.1.4.dylib",
+            "lib/libaws-c-io.1.1.5.dylib",
             "lib/libaws-c-io.1.1.dylib",
             "lib/libaws-c-io.dylib",
             "sbom.spdx.json"
           ],
-          "installed_size": 837354
+          "installed_size": 837648
         }
       }
     }

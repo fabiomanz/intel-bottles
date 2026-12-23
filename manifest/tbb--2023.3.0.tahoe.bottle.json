@@ -2,10 +2,10 @@
   "tbb": {
     "formula": {
       "name": "tbb",
-      "pkg_version": "2023.2.0",
+      "pkg_version": "2023.3.0",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/t/tbb.rb",
       "tap_git_path": "Formula/t/tbb.rb",
-      "tap_git_revision": "f1755b40e90c30529ec736309e2543ab53ff410d",
+      "tap_git_revision": "f948a2683e305e9bb8fc68db5d6ab6cb3a6bf3b6",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Rich and complete approach to parallelism in C++",
       "license": "Apache-2.0",
@@ -15,34 +15,34 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-10-30T11:54:32Z",
+      "date": "2026-12-23T12:44:41Z",
       "tags": {
         "tahoe": {
-          "filename": "tbb-2023.2.0.tahoe.bottle.tar.gz",
-          "local_filename": "tbb--2023.2.0.tahoe.bottle.tar.gz",
-          "sha256": "fdc762a1259dce0ea734fbb8236a5ecdda9a974453bd510f6db96dde34679fc8",
+          "filename": "tbb-2023.3.0.tahoe.bottle.tar.gz",
+          "local_filename": "tbb--2023.3.0.tahoe.bottle.tar.gz",
+          "sha256": "6ea706fe6520ab4904c1099fe95e6b4cc9dada2a1554c39b05ef519aacfe1501",
           "tab": {
-            "homebrew_version": "7.0.11",
+            "homebrew_version": "7.0.22",
             "changed_files": [
               "lib/cmake/TBB/TBBTargets.cmake",
               "lib/pkgconfig/tbb.pc"
             ],
             "linkage_files": [
-              "lib/libtbb.12.20.dylib",
-              "lib/libtbbbind_2_5.3.20.dylib",
-              "lib/libtbbmalloc.2.20.dylib",
-              "lib/libtbbmalloc_proxy.2.20.dylib"
+              "lib/libtbb.12.21.dylib",
+              "lib/libtbbbind_2_5.3.21.dylib",
+              "lib/libtbbmalloc.2.21.dylib",
+              "lib/libtbbmalloc_proxy.2.21.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1793205137,
+            "source_modified_time": 1797967989,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "hwloc",
-                "version": "2.15.0",
+                "version": "2.16.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2.15.0",
+                "pkg_version": "2.16.0",
                 "declared_directly": true,
                 "compatibility_version": 1
               }
@@ -50,7 +50,7 @@
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -60,29 +60,29 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-hwloc-2.2e.15.2e.0",
+              "SPDXRef-Package-SPDXRef-hwloc-2.2e.16.2e.0",
               "SPDXRef-Compiler"
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-hwloc-2.2e.15.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-hwloc-2.2e.16.2e.0",
                 "name": "hwloc",
-                "versionInfo": "2.15.0",
+                "versionInfo": "2.16.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/hwloc-2.15.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/hwloc-2.16.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "509848be390b819af67346cf7f5c6c615f6a4408d84e5d849baedfe82cab74c1"
+                    "checksumValue": "9672a3ce675c58c01df19afd1e5bf760f8d15566fd6a85705202dcfd20864e1f"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/hwloc@2.15.0",
+                    "referenceLocator": "pkg:brew/hwloc@2.16.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -102,7 +102,7 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-hwloc-2.2e.15.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-hwloc-2.2e.16.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-tbb"
               },
@@ -123,7 +123,6 @@
             "include/oneapi/tbb/blocked_range.h",
             "include/oneapi/tbb/blocked_range2d.h",
             "include/oneapi/tbb/blocked_range3d.h",
-            "include/oneapi/tbb/blocked_rangeNd.h",
             "include/oneapi/tbb/cache_aligned_allocator.h",
             "include/oneapi/tbb/collaborative_call_once.h",
             "include/oneapi/tbb/combinable.h",
@@ -222,7 +221,6 @@
             "include/tbb/blocked_range.h",
             "include/tbb/blocked_range2d.h",
             "include/tbb/blocked_range3d.h",
-            "include/tbb/blocked_rangeNd.h",
             "include/tbb/cache_aligned_allocator.h",
             "include/tbb/collaborative_call_once.h",
             "include/tbb/combinable.h",
@@ -273,18 +271,18 @@
             "lib/cmake/TBB/TBBConfigVersion.cmake",
             "lib/cmake/TBB/TBBTargets-release.cmake",
             "lib/cmake/TBB/TBBTargets.cmake",
-            "lib/libtbb.12.20.dylib",
+            "lib/libtbb.12.21.dylib",
             "lib/libtbb.12.dylib",
             "lib/libtbb.a",
             "lib/libtbb.dylib",
-            "lib/libtbbbind_2_5.3.20.dylib",
+            "lib/libtbbbind_2_5.3.21.dylib",
             "lib/libtbbbind_2_5.3.dylib",
             "lib/libtbbbind_2_5.dylib",
-            "lib/libtbbmalloc.2.20.dylib",
+            "lib/libtbbmalloc.2.21.dylib",
             "lib/libtbbmalloc.2.dylib",
             "lib/libtbbmalloc.a",
             "lib/libtbbmalloc.dylib",
-            "lib/libtbbmalloc_proxy.2.20.dylib",
+            "lib/libtbbmalloc_proxy.2.21.dylib",
             "lib/libtbbmalloc_proxy.2.dylib",
             "lib/libtbbmalloc_proxy.dylib",
             "lib/pkgconfig/tbb.pc",
@@ -295,15 +293,15 @@
             "lib/python3.15/site-packages/tbb/api.py",
             "lib/python3.15/site-packages/tbb/pool.py",
             "lib/python3.15/site-packages/tbb/test.py",
-            "lib/python3.15/site-packages/tbb-2023.2.0.dist-info/INSTALLER",
-            "lib/python3.15/site-packages/tbb-2023.2.0.dist-info/METADATA",
-            "lib/python3.15/site-packages/tbb-2023.2.0.dist-info/REQUESTED",
-            "lib/python3.15/site-packages/tbb-2023.2.0.dist-info/WHEEL",
-            "lib/python3.15/site-packages/tbb-2023.2.0.dist-info/top_level.txt",
+            "lib/python3.15/site-packages/tbb-2023.3.0.dist-info/INSTALLER",
+            "lib/python3.15/site-packages/tbb-2023.3.0.dist-info/METADATA",
+            "lib/python3.15/site-packages/tbb-2023.3.0.dist-info/REQUESTED",
+            "lib/python3.15/site-packages/tbb-2023.3.0.dist-info/WHEEL",
+            "lib/python3.15/site-packages/tbb-2023.3.0.dist-info/top_level.txt",
             "sbom.spdx.json",
             "share/doc/TBB/README.md"
           ],
-          "installed_size": 3114535
+          "installed_size": 3122576
         }
       }
     }
