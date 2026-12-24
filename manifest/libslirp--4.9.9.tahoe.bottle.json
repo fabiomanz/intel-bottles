@@ -2,10 +2,10 @@
   "libslirp": {
     "formula": {
       "name": "libslirp",
-      "pkg_version": "4.9.8",
+      "pkg_version": "4.9.9",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/lib/libslirp.rb",
       "tap_git_path": "Formula/lib/libslirp.rb",
-      "tap_git_revision": "ef3a510b78c5ccc84cb06b0b5926da9ebd75659b",
+      "tap_git_revision": "015b4bbc10ad393b00abdbb1faae19918b465106",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "General purpose TCP-IP emulator",
       "license": "BSD-3-Clause",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-12-03T04:52:07Z",
+      "date": "2026-12-24T12:35:02Z",
       "tags": {
         "tahoe": {
-          "filename": "libslirp-4.9.8.tahoe.bottle.tar.gz",
-          "local_filename": "libslirp--4.9.8.tahoe.bottle.tar.gz",
-          "sha256": "a2a795ff5ad5e556b7acdac6a65c08b1045a3576a6d7b2b561e0a69ab6b3ae5d",
+          "filename": "libslirp-4.9.9.tahoe.bottle.tar.gz",
+          "local_filename": "libslirp--4.9.9.tahoe.bottle.tar.gz",
+          "sha256": "ab422266fd9fdc57e5927135e92bd82b430aa42394dfe4d16ee093064e368ca7",
           "tab": {
-            "homebrew_version": "7.0.19",
+            "homebrew_version": "7.0.22",
             "changed_files": [
               "lib/pkgconfig/slirp.pc"
             ],
@@ -30,15 +30,15 @@
               "lib/libslirp.0.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1796255137,
+            "source_modified_time": 1797970626,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "pcre2",
-                "version": "10.49",
+                "version": "10.50",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "10.49",
+                "pkg_version": "10.50",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -71,10 +71,10 @@
               },
               {
                 "full_name": "glib",
-                "version": "2.90.2",
+                "version": "2.90.3",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2.90.2",
+                "pkg_version": "2.90.3",
                 "declared_directly": true,
                 "compatibility_version": 1
               }
@@ -82,7 +82,7 @@
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -92,33 +92,33 @@
           "binary_relocation_diagnostics": [],
           "sbom": {
             "documentDescribes": [
-              "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+              "SPDXRef-Package-SPDXRef-pcre2-10.2e.50",
               "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
               "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
               "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
-              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.3",
               "SPDXRef-Compiler"
             ],
             "packages": [
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+                "SPDXID": "SPDXRef-Package-SPDXRef-pcre2-10.2e.50",
                 "name": "pcre2",
-                "versionInfo": "10.49",
+                "versionInfo": "10.50",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/pcre2-10.49.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/pcre2-10.50.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "7fe75e3ba297623163ee0e3a262e417d0eb36342f6cda4135ede90412ff03040"
+                    "checksumValue": "8a777f4f418541c21f5951d2427516fe70ef21fa5967614236d55e740b8a9921"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/pcre2@10.49",
+                    "referenceLocator": "pkg:brew/pcre2@10.50",
                     "referenceType": "purl"
                   }
                 ]
@@ -193,24 +193,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.3",
                 "name": "glib",
-                "versionInfo": "2.90.2",
+                "versionInfo": "2.90.3",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "LGPL-2.1-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.2.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.3.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "47cd058b8abc01f0833895f19872816790313c2a48891e21ef458c3566ab55b8"
+                    "checksumValue": "4e2b46708624041b020fe3612b588abec9436241f0c39cd4805bc16b27f5f1bd"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/glib@2.90.2",
+                    "referenceLocator": "pkg:brew/glib@2.90.3",
                     "referenceType": "purl"
                   }
                 ]
@@ -230,7 +230,7 @@
             ],
             "relationships": [
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-pcre2-10.2e.50",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-libslirp"
               },
@@ -250,7 +250,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-libslirp"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.3",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-libslirp"
               },
@@ -277,7 +277,7 @@
             "lib/pkgconfig/slirp.pc",
             "sbom.spdx.json"
           ],
-          "installed_size": 378372
+          "installed_size": 378710
         }
       }
     }

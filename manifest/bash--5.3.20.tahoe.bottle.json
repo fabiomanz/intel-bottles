@@ -1,0 +1,469 @@
+{
+  "bash": {
+    "formula": {
+      "name": "bash",
+      "pkg_version": "5.3.20",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/b/bash.rb",
+      "tap_git_path": "Formula/b/bash.rb",
+      "tap_git_revision": "015b4bbc10ad393b00abdbb1faae19918b465106",
+      "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
+      "desc": "Bourne-Again SHell, a UNIX command interpreter",
+      "license": "GPL-3.0-or-later",
+      "homepage": "https://www.gnu.org/software/bash/"
+    },
+    "bottle": {
+      "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
+      "cellar": "/usr/local/Cellar",
+      "rebuild": 0,
+      "date": "2026-12-24T12:39:06Z",
+      "tags": {
+        "tahoe": {
+          "filename": "bash-5.3.20.tahoe.bottle.tar.gz",
+          "local_filename": "bash--5.3.20.tahoe.bottle.tar.gz",
+          "sha256": "33b1f5233ec0dd481380c244859d8ed43db7a8f080415e91368f570d1d689a83",
+          "tab": {
+            "homebrew_version": "7.0.22",
+            "changed_files": [
+              "include/bash/pathnames.h",
+              "lib/pkgconfig/bash.pc",
+              "share/bash/Makefile.inc",
+              "share/bash/Makefile.sample"
+            ],
+            "linkage_files": [
+              "bin/bash",
+              "lib/bash/accept",
+              "lib/bash/basename",
+              "lib/bash/chmod",
+              "lib/bash/csv",
+              "lib/bash/cut",
+              "lib/bash/dirname",
+              "lib/bash/dsv",
+              "lib/bash/fdflags",
+              "lib/bash/finfo",
+              "lib/bash/fltexpr",
+              "lib/bash/getconf",
+              "lib/bash/head",
+              "lib/bash/id",
+              "lib/bash/kv",
+              "lib/bash/ln",
+              "lib/bash/logname",
+              "lib/bash/mkdir",
+              "lib/bash/mkfifo",
+              "lib/bash/mktemp",
+              "lib/bash/mypid",
+              "lib/bash/pathchk",
+              "lib/bash/print",
+              "lib/bash/printenv",
+              "lib/bash/push",
+              "lib/bash/realpath",
+              "lib/bash/rm",
+              "lib/bash/rmdir",
+              "lib/bash/seq",
+              "lib/bash/setpgid",
+              "lib/bash/sleep",
+              "lib/bash/stat",
+              "lib/bash/strftime",
+              "lib/bash/strptime",
+              "lib/bash/sync",
+              "lib/bash/tee",
+              "lib/bash/truefalse",
+              "lib/bash/tty",
+              "lib/bash/uname",
+              "lib/bash/unlink",
+              "lib/bash/whoami"
+            ],
+            "binary_relocation_files": [
+              "bin/bash"
+            ],
+            "source_modified_time": 1753882072,
+            "compiler": "clang",
+            "runtime_dependencies": [
+              {
+                "full_name": "ncurses",
+                "version": "6.6",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "6.6",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "readline",
+                "version": "8.3.6",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "8.3.6",
+                "declared_directly": true,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "json-c",
+                "version": "0.19",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "0.19",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "libunistring",
+                "version": "1.5",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.5",
+                "declared_directly": false,
+                "compatibility_version": 1
+              },
+              {
+                "full_name": "gettext",
+                "version": "1.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "1.0",
+                "declared_directly": true,
+                "compatibility_version": 1
+              }
+            ],
+            "arch": "x86_64",
+            "built_on": {
+              "os": "Macintosh",
+              "os_version": "macOS 26.7",
+              "cpu_family": "ivybridge",
+              "xcode": "26.6",
+              "clt": "26.6.0.0.1781586589",
+              "preferred_perl": "5.34"
+            }
+          },
+          "binary_relocation_diagnostics": [
+            {
+              "path": "bin/bash",
+              "string": "/usr/local/Cellar/bash/5.3.20/share/locale",
+              "offset": 588718
+            }
+          ],
+          "sbom": {
+            "documentDescribes": [
+              "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
+              "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
+              "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
+              "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
+              "SPDXRef-Compiler"
+            ],
+            "packages": [
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
+                "name": "readline",
+                "versionInfo": "8.3.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-3.0-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/readline-8.3.6.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "8e2d9a12817040fff1164139282e0d2f7ad2aaf388db15db8eb36a8fb00dd74a"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/readline@8.3.6",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
+                "name": "json-c",
+                "versionInfo": "0.19",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "MIT",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/json-c-0.19.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "188833fbe1b5b869c90375609885592f87f0ac77580a512e266e9b426cf0a154"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/json-c@0.19",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
+                "name": "libunistring",
+                "versionInfo": "1.5",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libunistring-1.5.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "9914a8c6c3e193c9f0b20df1d04a32f25d247f0cb62fd1501abf321e1d1d7757"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/libunistring@1.5",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
+                "name": "gettext",
+                "versionInfo": "1.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "GPL-3.0-or-later AND LGPL-2.1-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/gettext-1.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "fe9d5337ff31e4f40b827b3463bd3fdc61b8f377277769f71e93baad0443bc96"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/gettext@1.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Compiler",
+                "name": "clang",
+                "versionInfo": "26.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "NOASSERTION",
+                "copyrightText": "NOASSERTION",
+                "downloadLocation": "NOASSERTION",
+                "checksums": [],
+                "externalRefs": []
+              }
+            ],
+            "relationships": [
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-readline-8.2e.3.2e.6",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-bash"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-bash"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-bash"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-bash"
+              },
+              {
+                "spdxElementId": "SPDXRef-Compiler",
+                "relationshipType": "BUILD_TOOL_OF",
+                "relatedSpdxElement": "SPDXRef-Archive-bash-src"
+              }
+            ]
+          },
+          "path_exec_files": [
+            "bin/bashbug",
+            "bin/bash"
+          ],
+          "all_files": [
+            ".brew/bash.rb",
+            "AUTHORS",
+            "CHANGES",
+            "COPYING",
+            "ChangeLog",
+            "INSTALL_RECEIPT.json",
+            "NEWS",
+            "NOTES",
+            "README",
+            "bin/bash",
+            "bin/bashbug",
+            "include/bash/alias.h",
+            "include/bash/array.h",
+            "include/bash/arrayfunc.h",
+            "include/bash/assoc.h",
+            "include/bash/bashansi.h",
+            "include/bash/bashintl.h",
+            "include/bash/bashjmp.h",
+            "include/bash/bashtypes.h",
+            "include/bash/builtins/bashgetopt.h",
+            "include/bash/builtins/builtext.h",
+            "include/bash/builtins/common.h",
+            "include/bash/builtins/getopt.h",
+            "include/bash/builtins/loadables.h",
+            "include/bash/builtins.h",
+            "include/bash/command.h",
+            "include/bash/config-bot.h",
+            "include/bash/config-top.h",
+            "include/bash/config.h",
+            "include/bash/conftypes.h",
+            "include/bash/dispose_cmd.h",
+            "include/bash/error.h",
+            "include/bash/execute_cmd.h",
+            "include/bash/externs.h",
+            "include/bash/general.h",
+            "include/bash/hashlib.h",
+            "include/bash/include/ansi_stdlib.h",
+            "include/bash/include/chartypes.h",
+            "include/bash/include/filecntl.h",
+            "include/bash/include/gettext.h",
+            "include/bash/include/maxpath.h",
+            "include/bash/include/memalloc.h",
+            "include/bash/include/ocache.h",
+            "include/bash/include/posixdir.h",
+            "include/bash/include/posixjmp.h",
+            "include/bash/include/posixselect.h",
+            "include/bash/include/posixstat.h",
+            "include/bash/include/posixtime.h",
+            "include/bash/include/posixwait.h",
+            "include/bash/include/shmbchar.h",
+            "include/bash/include/shmbutil.h",
+            "include/bash/include/shtty.h",
+            "include/bash/include/stat-time.h",
+            "include/bash/include/stdc.h",
+            "include/bash/include/systimes.h",
+            "include/bash/include/timer.h",
+            "include/bash/include/typemax.h",
+            "include/bash/include/unionwait.h",
+            "include/bash/include/unlocked-io.h",
+            "include/bash/jobs.h",
+            "include/bash/make_cmd.h",
+            "include/bash/pathnames.h",
+            "include/bash/quit.h",
+            "include/bash/shell.h",
+            "include/bash/sig.h",
+            "include/bash/siglist.h",
+            "include/bash/signames.h",
+            "include/bash/subst.h",
+            "include/bash/syntax.h",
+            "include/bash/unwind_prot.h",
+            "include/bash/variables.h",
+            "include/bash/version.h",
+            "include/bash/xmalloc.h",
+            "include/bash/y.tab.h",
+            "lib/bash/accept",
+            "lib/bash/basename",
+            "lib/bash/chmod",
+            "lib/bash/csv",
+            "lib/bash/cut",
+            "lib/bash/dirname",
+            "lib/bash/dsv",
+            "lib/bash/fdflags",
+            "lib/bash/finfo",
+            "lib/bash/fltexpr",
+            "lib/bash/getconf",
+            "lib/bash/head",
+            "lib/bash/id",
+            "lib/bash/kv",
+            "lib/bash/ln",
+            "lib/bash/logname",
+            "lib/bash/mkdir",
+            "lib/bash/mkfifo",
+            "lib/bash/mktemp",
+            "lib/bash/mypid",
+            "lib/bash/pathchk",
+            "lib/bash/print",
+            "lib/bash/printenv",
+            "lib/bash/push",
+            "lib/bash/realpath",
+            "lib/bash/rm",
+            "lib/bash/rmdir",
+            "lib/bash/seq",
+            "lib/bash/setpgid",
+            "lib/bash/sleep",
+            "lib/bash/stat",
+            "lib/bash/strftime",
+            "lib/bash/strptime",
+            "lib/bash/sync",
+            "lib/bash/tee",
+            "lib/bash/truefalse",
+            "lib/bash/tty",
+            "lib/bash/uname",
+            "lib/bash/unlink",
+            "lib/bash/whoami",
+            "lib/pkgconfig/bash.pc",
+            "sbom.spdx.json",
+            "share/bash/Makefile.inc",
+            "share/bash/Makefile.sample",
+            "share/doc/bash/CHANGES",
+            "share/doc/bash/COMPAT",
+            "share/doc/bash/FAQ",
+            "share/doc/bash/INTRO",
+            "share/doc/bash/NEWS",
+            "share/doc/bash/POSIX",
+            "share/doc/bash/RBASH",
+            "share/doc/bash/README",
+            "share/doc/bash/bash.html",
+            "share/doc/bash/bashref.html",
+            "share/info/bash.info",
+            "share/locale/af/LC_MESSAGES/bash.mo",
+            "share/locale/bg/LC_MESSAGES/bash.mo",
+            "share/locale/ca/LC_MESSAGES/bash.mo",
+            "share/locale/cs/LC_MESSAGES/bash.mo",
+            "share/locale/da/LC_MESSAGES/bash.mo",
+            "share/locale/de/LC_MESSAGES/bash.mo",
+            "share/locale/el/LC_MESSAGES/bash.mo",
+            "share/locale/en@boldquot/LC_MESSAGES/bash.mo",
+            "share/locale/en@quot/LC_MESSAGES/bash.mo",
+            "share/locale/eo/LC_MESSAGES/bash.mo",
+            "share/locale/es/LC_MESSAGES/bash.mo",
+            "share/locale/et/LC_MESSAGES/bash.mo",
+            "share/locale/fi/LC_MESSAGES/bash.mo",
+            "share/locale/fr/LC_MESSAGES/bash.mo",
+            "share/locale/ga/LC_MESSAGES/bash.mo",
+            "share/locale/gl/LC_MESSAGES/bash.mo",
+            "share/locale/hr/LC_MESSAGES/bash.mo",
+            "share/locale/hu/LC_MESSAGES/bash.mo",
+            "share/locale/id/LC_MESSAGES/bash.mo",
+            "share/locale/it/LC_MESSAGES/bash.mo",
+            "share/locale/ja/LC_MESSAGES/bash.mo",
+            "share/locale/ka/LC_MESSAGES/bash.mo",
+            "share/locale/ko/LC_MESSAGES/bash.mo",
+            "share/locale/lt/LC_MESSAGES/bash.mo",
+            "share/locale/nb/LC_MESSAGES/bash.mo",
+            "share/locale/nl/LC_MESSAGES/bash.mo",
+            "share/locale/pl/LC_MESSAGES/bash.mo",
+            "share/locale/pt/LC_MESSAGES/bash.mo",
+            "share/locale/pt_BR/LC_MESSAGES/bash.mo",
+            "share/locale/ro/LC_MESSAGES/bash.mo",
+            "share/locale/ru/LC_MESSAGES/bash.mo",
+            "share/locale/sk/LC_MESSAGES/bash.mo",
+            "share/locale/sl/LC_MESSAGES/bash.mo",
+            "share/locale/sq/LC_MESSAGES/bash.mo",
+            "share/locale/sr/LC_MESSAGES/bash.mo",
+            "share/locale/sv/LC_MESSAGES/bash.mo",
+            "share/locale/tr/LC_MESSAGES/bash.mo",
+            "share/locale/uk/LC_MESSAGES/bash.mo",
+            "share/locale/vi/LC_MESSAGES/bash.mo",
+            "share/locale/zh_CN/LC_MESSAGES/bash.mo",
+            "share/locale/zh_TW/LC_MESSAGES/bash.mo",
+            "share/man/man1/bash.1",
+            "share/man/man1/bashbug.1"
+          ],
+          "installed_size": 11674030
+        }
+      }
+    }
+  }
+}

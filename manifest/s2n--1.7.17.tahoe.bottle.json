@@ -2,10 +2,10 @@
   "s2n": {
     "formula": {
       "name": "s2n",
-      "pkg_version": "1.7.16",
+      "pkg_version": "1.7.17",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/s/s2n.rb",
       "tap_git_path": "Formula/s/s2n.rb",
-      "tap_git_revision": "7f70ec151b49fd78042608fcb40ea7f80b4e0ff1",
+      "tap_git_revision": "015b4bbc10ad393b00abdbb1faae19918b465106",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Implementation of the TLS/SSL protocols",
       "license": "Apache-2.0",
@@ -15,20 +15,20 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-12-13T19:52:06Z",
+      "date": "2026-12-24T12:29:57Z",
       "tags": {
         "tahoe": {
-          "filename": "s2n-1.7.16.tahoe.bottle.tar.gz",
-          "local_filename": "s2n--1.7.16.tahoe.bottle.tar.gz",
-          "sha256": "f971ec3c225fb11cba6ec155924c32d527ca868bf744ec7e18ce6a3dc4c28270",
+          "filename": "s2n-1.7.17.tahoe.bottle.tar.gz",
+          "local_filename": "s2n--1.7.17.tahoe.bottle.tar.gz",
+          "sha256": "37c3555d3e9d1ebd1a638308cbf414b4ad00af6da77825fbed2cd924cf45ac32",
           "tab": {
-            "homebrew_version": "7.0.21",
+            "homebrew_version": "7.0.22",
             "changed_files": [],
             "linkage_files": [
               "lib/libs2n.1.0.0.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1796861179,
+            "source_modified_time": 1797895568,
             "compiler": "clang",
             "runtime_dependencies": [
               {
@@ -156,6 +156,7 @@
             "include/s2n/unstable/async_offload.h",
             "include/s2n/unstable/cert_authorities.h",
             "include/s2n/unstable/cleanup.h",
+            "include/s2n/unstable/client_session_store.h",
             "include/s2n/unstable/crl.h",
             "include/s2n/unstable/custom_x509_extensions.h",
             "include/s2n/unstable/events.h",
@@ -176,7 +177,7 @@
             "lib/s2n/cmake/static/s2n-targets.cmake",
             "sbom.spdx.json"
           ],
-          "installed_size": 2869735
+          "installed_size": 2898125
         }
       }
     }
