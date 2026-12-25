@@ -2,10 +2,10 @@
   "protobuf": {
     "formula": {
       "name": "protobuf",
-      "pkg_version": "37.0",
+      "pkg_version": "37.1",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/p/protobuf.rb",
       "tap_git_path": "Formula/p/protobuf.rb",
-      "tap_git_revision": "7f70ec151b49fd78042608fcb40ea7f80b4e0ff1",
+      "tap_git_revision": "a2e58dd01d734702fa55f2a3594205cbda85eb79",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Protocol buffers (Google's data interchange format)",
       "license": "BSD-3-Clause",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-12-13T20:18:27Z",
+      "date": "2026-12-25T12:30:37Z",
       "tags": {
         "tahoe": {
-          "filename": "protobuf-37.0.tahoe.bottle.tar.gz",
-          "local_filename": "protobuf--37.0.tahoe.bottle.tar.gz",
-          "sha256": "336dcb3faf33a19c65712f03ad68aa63b37d27bf7f6b0e465f75c4845c797dfc",
+          "filename": "protobuf-37.1.tahoe.bottle.tar.gz",
+          "local_filename": "protobuf--37.1.tahoe.bottle.tar.gz",
+          "sha256": "efe2ca221ca1f2508bb5f3d25d9bf2eb9ee83d2d2ae130b42a60f3902a5da587",
           "tab": {
-            "homebrew_version": "7.0.21",
+            "homebrew_version": "7.0.22",
             "changed_files": [
               "lib/pkgconfig/protobuf-lite.pc",
               "lib/pkgconfig/protobuf.pc",
@@ -30,18 +30,18 @@
               "lib/pkgconfig/utf8_range.pc"
             ],
             "linkage_files": [
-              "bin/protoc-37.0.0",
-              "bin/protoc-gen-upb-37.0.0",
-              "bin/protoc-gen-upb_minitable-37.0.0",
-              "bin/protoc-gen-upbdefs-37.0.0",
-              "lib/libprotobuf-lite.37.0.0.dylib",
-              "lib/libprotobuf.37.0.0.dylib",
-              "lib/libprotoc.37.0.0.dylib",
-              "lib/libutf8_range.37.0.0.dylib",
-              "lib/libutf8_validity.37.0.0.dylib"
+              "bin/protoc-37.1.0",
+              "bin/protoc-gen-upb-37.1.0",
+              "bin/protoc-gen-upb_minitable-37.1.0",
+              "bin/protoc-gen-upbdefs-37.1.0",
+              "lib/libprotobuf-lite.37.1.0.dylib",
+              "lib/libprotobuf.37.1.0.dylib",
+              "lib/libprotoc.37.1.0.dylib",
+              "lib/libutf8_range.37.1.0.dylib",
+              "lib/libutf8_validity.37.1.0.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1796812673,
+            "source_modified_time": 1797584574,
             "compiler": "clang",
             "runtime_dependencies": [
               {
@@ -121,13 +121,13 @@
             ]
           },
           "path_exec_files": [
+            "bin/protoc-gen-upb-37.1.0",
+            "bin/protoc-gen-upb_minitable-37.1.0",
+            "bin/protoc-gen-upbdefs-37.1.0",
+            "bin/protoc-37.1.0",
             "bin/protoc-gen-upb_minitable",
-            "bin/protoc-gen-upbdefs-37.0.0",
             "bin/protoc",
-            "bin/protoc-37.0.0",
             "bin/protoc-gen-upb",
-            "bin/protoc-gen-upb-37.0.0",
-            "bin/protoc-gen-upb_minitable-37.0.0",
             "bin/protoc-gen-upbdefs"
           ],
           "all_files": [
@@ -136,13 +136,13 @@
             "LICENSE",
             "README.md",
             "bin/protoc",
-            "bin/protoc-37.0.0",
+            "bin/protoc-37.1.0",
             "bin/protoc-gen-upb",
-            "bin/protoc-gen-upb-37.0.0",
+            "bin/protoc-gen-upb-37.1.0",
             "bin/protoc-gen-upb_minitable",
-            "bin/protoc-gen-upb_minitable-37.0.0",
+            "bin/protoc-gen-upb_minitable-37.1.0",
             "bin/protoc-gen-upbdefs",
-            "bin/protoc-gen-upbdefs-37.0.0",
+            "bin/protoc-gen-upbdefs-37.1.0",
             "include/google/protobuf/any.h",
             "include/google/protobuf/any.pb.h",
             "include/google/protobuf/any.proto",
@@ -476,16 +476,16 @@
             "lib/cmake/utf8_range/utf8_range-config.cmake",
             "lib/cmake/utf8_range/utf8_range-targets-release.cmake",
             "lib/cmake/utf8_range/utf8_range-targets.cmake",
-            "lib/libprotobuf-lite.37.0.0.dylib",
+            "lib/libprotobuf-lite.37.1.0.dylib",
             "lib/libprotobuf-lite.dylib",
-            "lib/libprotobuf.37.0.0.dylib",
+            "lib/libprotobuf.37.1.0.dylib",
             "lib/libprotobuf.dylib",
-            "lib/libprotoc.37.0.0.dylib",
+            "lib/libprotoc.37.1.0.dylib",
             "lib/libprotoc.dylib",
             "lib/libupb.a",
-            "lib/libutf8_range.37.0.0.dylib",
+            "lib/libutf8_range.37.1.0.dylib",
             "lib/libutf8_range.dylib",
-            "lib/libutf8_validity.37.0.0.dylib",
+            "lib/libutf8_validity.37.1.0.dylib",
             "lib/libutf8_validity.dylib",
             "lib/pkgconfig/protobuf-lite.pc",
             "lib/pkgconfig/protobuf.pc",
@@ -525,7 +525,7 @@
             "share/protobuf/examples/pubspec.yaml",
             "share/vim/vimfiles/syntax/proto.vim"
           ],
-          "installed_size": 17844217
+          "installed_size": 17848756
         }
       }
     }
