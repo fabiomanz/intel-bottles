@@ -2,10 +2,10 @@
   "qtgrpc": {
     "formula": {
       "name": "qtgrpc",
-      "pkg_version": "6.12.1_1",
+      "pkg_version": "6.12.1_2",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/q/qtgrpc.rb",
       "tap_git_path": "Formula/q/qtgrpc.rb",
-      "tap_git_revision": "4039ea18ef61e8a87772a7bef2572c5b55ae3b5f",
+      "tap_git_revision": "460e9888c8c2bb7c6b1d22f6b8f8854b8f49bd4b",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Provides support for communicating with gRPC services",
       "license": "GPL-3.0-only AND (LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only) AND (GPL-3.0-only WITH Qt-GPL-exception-1.0) AND BSD-3-Clause",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-12-13T22:07:55Z",
+      "date": "2026-12-25T13:22:41Z",
       "tags": {
         "tahoe": {
-          "filename": "qtgrpc-6.12.1_1.tahoe.bottle.tar.gz",
-          "local_filename": "qtgrpc--6.12.1_1.tahoe.bottle.tar.gz",
-          "sha256": "974781fd187fa84a4ca560544143685849cc1aac8a68153258dd0b72217a42fc",
+          "filename": "qtgrpc-6.12.1_2.tahoe.bottle.tar.gz",
+          "local_filename": "qtgrpc--6.12.1_2.tahoe.bottle.tar.gz",
+          "sha256": "fb804a1499fd1d7b3e6224098e5f358229becc54fd5333dd37d0181c15c05739",
           "tab": {
-            "homebrew_version": "7.0.21",
+            "homebrew_version": "7.0.22",
             "changed_files": [],
             "linkage_files": [
               "lib/QtGrpc.framework/Versions/A/QtGrpc",
@@ -52,12 +52,12 @@
               },
               {
                 "full_name": "protobuf",
-                "version": "37.0",
+                "version": "37.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "37.0",
+                "pkg_version": "37.1",
                 "declared_directly": true,
-                "compatibility_version": 8
+                "compatibility_version": 9
               },
               {
                 "full_name": "brotli",
@@ -106,10 +106,10 @@
               },
               {
                 "full_name": "pcre2",
-                "version": "10.49",
+                "version": "10.50",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "10.49",
+                "pkg_version": "10.50",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -142,10 +142,10 @@
               },
               {
                 "full_name": "glib",
-                "version": "2.90.2",
+                "version": "2.90.3",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "2.90.2",
+                "pkg_version": "2.90.3",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -277,10 +277,10 @@
               },
               {
                 "full_name": "jpeg-turbo",
-                "version": "3.2.1",
+                "version": "3.2.2",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "3.2.1",
+                "pkg_version": "3.2.2",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -389,16 +389,16 @@
           "sbom": {
             "documentDescribes": [
               "SPDXRef-Package-SPDXRef-abseil-20260817.2e.0",
-              "SPDXRef-Package-SPDXRef-protobuf-37.2e.0",
+              "SPDXRef-Package-SPDXRef-protobuf-37.2e.1",
               "SPDXRef-Package-SPDXRef-brotli-1.2e.2.2e.1",
               "SPDXRef-Package-SPDXRef-dbus-1.2e.16.2e.6",
               "SPDXRef-Package-SPDXRef-libpng-1.2e.6.2e.59",
               "SPDXRef-Package-SPDXRef-freetype-2.2e.15.2e.0",
-              "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+              "SPDXRef-Package-SPDXRef-pcre2-10.2e.50",
               "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
               "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
               "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
-              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+              "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.3",
               "SPDXRef-Package-SPDXRef-fontconfig-2.2e.18.2e.4",
               "SPDXRef-Package-SPDXRef-xorgproto-2026.2e.1",
               "SPDXRef-Package-SPDXRef-libx11-1.2e.8.2e.14",
@@ -406,7 +406,7 @@
               "SPDXRef-Package-SPDXRef-cairo-1.2e.18.2e.6",
               "SPDXRef-Package-SPDXRef-icu4c.40.79-79.2e.1",
               "SPDXRef-Package-SPDXRef-harfbuzz-15.2e.2.2e.0",
-              "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
+              "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.2",
               "SPDXRef-Package-SPDXRef-md4c-0.2e.6.2e.0",
               "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
               "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
@@ -443,24 +443,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-protobuf-37.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-protobuf-37.2e.1",
                 "name": "protobuf",
-                "versionInfo": "37.0",
+                "versionInfo": "37.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/protobuf-37.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/protobuf-37.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "336dcb3faf33a19c65712f03ad68aa63b37d27bf7f6b0e465f75c4845c797dfc"
+                    "checksumValue": "efe2ca221ca1f2508bb5f3d25d9bf2eb9ee83d2d2ae130b42a60f3902a5da587"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/protobuf@37.0",
+                    "referenceLocator": "pkg:brew/protobuf@37.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -558,24 +558,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+                "SPDXID": "SPDXRef-Package-SPDXRef-pcre2-10.2e.50",
                 "name": "pcre2",
-                "versionInfo": "10.49",
+                "versionInfo": "10.50",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/pcre2-10.49.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/pcre2-10.50.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "7fe75e3ba297623163ee0e3a262e417d0eb36342f6cda4135ede90412ff03040"
+                    "checksumValue": "8a777f4f418541c21f5951d2427516fe70ef21fa5967614236d55e740b8a9921"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/pcre2@10.49",
+                    "referenceLocator": "pkg:brew/pcre2@10.50",
                     "referenceType": "purl"
                   }
                 ]
@@ -650,24 +650,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+                "SPDXID": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.3",
                 "name": "glib",
-                "versionInfo": "2.90.2",
+                "versionInfo": "2.90.3",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "LGPL-2.1-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.2.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/glib-2.90.3.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "47cd058b8abc01f0833895f19872816790313c2a48891e21ef458c3566ab55b8"
+                    "checksumValue": "4e2b46708624041b020fe3612b588abec9436241f0c39cd4805bc16b27f5f1bd"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/glib@2.90.2",
+                    "referenceLocator": "pkg:brew/glib@2.90.3",
                     "referenceType": "purl"
                   }
                 ]
@@ -834,24 +834,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.2",
                 "name": "jpeg-turbo",
-                "versionInfo": "3.2.1",
+                "versionInfo": "3.2.2",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "IJG AND Zlib AND BSD-3-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/jpeg-turbo-3.2.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/jpeg-turbo-3.2.2.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "1bb37d07262582aba709ca3f07596fbdf0649606f690b6800e72c6e99af2f9dd"
+                    "checksumValue": "ef2add2fe5ee713933d1a9db426e1b9f6e67e258ee7b01acd16d7ae96f7a8a21"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/jpeg-turbo@3.2.1",
+                    "referenceLocator": "pkg:brew/jpeg-turbo@3.2.2",
                     "referenceType": "purl"
                   }
                 ]
@@ -1083,7 +1083,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qtgrpc"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-protobuf-37.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-protobuf-37.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtgrpc"
               },
@@ -1108,7 +1108,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qtgrpc"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-pcre2-10.2e.49",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-pcre2-10.2e.50",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtgrpc"
               },
@@ -1128,7 +1128,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qtgrpc"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.2",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-glib-2.2e.90.2e.3",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtgrpc"
               },
@@ -1168,7 +1168,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-qtgrpc"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-jpeg-turbo-3.2e.2.2e.2",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-qtgrpc"
               },
