@@ -1,0 +1,200 @@
+{
+  "isl": {
+    "formula": {
+      "name": "isl",
+      "pkg_version": "0.28.1",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/i/isl.rb",
+      "tap_git_path": "Formula/i/isl.rb",
+      "tap_git_revision": "94fd18018dc353a9652accc3874f0a07972c19fd",
+      "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
+      "desc": "Integer Set Library for the polyhedral model",
+      "license": "MIT",
+      "homepage": "https://libisl.sourceforge.io/"
+    },
+    "bottle": {
+      "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
+      "cellar": "any",
+      "rebuild": 0,
+      "date": "2026-12-27T12:14:07Z",
+      "tags": {
+        "tahoe": {
+          "filename": "isl-0.28.1.tahoe.bottle.tar.gz",
+          "local_filename": "isl--0.28.1.tahoe.bottle.tar.gz",
+          "sha256": "570ec632d8923f1485186897c687ae9d9426aa10bdc77d0b0019e1285fc9efda",
+          "tab": {
+            "homebrew_version": "7.0.22",
+            "changed_files": [
+              "lib/pkgconfig/isl.pc"
+            ],
+            "linkage_files": [
+              "lib/libisl.23.dylib"
+            ],
+            "binary_relocation_files": [],
+            "source_modified_time": 1798294929,
+            "compiler": "clang",
+            "runtime_dependencies": [
+              {
+                "full_name": "gmp",
+                "version": "6.3.0",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "6.3.0",
+                "declared_directly": true,
+                "compatibility_version": 1
+              }
+            ],
+            "arch": "x86_64",
+            "built_on": {
+              "os": "Macintosh",
+              "os_version": "macOS 26.7",
+              "cpu_family": "ivybridge",
+              "xcode": "26.6",
+              "clt": "26.6.0.0.1781586589",
+              "preferred_perl": "5.34"
+            }
+          },
+          "binary_relocation_diagnostics": [],
+          "sbom": {
+            "documentDescribes": [
+              "SPDXRef-Package-SPDXRef-gmp-6.2e.3.2e.0",
+              "SPDXRef-Compiler"
+            ],
+            "packages": [
+              {
+                "SPDXID": "SPDXRef-Package-SPDXRef-gmp-6.2e.3.2e.0",
+                "name": "gmp",
+                "versionInfo": "6.3.0",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "LGPL-3.0-or-later OR GPL-2.0-or-later",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/gmp-6.3.0.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "b4e672215c05a94e9244d447c8dab3435d4e8a96f6135fdbf8c37ba730c98d65"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/gmp@6.3.0",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
+                "SPDXID": "SPDXRef-Compiler",
+                "name": "clang",
+                "versionInfo": "26.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "NOASSERTION",
+                "copyrightText": "NOASSERTION",
+                "downloadLocation": "NOASSERTION",
+                "checksums": [],
+                "externalRefs": []
+              }
+            ],
+            "relationships": [
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-gmp-6.2e.3.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-isl"
+              },
+              {
+                "spdxElementId": "SPDXRef-Compiler",
+                "relationshipType": "BUILD_TOOL_OF",
+                "relatedSpdxElement": "SPDXRef-Archive-isl-src"
+              }
+            ]
+          },
+          "path_exec_files": [],
+          "all_files": [
+            ".brew/isl.rb",
+            "AUTHORS",
+            "ChangeLog",
+            "INSTALL_RECEIPT.json",
+            "LICENSE",
+            "README",
+            "include/isl/aff.h",
+            "include/isl/aff_type.h",
+            "include/isl/arg.h",
+            "include/isl/ast.h",
+            "include/isl/ast_build.h",
+            "include/isl/ast_type.h",
+            "include/isl/constraint.h",
+            "include/isl/cpp.h",
+            "include/isl/ctx.h",
+            "include/isl/fixed_box.h",
+            "include/isl/flow.h",
+            "include/isl/hash.h",
+            "include/isl/hbase.h",
+            "include/isl/hbase_templ.c",
+            "include/isl/hmap.h",
+            "include/isl/hmap_templ.c",
+            "include/isl/hset.h",
+            "include/isl/hset_templ.c",
+            "include/isl/id.h",
+            "include/isl/id_set.h",
+            "include/isl/id_to_ast_expr.h",
+            "include/isl/id_to_id.h",
+            "include/isl/id_to_pw_aff.h",
+            "include/isl/id_type.h",
+            "include/isl/ilp.h",
+            "include/isl/list.h",
+            "include/isl/local_space.h",
+            "include/isl/lp.h",
+            "include/isl/map.h",
+            "include/isl/map_to_basic_set.h",
+            "include/isl/map_type.h",
+            "include/isl/mat.h",
+            "include/isl/maybe.h",
+            "include/isl/maybe_ast_expr.h",
+            "include/isl/maybe_basic_set.h",
+            "include/isl/maybe_id.h",
+            "include/isl/maybe_pw_aff.h",
+            "include/isl/maybe_templ.h",
+            "include/isl/multi.h",
+            "include/isl/obj.h",
+            "include/isl/options.h",
+            "include/isl/point.h",
+            "include/isl/polynomial.h",
+            "include/isl/polynomial_type.h",
+            "include/isl/printer.h",
+            "include/isl/printer_type.h",
+            "include/isl/schedule.h",
+            "include/isl/schedule_node.h",
+            "include/isl/schedule_type.h",
+            "include/isl/set.h",
+            "include/isl/set_type.h",
+            "include/isl/space.h",
+            "include/isl/space_type.h",
+            "include/isl/stdint.h",
+            "include/isl/stream.h",
+            "include/isl/stride_info.h",
+            "include/isl/typed_cpp.h",
+            "include/isl/union_map.h",
+            "include/isl/union_map_type.h",
+            "include/isl/union_set.h",
+            "include/isl/union_set_type.h",
+            "include/isl/val.h",
+            "include/isl/val_gmp.h",
+            "include/isl/val_type.h",
+            "include/isl/vec.h",
+            "include/isl/version.h",
+            "include/isl/vertices.h",
+            "lib/libisl.23.dylib",
+            "lib/libisl.a",
+            "lib/libisl.dylib",
+            "lib/pkgconfig/isl.pc",
+            "sbom.spdx.json",
+            "share/aclocal/isl_detect_clang.m4",
+            "share/gdb/auto-load/libisl.23.dylib-gdb.py"
+          ],
+          "installed_size": 8055721
+        }
+      }
+    }
+  }
+}

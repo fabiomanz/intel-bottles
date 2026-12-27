@@ -1,0 +1,171 @@
+{
+  "libsodium": {
+    "formula": {
+      "name": "libsodium",
+      "pkg_version": "1.0.23",
+      "path": "Library/Taps/homebrew/homebrew-core/Formula/lib/libsodium.rb",
+      "tap_git_path": "Formula/lib/libsodium.rb",
+      "tap_git_revision": "94fd18018dc353a9652accc3874f0a07972c19fd",
+      "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
+      "desc": "NaCl networking and cryptography library",
+      "license": "ISC",
+      "homepage": "https://libsodium.org/"
+    },
+    "bottle": {
+      "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
+      "cellar": "any",
+      "rebuild": 0,
+      "date": "2026-12-27T12:19:29Z",
+      "tags": {
+        "tahoe": {
+          "filename": "libsodium-1.0.23.tahoe.bottle.tar.gz",
+          "local_filename": "libsodium--1.0.23.tahoe.bottle.tar.gz",
+          "sha256": "cb2c0837cf76db3eae792fce845948e5c839ab6dfc68857acb94563c28354571",
+          "tab": {
+            "homebrew_version": "7.0.22",
+            "changed_files": [
+              "lib/pkgconfig/libsodium.pc"
+            ],
+            "linkage_files": [
+              "lib/libsodium.26.dylib"
+            ],
+            "binary_relocation_files": [],
+            "source_modified_time": 1797870479,
+            "compiler": "clang",
+            "runtime_dependencies": [],
+            "arch": "x86_64",
+            "built_on": {
+              "os": "Macintosh",
+              "os_version": "macOS 26.7",
+              "cpu_family": "ivybridge",
+              "xcode": "26.6",
+              "clt": "26.6.0.0.1781586589",
+              "preferred_perl": "5.34"
+            }
+          },
+          "binary_relocation_diagnostics": [],
+          "sbom": {
+            "documentDescribes": [
+              "SPDXRef-Compiler"
+            ],
+            "packages": [
+              {
+                "SPDXID": "SPDXRef-Compiler",
+                "name": "clang",
+                "versionInfo": "26.6",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "NOASSERTION",
+                "copyrightText": "NOASSERTION",
+                "downloadLocation": "NOASSERTION",
+                "checksums": [],
+                "externalRefs": []
+              }
+            ],
+            "relationships": [
+              {
+                "spdxElementId": "SPDXRef-Compiler",
+                "relationshipType": "BUILD_TOOL_OF",
+                "relatedSpdxElement": "SPDXRef-Archive-libsodium-src"
+              }
+            ]
+          },
+          "path_exec_files": [],
+          "all_files": [
+            ".brew/libsodium.rb",
+            "AUTHORS",
+            "ChangeLog",
+            "INSTALL_RECEIPT.json",
+            "LICENSE",
+            "README.markdown",
+            "include/sodium/core.h",
+            "include/sodium/crypto_aead_aegis128l.h",
+            "include/sodium/crypto_aead_aegis256.h",
+            "include/sodium/crypto_aead_aes256gcm.h",
+            "include/sodium/crypto_aead_chacha20poly1305.h",
+            "include/sodium/crypto_aead_xchacha20poly1305.h",
+            "include/sodium/crypto_auth.h",
+            "include/sodium/crypto_auth_hmacsha256.h",
+            "include/sodium/crypto_auth_hmacsha512.h",
+            "include/sodium/crypto_auth_hmacsha512256.h",
+            "include/sodium/crypto_box.h",
+            "include/sodium/crypto_box_curve25519xchacha20poly1305.h",
+            "include/sodium/crypto_box_curve25519xsalsa20poly1305.h",
+            "include/sodium/crypto_core_ed25519.h",
+            "include/sodium/crypto_core_hchacha20.h",
+            "include/sodium/crypto_core_hsalsa20.h",
+            "include/sodium/crypto_core_keccak1600.h",
+            "include/sodium/crypto_core_ristretto255.h",
+            "include/sodium/crypto_core_salsa20.h",
+            "include/sodium/crypto_core_salsa2012.h",
+            "include/sodium/crypto_core_salsa208.h",
+            "include/sodium/crypto_generichash.h",
+            "include/sodium/crypto_generichash_blake2b.h",
+            "include/sodium/crypto_hash.h",
+            "include/sodium/crypto_hash_sha256.h",
+            "include/sodium/crypto_hash_sha3.h",
+            "include/sodium/crypto_hash_sha512.h",
+            "include/sodium/crypto_ipcrypt.h",
+            "include/sodium/crypto_kdf.h",
+            "include/sodium/crypto_kdf_blake2b.h",
+            "include/sodium/crypto_kdf_hkdf_sha256.h",
+            "include/sodium/crypto_kdf_hkdf_sha512.h",
+            "include/sodium/crypto_kem.h",
+            "include/sodium/crypto_kem_mlkem768.h",
+            "include/sodium/crypto_kem_xwing.h",
+            "include/sodium/crypto_kx.h",
+            "include/sodium/crypto_onetimeauth.h",
+            "include/sodium/crypto_onetimeauth_poly1305.h",
+            "include/sodium/crypto_pqsign_mldsa44.h",
+            "include/sodium/crypto_pqsign_slhdsa_sha2128s.h",
+            "include/sodium/crypto_pwhash.h",
+            "include/sodium/crypto_pwhash_argon2i.h",
+            "include/sodium/crypto_pwhash_argon2id.h",
+            "include/sodium/crypto_pwhash_scryptsalsa208sha256.h",
+            "include/sodium/crypto_scalarmult.h",
+            "include/sodium/crypto_scalarmult_curve25519.h",
+            "include/sodium/crypto_scalarmult_ed25519.h",
+            "include/sodium/crypto_scalarmult_ristretto255.h",
+            "include/sodium/crypto_secretbox.h",
+            "include/sodium/crypto_secretbox_xchacha20poly1305.h",
+            "include/sodium/crypto_secretbox_xsalsa20poly1305.h",
+            "include/sodium/crypto_secretstream_xchacha20poly1305.h",
+            "include/sodium/crypto_shorthash.h",
+            "include/sodium/crypto_shorthash_siphash24.h",
+            "include/sodium/crypto_sign.h",
+            "include/sodium/crypto_sign_ed25519.h",
+            "include/sodium/crypto_sign_edwards25519sha512batch.h",
+            "include/sodium/crypto_stream.h",
+            "include/sodium/crypto_stream_chacha20.h",
+            "include/sodium/crypto_stream_salsa20.h",
+            "include/sodium/crypto_stream_salsa2012.h",
+            "include/sodium/crypto_stream_salsa208.h",
+            "include/sodium/crypto_stream_xchacha20.h",
+            "include/sodium/crypto_stream_xsalsa20.h",
+            "include/sodium/crypto_verify_16.h",
+            "include/sodium/crypto_verify_32.h",
+            "include/sodium/crypto_verify_64.h",
+            "include/sodium/crypto_xof_shake128.h",
+            "include/sodium/crypto_xof_shake256.h",
+            "include/sodium/crypto_xof_turboshake128.h",
+            "include/sodium/crypto_xof_turboshake256.h",
+            "include/sodium/export.h",
+            "include/sodium/randombytes.h",
+            "include/sodium/randombytes_internal_random.h",
+            "include/sodium/randombytes_sysrandom.h",
+            "include/sodium/runtime.h",
+            "include/sodium/utils.h",
+            "include/sodium/version.h",
+            "include/sodium.h",
+            "lib/libsodium.26.dylib",
+            "lib/libsodium.a",
+            "lib/libsodium.dylib",
+            "lib/pkgconfig/libsodium.pc",
+            "sbom.spdx.json"
+          ],
+          "installed_size": 1459921
+        }
+      }
+    }
+  }
+}
