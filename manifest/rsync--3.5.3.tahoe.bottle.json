@@ -2,10 +2,10 @@
   "rsync": {
     "formula": {
       "name": "rsync",
-      "pkg_version": "3.5.2",
+      "pkg_version": "3.5.3",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/r/rsync.rb",
       "tap_git_path": "Formula/r/rsync.rb",
-      "tap_git_revision": "962034ae6d29742fbf7cc98edd435e6c196da518",
+      "tap_git_revision": "15041270b71eec25e49fc509f95daba0b62f9ac9",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Utility that provides fast incremental file transfer",
       "license": "GPL-3.0-or-later",
@@ -15,20 +15,20 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-11-04T18:08:09Z",
+      "date": "2026-12-29T13:48:54Z",
       "tags": {
         "tahoe": {
-          "filename": "rsync-3.5.2.tahoe.bottle.tar.gz",
-          "local_filename": "rsync--3.5.2.tahoe.bottle.tar.gz",
-          "sha256": "28091c38549072c5a62566540e6b0209bf081f2f6c5ef3dc338acbcbc54bbc83",
+          "filename": "rsync-3.5.3.tahoe.bottle.tar.gz",
+          "local_filename": "rsync--3.5.3.tahoe.bottle.tar.gz",
+          "sha256": "9d5b020520be68d84014ca557b452af684321b2b797791e0aab008c54bc951a3",
           "tab": {
-            "homebrew_version": "7.0.12",
+            "homebrew_version": "7.0.23",
             "changed_files": [],
             "linkage_files": [
               "bin/rsync"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1793740133,
+            "source_modified_time": 1798484610,
             "compiler": "clang",
             "runtime_dependencies": [
               {
@@ -69,28 +69,28 @@
               },
               {
                 "full_name": "lz4",
-                "version": "1.10.0",
+                "version": "1.12.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.10.0",
+                "pkg_version": "1.12.0",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
               {
                 "full_name": "ca-certificates",
-                "version": "2026-10-20",
+                "version": "2026-12-03",
                 "revision": 0,
-                "bottle_rebuild": 0,
-                "pkg_version": "2026-10-20",
+                "bottle_rebuild": 1,
+                "pkg_version": "2026-12-03",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "openssl@4",
-                "version": "4.1.0",
+                "version": "4.1.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "4.1.0",
+                "pkg_version": "4.1.1",
                 "declared_directly": true,
                 "compatibility_version": 1
               },
@@ -114,19 +114,19 @@
               },
               {
                 "full_name": "xz",
-                "version": "5.8.4",
+                "version": "5.8.5",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "5.8.4",
+                "pkg_version": "5.8.5",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "zstd",
-                "version": "1.5.7",
-                "revision": 1,
+                "version": "1.6.0",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.5.7_1",
+                "pkg_version": "1.6.0",
                 "declared_directly": true,
                 "compatibility_version": 1
               }
@@ -134,7 +134,7 @@
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -147,12 +147,12 @@
               "SPDXRef-Package-SPDXRef-libunistring-1.2e.5",
               "SPDXRef-Package-SPDXRef-json-c-0.2e.19",
               "SPDXRef-Package-SPDXRef-gettext-1.2e.0",
-              "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
-              "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
-              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+              "SPDXRef-Package-SPDXRef-lz4-1.2e.12.2e.0",
+              "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
+              "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
               "SPDXRef-Package-SPDXRef-xxhash-0.2e.8.2e.4",
-              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-              "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
               "SPDXRef-Compiler"
             ],
             "packages": [
@@ -226,70 +226,70 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.12.2e.0",
                 "name": "lz4",
-                "versionInfo": "1.10.0",
+                "versionInfo": "1.12.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-2-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.10.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.12.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "62eef88749aa17e5722eecc527fadab7bcc525375a5733f3da7507cabfd19b24"
+                    "checksumValue": "3c514cbe82ec0c8d6d63ca2c0ccea5b0a95f2c0e1e6318aad2ddb7c66c56412f"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/lz4@1.10.0",
+                    "referenceLocator": "pkg:brew/lz4@1.12.0",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
+                "SPDXID": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "name": "ca-certificates",
-                "versionInfo": "2026-10-20",
+                "versionInfo": "2026-12-03",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:8589f4e61b3afcc5ea375aab11af1c891ec4c94421c699c2a5a4765078de4443",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:82eb52f6bfef137aa2110e1b6fd0f4cdc85f38e135d145859370693332c4c36b",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "8589f4e61b3afcc5ea375aab11af1c891ec4c94421c699c2a5a4765078de4443"
+                    "checksumValue": "82eb52f6bfef137aa2110e1b6fd0f4cdc85f38e135d145859370693332c4c36b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/ca-certificates@2026-10-20",
+                    "referenceLocator": "pkg:brew/ca-certificates@2026-12-03",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
                 "name": "openssl@4",
-                "versionInfo": "4.1.0",
+                "versionInfo": "4.1.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "Apache-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.0.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%404-4.1.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "665a16d966b1a4542d1e9dd6022bba18468402ce6a82edd578a484de82a1429f"
+                    "checksumValue": "afb3bedcbf76e83f2bf8626107570cda7374eecd7ab4e8ddf583ccf1d553e6e5"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/openssl%404@4.1.0",
+                    "referenceLocator": "pkg:brew/openssl%404@4.1.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -318,47 +318,47 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "name": "xz",
-                "versionInfo": "5.8.4",
+                "versionInfo": "5.8.5",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "0BSD AND GPL-2.0-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.4.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.5.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "54a648c4197b0299ee2d37527ca6a23447abe65342f8f8c0ed68e154f4593b0f"
+                    "checksumValue": "e4fecd22cbe2cbf10926f2a6be3aa1046abe76de69fddf67c31e856da9d19523"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/xz@5.8.4",
+                    "referenceLocator": "pkg:brew/xz@5.8.5",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "name": "zstd",
-                "versionInfo": "1.5.7_1",
+                "versionInfo": "1.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/zstd-1.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6"
+                    "checksumValue": "349623cbea2d97e70864ff9f5edea34d0e0eb5c9f9be39e0a9b9749cf7195e9b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/zstd@1.5.7_1",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -393,17 +393,17 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-rsync"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.10.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.12.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-rsync"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-10-20",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-ca-certificates-2026-12-03",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-rsync"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.0",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-rsync"
               },
@@ -413,12 +413,12 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-rsync"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-rsync"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-rsync"
               },
@@ -450,7 +450,7 @@
             "share/man/man1/rsync.1",
             "share/man/man5/rsyncd.conf.5"
           ],
-          "installed_size": 1250035
+          "installed_size": 1351674
         }
       }
     }
