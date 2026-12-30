@@ -2,10 +2,10 @@
   "numpy": {
     "formula": {
       "name": "numpy",
-      "pkg_version": "2.5.5",
+      "pkg_version": "2.6.0",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/n/numpy.rb",
       "tap_git_path": "Formula/n/numpy.rb",
-      "tap_git_revision": "c474ad3771f372e402756a2f56090790973675f3",
+      "tap_git_revision": "fbd6c0ec7a05b1983ff6943bba858ad33a143c7a",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Package for scientific computing with Python",
       "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-11-17T15:09:42Z",
+      "date": "2026-12-30T13:07:20Z",
       "tags": {
         "tahoe": {
-          "filename": "numpy-2.5.5.tahoe.bottle.tar.gz",
-          "local_filename": "numpy--2.5.5.tahoe.bottle.tar.gz",
-          "sha256": "072c2709de4d6ff80775bc39fa5a043fbbb4be184500f4957e8602eae2526403",
+          "filename": "numpy-2.6.0.tahoe.bottle.tar.gz",
+          "local_filename": "numpy--2.6.0.tahoe.bottle.tar.gz",
+          "sha256": "f558467e679db6c9f700474b3d48ee51b168fb0a18874a736a39fee1bd03e3c3",
           "tab": {
-            "homebrew_version": "7.0.14",
+            "homebrew_version": "7.0.24",
             "changed_files": [
               "bin/f2py",
               "bin/numpy-config",
@@ -38,7 +38,7 @@
               "lib/python3.15/site-packages/numpy/linalg/lapack_lite.cpython-315-darwin.so"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1794778353,
+            "source_modified_time": 1798485239,
             "compiler": "clang",
             "runtime_dependencies": [
               {
@@ -52,10 +52,10 @@
               },
               {
                 "full_name": "isl",
-                "version": "0.28",
+                "version": "0.28.1",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "0.28",
+                "pkg_version": "0.28.1",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -79,28 +79,28 @@
               },
               {
                 "full_name": "lz4",
-                "version": "1.11.1",
+                "version": "1.12.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.11.1",
+                "pkg_version": "1.12.0",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "xz",
-                "version": "5.8.4",
+                "version": "5.8.5",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "5.8.4",
+                "pkg_version": "5.8.5",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
               {
                 "full_name": "zstd",
-                "version": "1.5.7",
-                "revision": 1,
+                "version": "1.6.0",
+                "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.5.7_1",
+                "pkg_version": "1.6.0",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -115,10 +115,10 @@
               },
               {
                 "full_name": "libomp",
-                "version": "23.1.5",
+                "version": "23.1.8",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "23.1.5",
+                "pkg_version": "23.1.8",
                 "declared_directly": false,
                 "compatibility_version": 1
               },
@@ -135,7 +135,7 @@
             "arch": "x86_64",
             "built_on": {
               "os": "Macintosh",
-              "os_version": "macOS 26.6",
+              "os_version": "macOS 26.7",
               "cpu_family": "ivybridge",
               "xcode": "26.6",
               "clt": "26.6.0.0.1781586589",
@@ -146,14 +146,14 @@
           "sbom": {
             "documentDescribes": [
               "SPDXRef-Package-SPDXRef-gmp-6.2e.3.2e.0",
-              "SPDXRef-Package-SPDXRef-isl-0.2e.28",
+              "SPDXRef-Package-SPDXRef-isl-0.2e.28.2e.1",
               "SPDXRef-Package-SPDXRef-mpfr-4.2e.2.2e.2",
               "SPDXRef-Package-SPDXRef-libmpc-1.2e.4.2e.1",
-              "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
-              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
-              "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+              "SPDXRef-Package-SPDXRef-lz4-1.2e.12.2e.0",
+              "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
+              "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
               "SPDXRef-Package-SPDXRef-gcc-16.2e.2.2e.0",
-              "SPDXRef-Package-SPDXRef-libomp-23.2e.1.2e.5",
+              "SPDXRef-Package-SPDXRef-libomp-23.2e.1.2e.8",
               "SPDXRef-Compiler"
             ],
             "packages": [
@@ -181,24 +181,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-isl-0.2e.28",
+                "SPDXID": "SPDXRef-Package-SPDXRef-isl-0.2e.28.2e.1",
                 "name": "isl",
-                "versionInfo": "0.28",
+                "versionInfo": "0.28.1",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/isl/blobs/sha256:2d537de6aaeab09fb237856bba6dec9cb5c24c3cac172ea322eb12a4980ef92d",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/isl-0.28.1.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "2d537de6aaeab09fb237856bba6dec9cb5c24c3cac172ea322eb12a4980ef92d"
+                    "checksumValue": "570ec632d8923f1485186897c687ae9d9426aa10bdc77d0b0019e1285fc9efda"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/isl@0.28",
+                    "referenceLocator": "pkg:brew/isl@0.28.1",
                     "referenceType": "purl"
                   }
                 ]
@@ -250,70 +250,70 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.12.2e.0",
                 "name": "lz4",
-                "versionInfo": "1.11.1",
+                "versionInfo": "1.12.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-2-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.11.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.12.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "48d8c38df9412e0a3198698367f3afe9ada2c8055a77f5468cd59d85cb408f9a"
+                    "checksumValue": "3c514cbe82ec0c8d6d63ca2c0ccea5b0a95f2c0e1e6318aad2ddb7c66c56412f"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/lz4@1.11.1",
+                    "referenceLocator": "pkg:brew/lz4@1.12.0",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "SPDXID": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "name": "xz",
-                "versionInfo": "5.8.4",
+                "versionInfo": "5.8.5",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "0BSD AND GPL-2.0-or-later",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.4.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/xz-5.8.5.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "54a648c4197b0299ee2d37527ca6a23447abe65342f8f8c0ed68e154f4593b0f"
+                    "checksumValue": "e4fecd22cbe2cbf10926f2a6be3aa1046abe76de69fddf67c31e856da9d19523"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/xz@5.8.4",
+                    "referenceLocator": "pkg:brew/xz@5.8.5",
                     "referenceType": "purl"
                   }
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "name": "zstd",
-                "versionInfo": "1.5.7_1",
+                "versionInfo": "1.6.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "(BSD-3-Clause OR GPL-2.0-only) AND BSD-2-Clause AND MIT",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/zstd/blobs/sha256:90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/zstd-1.6.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "90c345a174a631a157f7ea056fe41205fb77778e65d4bdc91097a3fb3a62faa6"
+                    "checksumValue": "349623cbea2d97e70864ff9f5edea34d0e0eb5c9f9be39e0a9b9749cf7195e9b"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/zstd@1.5.7_1",
+                    "referenceLocator": "pkg:brew/zstd@1.6.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -342,24 +342,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-libomp-23.2e.1.2e.5",
+                "SPDXID": "SPDXRef-Package-SPDXRef-libomp-23.2e.1.2e.8",
                 "name": "libomp",
-                "versionInfo": "23.1.5",
+                "versionInfo": "23.1.8",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MIT",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libomp-23.1.5.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libomp-23.1.8.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "7f8a917275ab6f55d3918c5b4f8ef9511949f0409cca2b71f0f4525a6cb809f8"
+                    "checksumValue": "bc3566a821c2e9e281d294db14a830fb050716f11ec5c418d951ccc48df5a95e"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/libomp@23.1.5",
+                    "referenceLocator": "pkg:brew/libomp@23.1.8",
                     "referenceType": "purl"
                   }
                 ]
@@ -384,7 +384,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-numpy"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-isl-0.2e.28",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-isl-0.2e.28.2e.1",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-numpy"
               },
@@ -399,17 +399,17 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-numpy"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.12.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-numpy"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.4",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-numpy"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.5.2e.7.5f.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-numpy"
               },
@@ -419,7 +419,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-numpy"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-libomp-23.2e.1.2e.5",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-libomp-23.2e.1.2e.8",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-numpy"
               },
@@ -473,6 +473,7 @@
             "lib/python3.14/site-packages/numpy/_core/_multiarray_umath.cpython-314-darwin.so",
             "lib/python3.14/site-packages/numpy/_core/_operand_flag_tests.cpython-314-darwin.so",
             "lib/python3.14/site-packages/numpy/_core/_rational_tests.cpython-314-darwin.so",
+            "lib/python3.14/site-packages/numpy/_core/_reduction_loop_tests.cpython-314-darwin.so",
             "lib/python3.14/site-packages/numpy/_core/_simd.cpython-314-darwin.so",
             "lib/python3.14/site-packages/numpy/_core/_simd.pyi",
             "lib/python3.14/site-packages/numpy/_core/_string_helpers.py",
@@ -520,10 +521,8 @@
             "lib/python3.14/site-packages/numpy/_core/include/numpy/npy_no_deprecated_api.h",
             "lib/python3.14/site-packages/numpy/_core/include/numpy/npy_os.h",
             "lib/python3.14/site-packages/numpy/_core/include/numpy/numpyconfig.h",
-            "lib/python3.14/site-packages/numpy/_core/include/numpy/random/LICENSE.txt",
             "lib/python3.14/site-packages/numpy/_core/include/numpy/random/bitgen.h",
             "lib/python3.14/site-packages/numpy/_core/include/numpy/random/distributions.h",
-            "lib/python3.14/site-packages/numpy/_core/include/numpy/random/libdivide.h",
             "lib/python3.14/site-packages/numpy/_core/include/numpy/ufuncobject.h",
             "lib/python3.14/site-packages/numpy/_core/include/numpy/utils.h",
             "lib/python3.14/site-packages/numpy/_core/lib/libnpymath.a",
@@ -548,6 +547,7 @@
             "lib/python3.14/site-packages/numpy/_core/strings.pyi",
             "lib/python3.14/site-packages/numpy/_core/tests/_locales.py",
             "lib/python3.14/site-packages/numpy/_core/tests/_natype.py",
+            "lib/python3.14/site-packages/numpy/_core/tests/_quaddtype.py",
             "lib/python3.14/site-packages/numpy/_core/tests/data/astype_copy.pkl",
             "lib/python3.14/site-packages/numpy/_core/tests/data/generate_umath_validation_data.cpp",
             "lib/python3.14/site-packages/numpy/_core/tests/data/recarray_from_file.fits",
@@ -628,6 +628,7 @@
             "lib/python3.14/site-packages/numpy/_core/tests/test_print.py",
             "lib/python3.14/site-packages/numpy/_core/tests/test_protocols.py",
             "lib/python3.14/site-packages/numpy/_core/tests/test_records.py",
+            "lib/python3.14/site-packages/numpy/_core/tests/test_reduction_loop.py",
             "lib/python3.14/site-packages/numpy/_core/tests/test_regression.py",
             "lib/python3.14/site-packages/numpy/_core/tests/test_scalar_ctors.py",
             "lib/python3.14/site-packages/numpy/_core/tests/test_scalar_methods.py",
@@ -664,20 +665,20 @@
             "lib/python3.14/site-packages/numpy/_pytesttester.pyi",
             "lib/python3.14/site-packages/numpy/_typing/__init__.py",
             "lib/python3.14/site-packages/numpy/_typing/_add_docstring.py",
+            "lib/python3.14/site-packages/numpy/_typing/_array.py",
             "lib/python3.14/site-packages/numpy/_typing/_array_like.py",
             "lib/python3.14/site-packages/numpy/_typing/_char_codes.py",
             "lib/python3.14/site-packages/numpy/_typing/_dtype_like.py",
-            "lib/python3.14/site-packages/numpy/_typing/_extended_precision.py",
             "lib/python3.14/site-packages/numpy/_typing/_nbit.py",
             "lib/python3.14/site-packages/numpy/_typing/_nbit_base.py",
             "lib/python3.14/site-packages/numpy/_typing/_nbit_base.pyi",
             "lib/python3.14/site-packages/numpy/_typing/_nested_sequence.py",
             "lib/python3.14/site-packages/numpy/_typing/_scalars.py",
             "lib/python3.14/site-packages/numpy/_typing/_shape.py",
-            "lib/python3.14/site-packages/numpy/_typing/_ufunc.py",
             "lib/python3.14/site-packages/numpy/_typing/_ufunc.pyi",
             "lib/python3.14/site-packages/numpy/_utils/__init__.py",
             "lib/python3.14/site-packages/numpy/_utils/__init__.pyi",
+            "lib/python3.14/site-packages/numpy/_utils/_config_helpers.py",
             "lib/python3.14/site-packages/numpy/_utils/_conversions.py",
             "lib/python3.14/site-packages/numpy/_utils/_conversions.pyi",
             "lib/python3.14/site-packages/numpy/_utils/_inspect.py",
@@ -746,6 +747,7 @@
             "lib/python3.14/site-packages/numpy/f2py/_backends/meson.build.template",
             "lib/python3.14/site-packages/numpy/f2py/_isocbind.py",
             "lib/python3.14/site-packages/numpy/f2py/_isocbind.pyi",
+            "lib/python3.14/site-packages/numpy/f2py/_isofenv.py",
             "lib/python3.14/site-packages/numpy/f2py/_src_pyf.py",
             "lib/python3.14/site-packages/numpy/f2py/_src_pyf.pyi",
             "lib/python3.14/site-packages/numpy/f2py/auxfuncs.py",
@@ -811,7 +813,12 @@
             "lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/gh23598Warn.f90",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/gh23879.f90",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/gh27697.f90",
+            "lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/gh28095.f90",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/gh2848.f90",
+            "lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/gh28700.f90",
+            "lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/gh28700_lda_before_n.f90",
+            "lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/gh28700_lda_before_n.pyf",
+            "lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/gh28700_trcon.pyf",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/operators.f90",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/privatemod.f90",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/crackfortran/publicmod.f90",
@@ -821,10 +828,12 @@
             "lib/python3.14/site-packages/numpy/f2py/tests/src/f2cmap/isoFortranEnvMap.f90",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/inplace/foo.f",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/isocintrin/isoCtests.f90",
+            "lib/python3.14/site-packages/numpy/f2py/tests/src/isofenv/isoftests.f90",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/kind/foo.f90",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/mixed/foo.f",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/mixed/foo_fixed.f90",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/mixed/foo_free.f90",
+            "lib/python3.14/site-packages/numpy/f2py/tests/src/modules/gh21674_alloc_char.f90",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/modules/gh25337/data.f90",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/modules/gh25337/use_data.f90",
             "lib/python3.14/site-packages/numpy/f2py/tests/src/modules/gh26920/two_mods_with_no_public_entities.f90",
@@ -891,6 +900,7 @@
             "lib/python3.14/site-packages/numpy/f2py/tests/test_f2py2e.py",
             "lib/python3.14/site-packages/numpy/f2py/tests/test_inplace.py",
             "lib/python3.14/site-packages/numpy/f2py/tests/test_isoc.py",
+            "lib/python3.14/site-packages/numpy/f2py/tests/test_isof.py",
             "lib/python3.14/site-packages/numpy/f2py/tests/test_kind.py",
             "lib/python3.14/site-packages/numpy/f2py/tests/test_mixed.py",
             "lib/python3.14/site-packages/numpy/f2py/tests/test_modules.py",
@@ -908,6 +918,7 @@
             "lib/python3.14/site-packages/numpy/f2py/tests/test_size.py",
             "lib/python3.14/site-packages/numpy/f2py/tests/test_string.py",
             "lib/python3.14/site-packages/numpy/f2py/tests/test_symbolic.py",
+            "lib/python3.14/site-packages/numpy/f2py/tests/test_usercode.py",
             "lib/python3.14/site-packages/numpy/f2py/tests/test_value_attrspec.py",
             "lib/python3.14/site-packages/numpy/f2py/tests/util.py",
             "lib/python3.14/site-packages/numpy/f2py/use_rules.py",
@@ -990,8 +1001,6 @@
             "lib/python3.14/site-packages/numpy/lib/tests/data/py2-objarr.npz",
             "lib/python3.14/site-packages/numpy/lib/tests/data/py3-objarr.npy",
             "lib/python3.14/site-packages/numpy/lib/tests/data/py3-objarr.npz",
-            "lib/python3.14/site-packages/numpy/lib/tests/data/python3.npy",
-            "lib/python3.14/site-packages/numpy/lib/tests/data/win64python2.npy",
             "lib/python3.14/site-packages/numpy/lib/tests/test__datasource.py",
             "lib/python3.14/site-packages/numpy/lib/tests/test__iotools.py",
             "lib/python3.14/site-packages/numpy/lib/tests/test__version.py",
@@ -1169,6 +1178,8 @@
             "lib/python3.14/site-packages/numpy/testing/_private/__init__.pyi",
             "lib/python3.14/site-packages/numpy/testing/_private/extbuild.py",
             "lib/python3.14/site-packages/numpy/testing/_private/extbuild.pyi",
+            "lib/python3.14/site-packages/numpy/testing/_private/hypothesis_helpers.py",
+            "lib/python3.14/site-packages/numpy/testing/_private/hypothesis_helpers.pyi",
             "lib/python3.14/site-packages/numpy/testing/_private/utils.py",
             "lib/python3.14/site-packages/numpy/testing/_private/utils.pyi",
             "lib/python3.14/site-packages/numpy/testing/overrides.py",
@@ -1191,7 +1202,6 @@
             "lib/python3.14/site-packages/numpy/tests/test_warnings.py",
             "lib/python3.14/site-packages/numpy/typing/__init__.py",
             "lib/python3.14/site-packages/numpy/typing/__init__.pyi",
-            "lib/python3.14/site-packages/numpy/typing/mypy_plugin.py",
             "lib/python3.14/site-packages/numpy/typing/tests/__init__.py",
             "lib/python3.14/site-packages/numpy/typing/tests/data/fail/arithmetic.pyi",
             "lib/python3.14/site-packages/numpy/typing/tests/data/fail/array_constructors.pyi",
@@ -1300,6 +1310,7 @@
             "lib/python3.14/site-packages/numpy/typing/tests/data/reveal/getlimits.pyi",
             "lib/python3.14/site-packages/numpy/typing/tests/data/reveal/histograms.pyi",
             "lib/python3.14/site-packages/numpy/typing/tests/data/reveal/index_tricks.pyi",
+            "lib/python3.14/site-packages/numpy/typing/tests/data/reveal/lib_format.pyi",
             "lib/python3.14/site-packages/numpy/typing/tests/data/reveal/lib_function_base.pyi",
             "lib/python3.14/site-packages/numpy/typing/tests/data/reveal/lib_polynomial.pyi",
             "lib/python3.14/site-packages/numpy/typing/tests/data/reveal/lib_utils.pyi",
@@ -1326,6 +1337,7 @@
             "lib/python3.14/site-packages/numpy/typing/tests/data/reveal/polynomial_series.pyi",
             "lib/python3.14/site-packages/numpy/typing/tests/data/reveal/random.pyi",
             "lib/python3.14/site-packages/numpy/typing/tests/data/reveal/rec.pyi",
+            "lib/python3.14/site-packages/numpy/typing/tests/data/reveal/recfunctions.pyi",
             "lib/python3.14/site-packages/numpy/typing/tests/data/reveal/scalars.pyi",
             "lib/python3.14/site-packages/numpy/typing/tests/data/reveal/shape.pyi",
             "lib/python3.14/site-packages/numpy/typing/tests/data/reveal/shape_base.pyi",
@@ -1343,28 +1355,27 @@
             "lib/python3.14/site-packages/numpy/typing/tests/test_typing.py",
             "lib/python3.14/site-packages/numpy/version.py",
             "lib/python3.14/site-packages/numpy/version.pyi",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/INSTALLER",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/METADATA",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/REQUESTED",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/WHEEL",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/entry_points.txt",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/LICENSE.txt",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/LICENSE",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/ma/LICENSE",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
-            "lib/python3.14/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/INSTALLER",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/METADATA",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/REQUESTED",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/WHEEL",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/entry_points.txt",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/LICENSE.txt",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/ma/LICENSE",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/random/LICENSE.md",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+            "lib/python3.14/site-packages/numpy-2.6.0.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
             "lib/python3.15/site-packages/numpy/__config__.py",
             "lib/python3.15/site-packages/numpy/__config__.pyi",
             "lib/python3.15/site-packages/numpy/__init__.cython-30.pxd",
@@ -1397,6 +1408,7 @@
             "lib/python3.15/site-packages/numpy/_core/_multiarray_umath.cpython-315-darwin.so",
             "lib/python3.15/site-packages/numpy/_core/_operand_flag_tests.cpython-315-darwin.so",
             "lib/python3.15/site-packages/numpy/_core/_rational_tests.cpython-315-darwin.so",
+            "lib/python3.15/site-packages/numpy/_core/_reduction_loop_tests.cpython-315-darwin.so",
             "lib/python3.15/site-packages/numpy/_core/_simd.cpython-315-darwin.so",
             "lib/python3.15/site-packages/numpy/_core/_simd.pyi",
             "lib/python3.15/site-packages/numpy/_core/_string_helpers.py",
@@ -1444,10 +1456,8 @@
             "lib/python3.15/site-packages/numpy/_core/include/numpy/npy_no_deprecated_api.h",
             "lib/python3.15/site-packages/numpy/_core/include/numpy/npy_os.h",
             "lib/python3.15/site-packages/numpy/_core/include/numpy/numpyconfig.h",
-            "lib/python3.15/site-packages/numpy/_core/include/numpy/random/LICENSE.txt",
             "lib/python3.15/site-packages/numpy/_core/include/numpy/random/bitgen.h",
             "lib/python3.15/site-packages/numpy/_core/include/numpy/random/distributions.h",
-            "lib/python3.15/site-packages/numpy/_core/include/numpy/random/libdivide.h",
             "lib/python3.15/site-packages/numpy/_core/include/numpy/ufuncobject.h",
             "lib/python3.15/site-packages/numpy/_core/include/numpy/utils.h",
             "lib/python3.15/site-packages/numpy/_core/lib/libnpymath.a",
@@ -1472,6 +1482,7 @@
             "lib/python3.15/site-packages/numpy/_core/strings.pyi",
             "lib/python3.15/site-packages/numpy/_core/tests/_locales.py",
             "lib/python3.15/site-packages/numpy/_core/tests/_natype.py",
+            "lib/python3.15/site-packages/numpy/_core/tests/_quaddtype.py",
             "lib/python3.15/site-packages/numpy/_core/tests/data/astype_copy.pkl",
             "lib/python3.15/site-packages/numpy/_core/tests/data/generate_umath_validation_data.cpp",
             "lib/python3.15/site-packages/numpy/_core/tests/data/recarray_from_file.fits",
@@ -1552,6 +1563,7 @@
             "lib/python3.15/site-packages/numpy/_core/tests/test_print.py",
             "lib/python3.15/site-packages/numpy/_core/tests/test_protocols.py",
             "lib/python3.15/site-packages/numpy/_core/tests/test_records.py",
+            "lib/python3.15/site-packages/numpy/_core/tests/test_reduction_loop.py",
             "lib/python3.15/site-packages/numpy/_core/tests/test_regression.py",
             "lib/python3.15/site-packages/numpy/_core/tests/test_scalar_ctors.py",
             "lib/python3.15/site-packages/numpy/_core/tests/test_scalar_methods.py",
@@ -1588,20 +1600,20 @@
             "lib/python3.15/site-packages/numpy/_pytesttester.pyi",
             "lib/python3.15/site-packages/numpy/_typing/__init__.py",
             "lib/python3.15/site-packages/numpy/_typing/_add_docstring.py",
+            "lib/python3.15/site-packages/numpy/_typing/_array.py",
             "lib/python3.15/site-packages/numpy/_typing/_array_like.py",
             "lib/python3.15/site-packages/numpy/_typing/_char_codes.py",
             "lib/python3.15/site-packages/numpy/_typing/_dtype_like.py",
-            "lib/python3.15/site-packages/numpy/_typing/_extended_precision.py",
             "lib/python3.15/site-packages/numpy/_typing/_nbit.py",
             "lib/python3.15/site-packages/numpy/_typing/_nbit_base.py",
             "lib/python3.15/site-packages/numpy/_typing/_nbit_base.pyi",
             "lib/python3.15/site-packages/numpy/_typing/_nested_sequence.py",
             "lib/python3.15/site-packages/numpy/_typing/_scalars.py",
             "lib/python3.15/site-packages/numpy/_typing/_shape.py",
-            "lib/python3.15/site-packages/numpy/_typing/_ufunc.py",
             "lib/python3.15/site-packages/numpy/_typing/_ufunc.pyi",
             "lib/python3.15/site-packages/numpy/_utils/__init__.py",
             "lib/python3.15/site-packages/numpy/_utils/__init__.pyi",
+            "lib/python3.15/site-packages/numpy/_utils/_config_helpers.py",
             "lib/python3.15/site-packages/numpy/_utils/_conversions.py",
             "lib/python3.15/site-packages/numpy/_utils/_conversions.pyi",
             "lib/python3.15/site-packages/numpy/_utils/_inspect.py",
@@ -1670,6 +1682,7 @@
             "lib/python3.15/site-packages/numpy/f2py/_backends/meson.build.template",
             "lib/python3.15/site-packages/numpy/f2py/_isocbind.py",
             "lib/python3.15/site-packages/numpy/f2py/_isocbind.pyi",
+            "lib/python3.15/site-packages/numpy/f2py/_isofenv.py",
             "lib/python3.15/site-packages/numpy/f2py/_src_pyf.py",
             "lib/python3.15/site-packages/numpy/f2py/_src_pyf.pyi",
             "lib/python3.15/site-packages/numpy/f2py/auxfuncs.py",
@@ -1735,7 +1748,12 @@
             "lib/python3.15/site-packages/numpy/f2py/tests/src/crackfortran/gh23598Warn.f90",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/crackfortran/gh23879.f90",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/crackfortran/gh27697.f90",
+            "lib/python3.15/site-packages/numpy/f2py/tests/src/crackfortran/gh28095.f90",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/crackfortran/gh2848.f90",
+            "lib/python3.15/site-packages/numpy/f2py/tests/src/crackfortran/gh28700.f90",
+            "lib/python3.15/site-packages/numpy/f2py/tests/src/crackfortran/gh28700_lda_before_n.f90",
+            "lib/python3.15/site-packages/numpy/f2py/tests/src/crackfortran/gh28700_lda_before_n.pyf",
+            "lib/python3.15/site-packages/numpy/f2py/tests/src/crackfortran/gh28700_trcon.pyf",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/crackfortran/operators.f90",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/crackfortran/privatemod.f90",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/crackfortran/publicmod.f90",
@@ -1745,10 +1763,12 @@
             "lib/python3.15/site-packages/numpy/f2py/tests/src/f2cmap/isoFortranEnvMap.f90",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/inplace/foo.f",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/isocintrin/isoCtests.f90",
+            "lib/python3.15/site-packages/numpy/f2py/tests/src/isofenv/isoftests.f90",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/kind/foo.f90",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/mixed/foo.f",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/mixed/foo_fixed.f90",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/mixed/foo_free.f90",
+            "lib/python3.15/site-packages/numpy/f2py/tests/src/modules/gh21674_alloc_char.f90",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/modules/gh25337/data.f90",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/modules/gh25337/use_data.f90",
             "lib/python3.15/site-packages/numpy/f2py/tests/src/modules/gh26920/two_mods_with_no_public_entities.f90",
@@ -1815,6 +1835,7 @@
             "lib/python3.15/site-packages/numpy/f2py/tests/test_f2py2e.py",
             "lib/python3.15/site-packages/numpy/f2py/tests/test_inplace.py",
             "lib/python3.15/site-packages/numpy/f2py/tests/test_isoc.py",
+            "lib/python3.15/site-packages/numpy/f2py/tests/test_isof.py",
             "lib/python3.15/site-packages/numpy/f2py/tests/test_kind.py",
             "lib/python3.15/site-packages/numpy/f2py/tests/test_mixed.py",
             "lib/python3.15/site-packages/numpy/f2py/tests/test_modules.py",
@@ -1832,6 +1853,7 @@
             "lib/python3.15/site-packages/numpy/f2py/tests/test_size.py",
             "lib/python3.15/site-packages/numpy/f2py/tests/test_string.py",
             "lib/python3.15/site-packages/numpy/f2py/tests/test_symbolic.py",
+            "lib/python3.15/site-packages/numpy/f2py/tests/test_usercode.py",
             "lib/python3.15/site-packages/numpy/f2py/tests/test_value_attrspec.py",
             "lib/python3.15/site-packages/numpy/f2py/tests/util.py",
             "lib/python3.15/site-packages/numpy/f2py/use_rules.py",
@@ -1914,8 +1936,6 @@
             "lib/python3.15/site-packages/numpy/lib/tests/data/py2-objarr.npz",
             "lib/python3.15/site-packages/numpy/lib/tests/data/py3-objarr.npy",
             "lib/python3.15/site-packages/numpy/lib/tests/data/py3-objarr.npz",
-            "lib/python3.15/site-packages/numpy/lib/tests/data/python3.npy",
-            "lib/python3.15/site-packages/numpy/lib/tests/data/win64python2.npy",
             "lib/python3.15/site-packages/numpy/lib/tests/test__datasource.py",
             "lib/python3.15/site-packages/numpy/lib/tests/test__iotools.py",
             "lib/python3.15/site-packages/numpy/lib/tests/test__version.py",
@@ -2093,6 +2113,8 @@
             "lib/python3.15/site-packages/numpy/testing/_private/__init__.pyi",
             "lib/python3.15/site-packages/numpy/testing/_private/extbuild.py",
             "lib/python3.15/site-packages/numpy/testing/_private/extbuild.pyi",
+            "lib/python3.15/site-packages/numpy/testing/_private/hypothesis_helpers.py",
+            "lib/python3.15/site-packages/numpy/testing/_private/hypothesis_helpers.pyi",
             "lib/python3.15/site-packages/numpy/testing/_private/utils.py",
             "lib/python3.15/site-packages/numpy/testing/_private/utils.pyi",
             "lib/python3.15/site-packages/numpy/testing/overrides.py",
@@ -2115,7 +2137,6 @@
             "lib/python3.15/site-packages/numpy/tests/test_warnings.py",
             "lib/python3.15/site-packages/numpy/typing/__init__.py",
             "lib/python3.15/site-packages/numpy/typing/__init__.pyi",
-            "lib/python3.15/site-packages/numpy/typing/mypy_plugin.py",
             "lib/python3.15/site-packages/numpy/typing/tests/__init__.py",
             "lib/python3.15/site-packages/numpy/typing/tests/data/fail/arithmetic.pyi",
             "lib/python3.15/site-packages/numpy/typing/tests/data/fail/array_constructors.pyi",
@@ -2224,6 +2245,7 @@
             "lib/python3.15/site-packages/numpy/typing/tests/data/reveal/getlimits.pyi",
             "lib/python3.15/site-packages/numpy/typing/tests/data/reveal/histograms.pyi",
             "lib/python3.15/site-packages/numpy/typing/tests/data/reveal/index_tricks.pyi",
+            "lib/python3.15/site-packages/numpy/typing/tests/data/reveal/lib_format.pyi",
             "lib/python3.15/site-packages/numpy/typing/tests/data/reveal/lib_function_base.pyi",
             "lib/python3.15/site-packages/numpy/typing/tests/data/reveal/lib_polynomial.pyi",
             "lib/python3.15/site-packages/numpy/typing/tests/data/reveal/lib_utils.pyi",
@@ -2250,6 +2272,7 @@
             "lib/python3.15/site-packages/numpy/typing/tests/data/reveal/polynomial_series.pyi",
             "lib/python3.15/site-packages/numpy/typing/tests/data/reveal/random.pyi",
             "lib/python3.15/site-packages/numpy/typing/tests/data/reveal/rec.pyi",
+            "lib/python3.15/site-packages/numpy/typing/tests/data/reveal/recfunctions.pyi",
             "lib/python3.15/site-packages/numpy/typing/tests/data/reveal/scalars.pyi",
             "lib/python3.15/site-packages/numpy/typing/tests/data/reveal/shape.pyi",
             "lib/python3.15/site-packages/numpy/typing/tests/data/reveal/shape_base.pyi",
@@ -2267,31 +2290,30 @@
             "lib/python3.15/site-packages/numpy/typing/tests/test_typing.py",
             "lib/python3.15/site-packages/numpy/version.py",
             "lib/python3.15/site-packages/numpy/version.pyi",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/INSTALLER",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/METADATA",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/REQUESTED",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/WHEEL",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/entry_points.txt",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/LICENSE.txt",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/highway/LICENSE",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/ma/LICENSE",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/LICENSE.md",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
-            "lib/python3.15/site-packages/numpy-2.5.5.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/INSTALLER",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/METADATA",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/REQUESTED",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/WHEEL",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/entry_points.txt",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/LICENSE.txt",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/ma/LICENSE",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/random/LICENSE.md",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+            "lib/python3.15/site-packages/numpy-2.6.0.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
             "sbom.spdx.json"
           ],
-          "installed_size": 42930401
+          "installed_size": 50515186
         }
       }
     }
