@@ -2,10 +2,10 @@
   "librist": {
     "formula": {
       "name": "librist",
-      "pkg_version": "0.2.21",
+      "pkg_version": "0.2.22",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/lib/librist.rb",
       "tap_git_path": "Formula/lib/librist.rb",
-      "tap_git_revision": "c60ea6334815d2441474905caa4cf91097df1ae4",
+      "tap_git_revision": "88b8f986bad51a72798ce427bd9364a6c11e99f3",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Reliable Internet Stream Transport (RIST)",
       "license": "BSD-2-Clause",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-12-21T12:37:05Z",
+      "date": "2026-12-31T13:10:12Z",
       "tags": {
         "tahoe": {
-          "filename": "librist-0.2.21.tahoe.bottle.tar.gz",
-          "local_filename": "librist--0.2.21.tahoe.bottle.tar.gz",
-          "sha256": "203d413a465c7839c4dc63f7770ee567a47139e8e8fff628833667f347cb5781",
+          "filename": "librist-0.2.22.tahoe.bottle.tar.gz",
+          "local_filename": "librist--0.2.22.tahoe.bottle.tar.gz",
+          "sha256": "aed88183dfa03abab8b306b9f2bf2c4ee637ab68f7c5ca69d17755927e834162",
           "tab": {
-            "homebrew_version": "7.0.21",
+            "homebrew_version": "7.0.25",
             "changed_files": [
               "lib/pkgconfig/librist.pc"
             ],
@@ -36,7 +36,7 @@
               "lib/librist.4.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1796787406,
+            "source_modified_time": 1798649798,
             "compiler": "clang",
             "runtime_dependencies": [
               {
@@ -61,7 +61,7 @@
                 "full_name": "ca-certificates",
                 "version": "2026-12-03",
                 "revision": 0,
-                "bottle_rebuild": 0,
+                "bottle_rebuild": 1,
                 "pkg_version": "2026-12-03",
                 "declared_directly": false,
                 "compatibility_version": 1
@@ -149,10 +149,10 @@
               },
               {
                 "full_name": "lz4",
-                "version": "1.11.1",
+                "version": "1.12.0",
                 "revision": 0,
                 "bottle_rebuild": 0,
-                "pkg_version": "1.11.1",
+                "pkg_version": "1.12.0",
                 "declared_directly": true,
                 "compatibility_version": 1
               }
@@ -178,7 +178,7 @@
               "SPDXRef-Package-SPDXRef-p11-kit-0.2e.26.2e.6",
               "SPDXRef-Package-SPDXRef-gnutls-3.2e.8.2e.14",
               "SPDXRef-Package-SPDXRef-libmicrohttpd-1.2e.0.2e.11",
-              "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
+              "SPDXRef-Package-SPDXRef-lz4-1.2e.12.2e.0",
               "SPDXRef-Compiler"
             ],
             "packages": [
@@ -212,12 +212,12 @@
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:82eb52f6bfef137aa2110e1b6fd0f4cdc85f38e135d145859370693332c4c36b",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac"
+                    "checksumValue": "82eb52f6bfef137aa2110e1b6fd0f4cdc85f38e135d145859370693332c4c36b"
                   }
                 ],
                 "externalRefs": [
@@ -367,24 +367,24 @@
                 ]
               },
               {
-                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
+                "SPDXID": "SPDXRef-Package-SPDXRef-lz4-1.2e.12.2e.0",
                 "name": "lz4",
-                "versionInfo": "1.11.1",
+                "versionInfo": "1.12.0",
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "BSD-2-Clause",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.11.1.tahoe.bottle.tar.gz",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/lz4-1.12.0.tahoe.bottle.tar.gz",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "48d8c38df9412e0a3198698367f3afe9ada2c8055a77f5468cd59d85cb408f9a"
+                    "checksumValue": "3c514cbe82ec0c8d6d63ca2c0ccea5b0a95f2c0e1e6318aad2ddb7c66c56412f"
                   }
                 ],
                 "externalRefs": [
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/lz4@1.11.1",
+                    "referenceLocator": "pkg:brew/lz4@1.12.0",
                     "referenceType": "purl"
                   }
                 ]
@@ -444,7 +444,7 @@
                 "relatedSpdxElement": "SPDXRef-Bottle-librist"
               },
               {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.11.2e.1",
+                "spdxElementId": "SPDXRef-Package-SPDXRef-lz4-1.2e.12.2e.0",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-librist"
               },
@@ -500,7 +500,7 @@
             "lib/pkgconfig/librist.pc",
             "sbom.spdx.json"
           ],
-          "installed_size": 1224786
+          "installed_size": 1289989
         }
       }
     }

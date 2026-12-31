@@ -2,10 +2,10 @@
   "rust": {
     "formula": {
       "name": "rust",
-      "pkg_version": "1.101.0",
+      "pkg_version": "1.101.0_1",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/r/rust.rb",
       "tap_git_path": "Formula/r/rust.rb",
-      "tap_git_revision": "cefcfa2ef422773bd5550bd5245cefe5c4ca9c2f",
+      "tap_git_revision": "88b8f986bad51a72798ce427bd9364a6c11e99f3",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "Safe, concurrent, practical language",
       "license": "Apache-2.0 OR MIT",
@@ -15,14 +15,14 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-12-28T17:04:42Z",
+      "date": "2026-12-31T15:07:34Z",
       "tags": {
         "tahoe": {
-          "filename": "rust-1.101.0.tahoe.bottle.tar.gz",
-          "local_filename": "rust--1.101.0.tahoe.bottle.tar.gz",
-          "sha256": "572924eb9318a4bc98fcbfe8bf52ee39307e138714087d00d4ab694b05a68645",
+          "filename": "rust-1.101.0_1.tahoe.bottle.tar.gz",
+          "local_filename": "rust--1.101.0_1.tahoe.bottle.tar.gz",
+          "sha256": "3f376258ca9c7fb1c90a533dd9d4d8f20e3f884f4241aeee24d0c93ae216035e",
           "tab": {
-            "homebrew_version": "7.0.23",
+            "homebrew_version": "7.0.25",
             "changed_files": [],
             "linkage_files": [
               "bin/cargo",
@@ -75,10 +75,9 @@
                 "compatibility_version": 3
               },
               {
-                "full_name": "libgit2",
+                "full_name": "libgit2@1.9",
                 "version": "1.9.8",
                 "revision": 0,
-                "bottle_rebuild": 0,
                 "pkg_version": "1.9.8",
                 "declared_directly": true,
                 "compatibility_version": 1
@@ -173,7 +172,6 @@
               "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
               "SPDXRef-Package-SPDXRef-libssh2-1.2e.11.2e.1.5f.7",
               "SPDXRef-Package-SPDXRef-llhttp-9.2e.5.2e.0",
-              "SPDXRef-Package-SPDXRef-libgit2-1.2e.9.2e.8",
               "SPDXRef-Package-SPDXRef-lz4-1.2e.12.2e.0",
               "SPDXRef-Package-SPDXRef-xz-5.2e.8.2e.5",
               "SPDXRef-Package-SPDXRef-zstd-1.2e.6.2e.0",
@@ -273,29 +271,6 @@
                   {
                     "referenceCategory": "PACKAGE-MANAGER",
                     "referenceLocator": "pkg:brew/llhttp@9.5.0",
-                    "referenceType": "purl"
-                  }
-                ]
-              },
-              {
-                "SPDXID": "SPDXRef-Package-SPDXRef-libgit2-1.2e.9.2e.8",
-                "name": "libgit2",
-                "versionInfo": "1.9.8",
-                "filesAnalyzed": false,
-                "licenseDeclared": "NOASSERTION",
-                "licenseConcluded": "GPL-2.0-only WITH GCC-exception-2.0",
-                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/libgit2-1.9.8.tahoe.bottle.tar.gz",
-                "copyrightText": "NOASSERTION",
-                "checksums": [
-                  {
-                    "algorithm": "SHA256",
-                    "checksumValue": "bf710c70ae5fc8fabcf86a75d0646f66664200227e506bfdfe93125f076b5888"
-                  }
-                ],
-                "externalRefs": [
-                  {
-                    "referenceCategory": "PACKAGE-MANAGER",
-                    "referenceLocator": "pkg:brew/libgit2@1.9.8",
                     "referenceType": "purl"
                   }
                 ]
@@ -515,11 +490,6 @@
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-llhttp-9.2e.5.2e.0",
-                "relationshipType": "RUNTIME_DEPENDENCY_OF",
-                "relatedSpdxElement": "SPDXRef-Bottle-rust"
-              },
-              {
-                "spdxElementId": "SPDXRef-Package-SPDXRef-libgit2-1.2e.9.2e.8",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-rust"
               },
@@ -4486,7 +4456,7 @@
             "share/man/man1/rustdoc.1",
             "share/zsh/site-functions/_cargo"
           ],
-          "installed_size": 329626674
+          "installed_size": 329626742
         }
       }
     }

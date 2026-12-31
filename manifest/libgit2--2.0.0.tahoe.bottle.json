@@ -2,10 +2,10 @@
   "libgit2": {
     "formula": {
       "name": "libgit2",
-      "pkg_version": "1.9.8",
+      "pkg_version": "2.0.0",
       "path": "Library/Taps/homebrew/homebrew-core/Formula/lib/libgit2.rb",
       "tap_git_path": "Formula/lib/libgit2.rb",
-      "tap_git_revision": "e19f02d786a6c715c435b99a242dbedae8e7710b",
+      "tap_git_revision": "88b8f986bad51a72798ce427bd9364a6c11e99f3",
       "tap_git_remote": "https://github.com/fabiomanz/homebrew-core",
       "desc": "C library of Git core methods that is re-entrant and linkable",
       "license": "GPL-2.0-only WITH GCC-exception-2.0",
@@ -15,30 +15,30 @@
       "root_url": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles",
       "cellar": "any",
       "rebuild": 0,
-      "date": "2026-12-16T01:09:22Z",
+      "date": "2026-12-31T13:10:48Z",
       "tags": {
         "tahoe": {
-          "filename": "libgit2-1.9.8.tahoe.bottle.tar.gz",
-          "local_filename": "libgit2--1.9.8.tahoe.bottle.tar.gz",
-          "sha256": "bf710c70ae5fc8fabcf86a75d0646f66664200227e506bfdfe93125f076b5888",
+          "filename": "libgit2-2.0.0.tahoe.bottle.tar.gz",
+          "local_filename": "libgit2--2.0.0.tahoe.bottle.tar.gz",
+          "sha256": "eec32242951b4556fe2ced63332d9e6cb3f9146e92243a6ab8c10c609e947182",
           "tab": {
-            "homebrew_version": "7.0.21",
+            "homebrew_version": "7.0.25",
             "changed_files": [
               "lib/pkgconfig/libgit2.pc"
             ],
             "linkage_files": [
               "bin/git2",
-              "lib/libgit2.1.9.8.dylib"
+              "lib/libgit2.2.0.0.dylib"
             ],
             "binary_relocation_files": [],
-            "source_modified_time": 1797272125,
+            "source_modified_time": 1797703244,
             "compiler": "clang",
             "runtime_dependencies": [
               {
                 "full_name": "ca-certificates",
                 "version": "2026-12-03",
                 "revision": 0,
-                "bottle_rebuild": 0,
+                "bottle_rebuild": 1,
                 "pkg_version": "2026-12-03",
                 "declared_directly": false,
                 "compatibility_version": 1
@@ -69,6 +69,15 @@
                 "pkg_version": "9.5.0",
                 "declared_directly": true,
                 "compatibility_version": 3
+              },
+              {
+                "full_name": "openssl@3",
+                "version": "3.5.10",
+                "revision": 0,
+                "bottle_rebuild": 0,
+                "pkg_version": "3.5.10",
+                "declared_directly": false,
+                "compatibility_version": 1
               }
             ],
             "arch": "x86_64",
@@ -88,6 +97,7 @@
               "SPDXRef-Package-SPDXRef-openssl.40.4-4.2e.1.2e.1",
               "SPDXRef-Package-SPDXRef-libssh2-1.2e.11.2e.1.5f.7",
               "SPDXRef-Package-SPDXRef-llhttp-9.2e.5.2e.0",
+              "SPDXRef-Package-SPDXRef-openssl.40.3-3.2e.5.2e.10",
               "SPDXRef-Compiler"
             ],
             "packages": [
@@ -98,12 +108,12 @@
                 "filesAnalyzed": false,
                 "licenseDeclared": "NOASSERTION",
                 "licenseConcluded": "MPL-2.0",
-                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac",
+                "downloadLocation": "https://ghcr.io/v2/homebrew/core/ca-certificates/blobs/sha256:82eb52f6bfef137aa2110e1b6fd0f4cdc85f38e135d145859370693332c4c36b",
                 "copyrightText": "NOASSERTION",
                 "checksums": [
                   {
                     "algorithm": "SHA256",
-                    "checksumValue": "e1aab6afe1de59785c1f8ae904b26146abab439ff21954bc3bca35002c5b2eac"
+                    "checksumValue": "82eb52f6bfef137aa2110e1b6fd0f4cdc85f38e135d145859370693332c4c36b"
                   }
                 ],
                 "externalRefs": [
@@ -184,6 +194,29 @@
                 ]
               },
               {
+                "SPDXID": "SPDXRef-Package-SPDXRef-openssl.40.3-3.2e.5.2e.10",
+                "name": "openssl@3",
+                "versionInfo": "3.5.10",
+                "filesAnalyzed": false,
+                "licenseDeclared": "NOASSERTION",
+                "licenseConcluded": "Apache-2.0",
+                "downloadLocation": "https://github.com/fabiomanz/intel-bottles/releases/download/bottles/openssl%403-3.5.10.tahoe.bottle.tar.gz",
+                "copyrightText": "NOASSERTION",
+                "checksums": [
+                  {
+                    "algorithm": "SHA256",
+                    "checksumValue": "10cc905cb53dde50d45a839457eeb4f97ae2035ebaf697d8232c0732ce98bbaa"
+                  }
+                ],
+                "externalRefs": [
+                  {
+                    "referenceCategory": "PACKAGE-MANAGER",
+                    "referenceLocator": "pkg:brew/openssl%403@3.5.10",
+                    "referenceType": "purl"
+                  }
+                ]
+              },
+              {
                 "SPDXID": "SPDXRef-Compiler",
                 "name": "clang",
                 "versionInfo": "26.6",
@@ -214,6 +247,11 @@
               },
               {
                 "spdxElementId": "SPDXRef-Package-SPDXRef-llhttp-9.2e.5.2e.0",
+                "relationshipType": "RUNTIME_DEPENDENCY_OF",
+                "relatedSpdxElement": "SPDXRef-Bottle-libgit2"
+              },
+              {
+                "spdxElementId": "SPDXRef-Package-SPDXRef-openssl.40.3-3.2e.5.2e.10",
                 "relationshipType": "RUNTIME_DEPENDENCY_OF",
                 "relatedSpdxElement": "SPDXRef-Bottle-libgit2"
               },
@@ -331,14 +369,14 @@
             "lib/cmake/libgit2/libgit2ConfigVersion.cmake",
             "lib/cmake/libgit2/libgit2Targets-release.cmake",
             "lib/cmake/libgit2/libgit2Targets.cmake",
-            "lib/libgit2.1.9.8.dylib",
-            "lib/libgit2.1.9.dylib",
+            "lib/libgit2.2.0.0.dylib",
+            "lib/libgit2.2.0.dylib",
             "lib/libgit2.a",
             "lib/libgit2.dylib",
             "lib/pkgconfig/libgit2.pc",
             "sbom.spdx.json"
           ],
-          "installed_size": 5006264
+          "installed_size": 5459253
         }
       }
     }
